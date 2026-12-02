@@ -140,6 +140,30 @@
    ]
   },
   {
+   "tipo": "conteudo",
+   "titulo": "Alguns Projetos com PergoConfort Max",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "videos",
+     "videos": [
+      {
+       "id": "MN-aw4iKUa8",
+       "capa": "yt-MN-aw4iKUa8.jpg"
+      },
+      {
+       "id": "rcpK6-mFFRE",
+       "capa": "yt-rcpK6-mFFRE.jpg"
+      },
+      {
+       "id": "2zhdlRa4ZcE",
+       "capa": "yt-2zhdlRa4ZcE.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "tipo": "acordeao",
    "titulo": "Dúvidas sobre a PergoConfort Max",
    "intro": null,

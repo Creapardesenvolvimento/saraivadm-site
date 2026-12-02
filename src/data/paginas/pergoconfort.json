@@ -127,6 +127,34 @@
    ]
   },
   {
+   "tipo": "conteudo",
+   "titulo": "Alguns Projetos com PergoConfort",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "videos",
+     "videos": [
+      {
+       "id": "I-g7Po_TX4s",
+       "capa": "yt-I-g7Po_TX4s.jpg"
+      },
+      {
+       "id": "JYzv_pTJJ7c",
+       "capa": "yt-JYzv_pTJJ7c.jpg"
+      },
+      {
+       "id": "CwTnczg3r0o",
+       "capa": "yt-CwTnczg3r0o.jpg"
+      },
+      {
+       "id": "VgkUZfyEpNE",
+       "capa": "yt-VgkUZfyEpNE.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "tipo": "acordeao",
    "titulo": "Dúvidas sobre a PergoConfort",
    "intro": "<p>Confira neste vídeo abaixo como fazemos a instalação do sistema de cobertura.</p>",
@@ -224,6 +252,30 @@
       "arquivo": "016-pergoconfort-e-sustentavel-768x614.jpg",
       "alt": "A Telha PergoConfort é sustentável ou fabricada com foco ambiental?"
      }
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Mais vídeos sobre a PergoConfort",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "videos",
+     "videos": [
+      {
+       "id": "CDXs-27jgSM",
+       "capa": "yt-CDXs-27jgSM.jpg"
+      },
+      {
+       "id": "SOpeMyJhgNc",
+       "capa": "yt-SOpeMyJhgNc.jpg"
+      },
+      {
+       "id": "mSeyROcNDVs",
+       "capa": "yt-mSeyROcNDVs.jpg"
+      }
+     ]
     }
    ]
   },
