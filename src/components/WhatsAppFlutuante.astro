@@ -2,18 +2,20 @@
 // Botão de WhatsApp fixo no canto da tela, em todas as páginas.
 // A mensagem diz de qual página o cliente veio (definida pelo layout Base).
 import IconeWhatsApp from './IconeWhatsApp.astro';
-import { whatsappFlutuanteUrl } from '../data/site';
+import { whatsappFlutuanteUrl, produtoDaPagina } from '../data/site';
 
 interface Props {
   /** Nome da página (ex.: "Pergolado de madeira"). Vazio = home ("site principal"). */
   pagina?: string;
 }
 const { pagina } = Astro.props;
+// Página de produto: "Olá, vim pelo site e quero saber sobre o …"
+const produto = produtoDaPagina(Astro.url.pathname);
 ---
 
 <a
   class="wa-flutuante"
-  href={whatsappFlutuanteUrl(pagina)}
+  href={whatsappFlutuanteUrl(pagina, produto)}
   target="_blank"
   rel="noopener"
   aria-label="Falar com a Saraiva Design no WhatsApp"

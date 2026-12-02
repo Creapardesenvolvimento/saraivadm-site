@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/img/logo-saraiva.png';
-import { menuPrincipal, whatsappUrl } from '../data/site';
+import { menuPrincipal, whatsappUrl, produtoDaPagina, mensagemProduto } from '../data/site';
 import IconeWhatsApp from './IconeWhatsApp.astro';
 import { fotoDoMenu } from '../lib/imagemDaPagina';
 import { fundoBranco } from '../lib/fundoBranco';
@@ -11,6 +11,8 @@ interface Props {
   sobreposto?: boolean;
 }
 const { sobreposto = false } = Astro.props;
+// Na página de um produto, o botão Atendimento já fala do produto
+const produtoAtual = produtoDaPagina(Astro.url.pathname);
 const atual = Astro.url.pathname;
 // No menu lateral do celular, o grupo da página atual já começa aberto
 const grupoAtual = (filhos: { href: string }[]) => filhos.some((f) => f.href === atual);
@@ -96,7 +98,7 @@ const grupoAtual = (filhos: { href: string }[]) => filhos.some((f) => f.href ===
           )
         }
       </ul>
-      <a class="btn btn--verde btn--pequeno sar-btn" href={whatsappUrl()} target="_blank" rel="noopener"><IconeWhatsApp />Atendimento</a>
+      <a class="btn btn--verde btn--pequeno sar-btn" href={produtoAtual ? whatsappUrl(mensagemProduto(produtoAtual)) : whatsappUrl()} target="_blank" rel="noopener"><IconeWhatsApp />Atendimento</a>
     </nav>
   </div>
 </header>

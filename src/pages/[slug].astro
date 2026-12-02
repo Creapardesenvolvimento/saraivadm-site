@@ -15,7 +15,7 @@ import PortfolioGaleria from '../components/PortfolioGaleria.astro';
 import ProjetosDetalhados from '../components/ProjetosDetalhados.astro';
 import VideosObra from '../components/VideosObra.astro';
 import { destaques, provisorio } from '../data/projetos';
-import { site, whatsappUrl, paginaVisivel } from '../data/site';
+import { site, whatsappUrl, mensagemProduto, produtoDaPagina, paginaVisivel } from '../data/site';
 import { catalogo, type ProdutoCatalogo } from '../data/catalogo';
 import { colunasPara } from '../lib/colunas';
 import { fundoBranco } from '../lib/fundoBranco';
@@ -54,7 +54,12 @@ const artigo = slug === 'pergokit' ? { com: 'o', quer: 'um', de: 'do' } : nomePr
 const comNome = artigo ? `${artigo.com} ${nome}` : nomeMin;
 const quer = artigo ? `${artigo.quer} ${nome}` : nomeMin;
 const deNome = artigo ? `${artigo.de} ${nome}` : `de ${nomeMin}`;
-const msg = (sobre = nomeMin) => whatsappUrl(`Olá! Vim do site e quero saber mais sobre ${sobre}.`);
+// WhatsApp: "Olá, vim pelo site e quero saber sobre o <produto>." (com texto próprio, usa o texto)
+const produtoMsg = produtoDaPagina(`/${slug}/`) ?? nome;
+const msg = (sobre?: string) => whatsappUrl(sobre ? `Olá, vim pelo site e quero saber sobre ${sobre}.` : mensagemProduto(produtoMsg));
+// uso que já diz o produto ("Pergolado para área gourmet") vai como está; senão, "o forro de palha para varanda"
+const msgUso = (uso: string) =>
+  whatsappUrl(/^(pergolado|forro|deck|piso|painel|cobertura|telha|brise)/i.test(uso) ? mensagemProduto(uso) : mensagemProduto(produtoMsg).replace(/\.$/, ` para ${uso.toLowerCase()}.`));
 
 // Fundo alternado (branco / bege) entre as seções
 // Âncora de cada seção pelo título (ex.: #onde-usar-a-madeira-laminada-colada), para links "o que você vai ver"
@@ -269,7 +274,7 @@ if (duvidas) {
                       <div class="pm-uso__texto">
                         <h3>{u.titulo}</h3>
                         <div set:html={u.html} />
-                        <a class="pm-link" href={msg(u.titulo.toLowerCase())} target="_blank" rel="noopener">
+                        <a class="pm-link" href={msgUso(u.titulo)} target="_blank" rel="noopener">
                           Quero saber mais →
                         </a>
                       </div>

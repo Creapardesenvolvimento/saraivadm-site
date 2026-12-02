@@ -17,7 +17,9 @@ export interface ProdutoCatalogo {
   alt: string;
 }
 
+// Pergolado de madeira em primeiro (pedido do cliente, 02/12/2026)
 const todos: ProdutoCatalogo[] = [
+  { nome: 'Pergolado de madeira', href: '/pergolado-de-madeira/', img: imgPergoladoMadeira, alt: 'Pergolado de madeira em jardim' },
   { nome: 'Pergolado metálico', href: '/pergolado-metalico/', img: imgPergoladoMetalico, alt: 'Pergolado metálico com cobertura em área de lazer' },
   { nome: 'Forro de madeira', href: '/forro-de-madeira/', img: imgForroMadeira, alt: 'Forro de madeira ripado em varanda' },
   { nome: 'Forro de bambu', href: '/forro-em-esteiras-de-bambu/', img: imgForroBambu, alt: 'Forro de bambu natural em área externa' },
@@ -26,7 +28,6 @@ const todos: ProdutoCatalogo[] = [
   { nome: 'Coberturas', href: '/cobertura-para-pergolado/', img: imgCoberturas, alt: 'Cobertura para pergolado em área gourmet' },
   { nome: 'Decks', href: '/deck-de-madeira/', img: imgDecks, alt: 'Deck de madeira ao redor de piscina' },
   { nome: 'Pergolados MLC', href: '/mlc/', img: imgMlc, alt: 'Pergolado em madeira laminada colada (MLC)' },
-  { nome: 'Pergolado de madeira', href: '/pergolado-de-madeira/', img: imgPergoladoMadeira, alt: 'Pergolado de madeira em jardim' },
 ];
 
 export const catalogo = todos.filter((p) => paginaVisivel(p.href));

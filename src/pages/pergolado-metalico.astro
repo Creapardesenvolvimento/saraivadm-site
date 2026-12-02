@@ -9,7 +9,7 @@ import Galeria from '../components/Galeria.astro';
 import Acordeao from '../components/Acordeao.astro';
 import ProdutosGrid from '../components/ProdutosGrid.astro';
 import ContactForm from '../components/ContactForm.astro';
-import { site, whatsappUrl } from '../data/site';
+import { site, whatsappUrl, mensagemProduto, produtoDaPagina } from '../data/site';
 import { catalogo } from '../data/catalogo';
 import conteudo from '../data/produtos/pergolado-metalico.json';
 import '../styles/produto.css';
@@ -41,7 +41,12 @@ const seo = {
   description:
     'Pergolado metálico sob medida em aço carbono com tratamento anticorrosivo, telha PergoConfort e forro de palha ou bambu. Atendemos SP e todo o Brasil.',
 };
-const msg = (sobre = 'pergolado metálico') => whatsappUrl(`Olá! Vim do site e quero saber mais sobre ${sobre}.`);
+// WhatsApp: "Olá, vim pelo site e quero saber sobre o <produto>." (com texto próprio, usa o texto)
+const produtoMsg = 'Pergolado metálico';
+const msg = (sobre?: string) => whatsappUrl(sobre ? `Olá, vim pelo site e quero saber sobre ${sobre}.` : mensagemProduto(produtoMsg));
+// uso que já diz o produto ("Pergolado para área gourmet") vai como está; senão, "o forro de palha para varanda"
+const msgUso = (uso: string) =>
+  whatsappUrl(/^(pergolado|forro|deck|piso|painel|cobertura|telha|brise)/i.test(uso) ? mensagemProduto(uso) : mensagemProduto(produtoMsg).replace(/\.$/, ` para ${uso.toLowerCase()}.`));
 // Link do folder (PDF). TODO: hospedar uma versão comprimida no próprio site (o atual tem 133 MB).
 const folderUrl = 'https://saraivadm.com.br/wp-content/uploads/2025/05/FOLDER-PERGOLADO-METALICO-2025.pdf';
 
@@ -184,7 +189,7 @@ const schema = [
               <div class="pm-uso__texto">
                 <h3>{u.titulo}</h3>
                 <div set:html={u.html} />
-                <a class="pm-link" href={msg(u.titulo.toLowerCase())} target="_blank" rel="noopener">
+                <a class="pm-link" href={msgUso(u.titulo)} target="_blank" rel="noopener">
                   Quero saber mais sobre esse pergolado →
                 </a>
               </div>

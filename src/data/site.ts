@@ -11,8 +11,10 @@ export const site = {
     'Projetos sob medida em madeira e aço para transformar áreas externas. Pergolados, coberturas, forros e piso de madeira, desenvolvidos com técnica, qualidade e atenção aos detalhes.',
 
   telefones: [
-    { exibicao: '19 99436 4575', whatsapp: '5519994364575', tel: '+5519994364575' },
-    { exibicao: '19 4141 2204', whatsapp: '551941412204', tel: '+551941412204' },
+    // WhatsApp comercial (cliente, 02/12/2026): usado em todos os botões de WhatsApp do site
+    { exibicao: '19 99469 3750', whatsapp: '5519994693750', tel: '+5519994693750' },
+    // Telefone fixo (sem WhatsApp)
+    { exibicao: '19 4141 2204', whatsapp: null, tel: '+551941412204' },
   ],
 
   endereco: {
@@ -42,6 +44,34 @@ export const whatsappUrl = (
   mensagem = 'Olá! Vim pelo site e gostaria de um orçamento.',
 ) => `https://wa.me/${site.telefones[0].whatsapp}?text=${encodeURIComponent(mensagem)}`;
 
+/** Artigo para o nome do produto: "o pergolado de madeira", "a PergoConfort", "os pisos de madeira" */
+const artigoDe = (nome: string) => {
+  const n = nome.toLowerCase();
+  if (/^pisos/.test(n)) return 'os';
+  if (/^(cobertura|telha|pergoconfort|pergoplac|madeira laminada)/.test(n)) return 'a';
+  return 'o';
+};
+
+/** Mensagem de WhatsApp das páginas de produto (pedido do cliente, 02/12/2026):
+ *  "Olá, vim pelo site e quero saber sobre o pergolado de madeira." */
+export const mensagemProduto = (nome: string) => {
+  const proprio = /^Pergo(?!lado)/.test(nome); // PergoConfort, Pergokit (não "Pergolado")
+  const texto = proprio ? nome : nome.charAt(0).toLowerCase() + nome.slice(1);
+  return `Olá, vim pelo site e quero saber sobre ${artigoDe(nome)} ${texto}.`;
+};
+
+/** Nome do produto da página (pelo endereço), se for uma página de produto do menu */
+export const produtoDaPagina = (caminho: string): string | undefined => {
+  const nomes: Record<string, string> = { '/deck-de-madeira/': 'Deck de madeira', '/mlc/': 'Pergolado em MLC' };
+  if (nomes[caminho]) return nomes[caminho];
+  for (const item of menuCompleto) {
+    if (item.href === caminho) return item.label;
+    const filho = item.filhos?.find((f) => f.href === caminho);
+    if (filho) return filho.label;
+  }
+  return undefined;
+};
+
 /** Mensagem do botão flutuante: diz de qual página o cliente veio. Sem página = home. */
 export const mensagemFlutuante = (pagina?: string) =>
   pagina
@@ -49,9 +79,9 @@ export const mensagemFlutuante = (pagina?: string) =>
     : 'Olá, estou no site principal, quero saber mais informações';
 
 /** Link do botão flutuante, no formato api.whatsapp.com pedido pelo cliente. */
-export const whatsappFlutuanteUrl = (pagina?: string) =>
+export const whatsappFlutuanteUrl = (pagina?: string, produto?: string) =>
   `https://api.whatsapp.com/send/?phone=${site.telefones[0].whatsapp}&text=${encodeURIComponent(
-    mensagemFlutuante(pagina),
+    produto ? mensagemProduto(produto) : mensagemFlutuante(pagina),
   )}&type=phone_number&app_absent=0`;
 
 export const mapsUrl =`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
