@@ -347,3 +347,7 @@ main :where(p, li):not(:where(
   -webkit-hyphens: auto;
   hyphens: auto;
 }
+/* última linha quase cheia também vai até a margem (ver src/scripts/justifica.ts) */
+main .just-cheia {
+  text-align-last: justify;
+}
