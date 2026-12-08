@@ -15,7 +15,8 @@ const { sobreposto = false } = Astro.props;
 const produtoAtual = produtoDaPagina(Astro.url.pathname);
 const atual = Astro.url.pathname;
 // No menu lateral do celular, o grupo da página atual já começa aberto
-const grupoAtual = (filhos: { href: string }[]) => filhos.some((f) => f.href === atual);
+const grupoAtual = (filhos: { href: string; sub?: { href: string }[] }[]) =>
+  filhos.some((f) => f.href === atual || f.sub?.some((x) => x.href === atual));
 ---
 
 <header class:list={['sar-header', { 'sar-header--sobreposto': sobreposto }]}>
@@ -70,6 +71,29 @@ const grupoAtual = (filhos: { href: string }[]) => filhos.some((f) => f.href ===
                     <ul class="sar-mega__grid">
                       {item.filhos.map((f) => {
                         const foto = fotoDoMenu(f.href);
+                        // cartão com subitens (Forro de madeira → ripado e lambril): a foto e o nome levam ao primeiro
+                        if (f.sub)
+                          return (
+                            <li class="sar-mega__grupo">
+                              <a class="sar-mega__card" href={f.href} tabindex="-1" aria-hidden="true">
+                                {foto && (
+                                  <span class="sar-mega__foto">
+                                    <Image src={foto} alt="" widths={[240, 480]} sizes="200px" loading="lazy" quality={90} />
+                                  </span>
+                                )}
+                                <span class="sar-mega__nome">{f.label}</span>
+                              </a>
+                              <ul class="sar-mega__sub" aria-label={f.label}>
+                                {f.sub.map((x) => (
+                                  <li>
+                                    <a href={x.href} aria-current={atual === x.href ? 'page' : undefined}>
+                                      {x.label}
+                                    </a>
+                                  </li>
+                                ))}
+                              </ul>
+                            </li>
+                          );
                         return (
                           <li>
                             <a class="sar-mega__card" href={f.href} aria-current={atual === f.href ? 'page' : undefined}>
@@ -390,6 +414,29 @@ const grupoAtual = (filhos: { href: string }[]) => filhos.some((f) => f.href ===
     object-fit: contain;
     padding: 8px;
     box-sizing: border-box;
+  }
+  .sar-mega__sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .sar-mega__sub a {
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid #d9cfc1;
+    border-radius: 999px;
+    font-size: 12.5px;
+    color: var(--sar-marrom-escuro);
+    text-decoration: none;
+  }
+  .sar-mega__sub a:hover,
+  .sar-mega__sub a:focus-visible,
+  .sar-mega__sub a[aria-current='page'] {
+    background: var(--sar-bege);
+    border-color: var(--sar-marrom);
   }
   .sar-mega__nome {
     display: block;

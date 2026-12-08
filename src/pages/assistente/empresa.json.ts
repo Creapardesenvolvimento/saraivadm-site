@@ -3,7 +3,7 @@ import { site, menuPrincipal, mapsUrl } from '../../data/site';
 
 export function GET() {
   const produtos = menuPrincipal.flatMap((item) =>
-    item.filhos ? item.filhos.map((f) => ({ nome: f.label, url: f.href, grupo: item.label })) : [{ nome: item.label, url: item.href ?? '', grupo: item.label }],
+    item.filhos ? item.filhos.flatMap((f) => (f.sub ?? [f]).map((x) => ({ nome: x.label, url: x.href, grupo: item.label }))) : [{ nome: item.label, url: item.href ?? '', grupo: item.label }],
   );
   return new Response(
     JSON.stringify({

@@ -66,8 +66,11 @@ export const produtoDaPagina = (caminho: string): string | undefined => {
   if (nomes[caminho]) return nomes[caminho];
   for (const item of menuCompleto) {
     if (item.href === caminho) return item.label;
-    const filho = item.filhos?.find((f) => f.href === caminho);
-    if (filho) return filho.label;
+    for (const f of item.filhos ?? []) {
+      const sub = f.sub?.find((x) => x.href === caminho);
+      if (sub) return sub.label;
+      if (f.href === caminho) return f.label;
+    }
   }
   return undefined;
 };
@@ -95,7 +98,8 @@ export interface ItemMenu {
   href?: string;
   /** Texto curto do mega menu (desktop) */
   descricao?: string;
-  filhos?: { label: string; href: string; descricao?: string }[];
+  /** sub: links dentro de um cartão do menu (ex.: Forro de madeira → Forro ripado e Forro de lambril) */
+  filhos?: { label: string; href: string; descricao?: string; sub?: { label: string; href: string }[] }[];
 }
 
 // Páginas ocultas: continuam no ar pelo endereço direto, mas saem do menu, do rodapé,
@@ -141,9 +145,16 @@ const menuCompleto: ItemMenu[] = [
     filhos: [
       { label: 'Forro de palha', href: '/forro-de-palha/', descricao: 'Natural e sintético, coleções exclusivas' },
       { label: 'Forro de bambu', href: '/forro-em-esteiras-de-bambu/', descricao: 'Esteiras artesanais tratadas' },
-      { label: 'Forro de madeira', href: '/forro-de-madeira/', descricao: 'Madeira nobre sob medida' },
-      { label: 'Forro ripado', href: '/forro-ripado/', descricao: 'Visual moderno com ripas de madeira' },
-      { label: 'Forro de lambril', href: '/forro-de-lambril/', descricao: 'Clássico e aconchegante' },
+      // Forro de madeira agrupa o ripado e o lambril (cliente, 08/12/2026)
+      {
+        label: 'Forro de madeira',
+        href: '/forro-ripado/',
+        descricao: 'Madeira nobre sob medida',
+        sub: [
+          { label: 'Forro ripado', href: '/forro-ripado/' },
+          { label: 'Forro de lambril', href: '/forro-de-lambril/' },
+        ],
+      },
     ],
   },
   { label: 'Pisos de madeira', href: '/pisos-de-madeira/' },
