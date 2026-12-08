@@ -91,6 +91,11 @@
    ]
   },
   {
+   "tipo": "folder",
+   "href": "/catalogos/catalogo-painel-ripado.pdf",
+   "capa": "capa-catalogo-2026.jpg"
+  },
+  {
    "tipo": "acordeao",
    "titulo": "Dicas, estilos e cuidados ao montar o seu Painel Ripado",
    "intro": null,

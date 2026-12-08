@@ -19,7 +19,7 @@ import capaVideo from '../assets/img/pergolado-de-madeira/video-8iL0TCnJZkw.jpg'
 import capaVideo2 from '../assets/img/pergolado-de-madeira/video-FJn8PLWOXPs.jpg';
 import capaVideo3 from '../assets/img/pergolado-de-madeira/video-OXuauDAjbZM.jpg';
 import capaVideo4 from '../assets/img/pergolado-de-madeira/video-MN-aw4iKUa8.jpg';
-import folderCapa from '../assets/img/pergolado-de-madeira/folder-capa.png';
+import folderCapa from '../assets/img/pergolado-de-madeira/capa-catalogo-2026.jpg';
 import p1 from '../assets/img/pergolado-de-madeira/projeto-1.webp';
 import p2 from '../assets/img/pergolado-de-madeira/projeto-2.webp';
 import p3 from '../assets/img/pergolado-de-madeira/projeto-3.webp';
@@ -54,7 +54,7 @@ const msg = (sobre?: string) => whatsappUrl(sobre ? `Olá, vim pelo site e quero
 const msgUso = (uso: string) =>
   whatsappUrl(/^(pergolado|forro|deck|piso|painel|cobertura|telha|brise)/i.test(uso) ? mensagemProduto(uso) : mensagemProduto(produtoMsg).replace(/\.$/, ` para ${uso.toLowerCase()}.`));
 // Link do folder (PDF). TODO: hospedar uma versão comprimida no próprio site.
-const folderUrl = 'https://saraivadm.com.br/wp-content/uploads/2025/05/FOLDER-PERGOLADO-DE-MADEIRA-2025.pdf';
+const folderUrl = '/catalogos/catalogo-pergolado-de-madeira.pdf';
 
 const projetos = [p1, p2, p3, p4, p5, p6, p7, p8].map((src, i) => ({ src, alt: `Projeto de pergolado de madeira Saraiva Design ${i + 1}` }));
 

@@ -16,7 +16,7 @@ import '../styles/produto.css';
 
 import hero from '../assets/img/pergolado-metalico/hero.jpg';
 import intro from '../assets/img/pergolado-metalico/intro.jpg';
-import folderCapa from '../assets/img/pergolado-metalico/folder-capa.webp';
+import folderCapa from '../assets/img/pergolado-metalico/capa-catalogo-2026.jpg';
 import capaVideo1 from '../assets/img/pergolado-metalico/video-CcLtjQVucRw.jpg';
 import capaVideo2 from '../assets/img/pergolado-metalico/video-jnhUkOk38S4.jpg';
 import capaVideo3 from '../assets/img/pergolado-metalico/video-R46swYFV-gg.jpg';
@@ -48,7 +48,7 @@ const msg = (sobre?: string) => whatsappUrl(sobre ? `Olá, vim pelo site e quero
 const msgUso = (uso: string) =>
   whatsappUrl(/^(pergolado|forro|deck|piso|painel|cobertura|telha|brise)/i.test(uso) ? mensagemProduto(uso) : mensagemProduto(produtoMsg).replace(/\.$/, ` para ${uso.toLowerCase()}.`));
 // Link do folder (PDF). TODO: hospedar uma versão comprimida no próprio site (o atual tem 133 MB).
-const folderUrl = 'https://saraivadm.com.br/wp-content/uploads/2025/05/FOLDER-PERGOLADO-METALICO-2025.pdf';
+const folderUrl = '/catalogos/catalogo-pergolado-metalico.pdf';
 
 const projetos = [p1, p2, p3, p4, p5, p6, p7, p8].map((src, i) => ({ src, alt: `Projeto de pergolado metálico Saraiva Design ${i + 1}` }));
 

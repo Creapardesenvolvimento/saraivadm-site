@@ -1,15 +1,18 @@
 // Folders e tabelas de preço em PDF. Os arquivos ainda estão no WordPress atual.
 // TODO: antes de desligar o WordPress, copiar (e comprimir) os PDFs para public/downloads/ e trocar os links.
 import { paginaVisivel } from './site';
-import capaPergoladoMadeira from '../assets/img/institucional/cat-pergolado-de-madeira.jpg';
+import novaPergoladoMadeira from '../assets/img/catalogos/catalogo-pergolado-de-madeira.jpg';
+import novaPergoladoMetalico from '../assets/img/catalogos/catalogo-pergolado-metalico.jpg';
+import novaMlc from '../assets/img/catalogos/catalogo-mlc.jpg';
+import novaPergoconfort from '../assets/img/catalogos/catalogo-pergoconfort.jpg';
+import novaPalha from '../assets/img/catalogos/catalogo-forro-de-palha.jpg';
+import novaBambu from '../assets/img/catalogos/catalogo-forro-de-bambu.jpg';
+import novaPisos from '../assets/img/catalogos/catalogo-pisos-de-madeira.jpg';
+import novaDeck from '../assets/img/catalogos/catalogo-deck-de-madeira.jpg';
+import novaPainel from '../assets/img/catalogos/catalogo-painel-ripado.jpg';
 import capaInstitucional from '../assets/img/institucional/cat-institucional.jpg';
-import capaPergoladoMetalico from '../assets/img/institucional/cat-pergolado-metalico.jpg';
-import capaBambu from '../assets/img/institucional/cat-forro-de-bambu.jpg';
-import capaDeck from '../assets/img/institucional/cat-deck-de-madeira.jpg';
 import capaForroMadeira from '../assets/img/institucional/cat-forro-de-madeira.jpg';
 import capaCobertura from '../assets/img/institucional/cat-cobertura.jpg';
-import capaPalha from '../assets/img/institucional/cat-forro-de-palha.jpg';
-import capaPainel from '../assets/img/institucional/cat-painel-ripado.jpg';
 import capaPergoconfortMax from '../assets/img/institucional/cat-pergoconfort-max.png';
 import tabBambu from '../assets/img/institucional/tab-bambu.jpg';
 import tabPalhaNatural from '../assets/img/institucional/tab-palha-natural.jpg';
@@ -25,17 +28,22 @@ export interface Catalogo {
   produto?: string;
 }
 
+// Catálogos 2026 (enviados pelo cliente em 08/12/2026), servidos pelo próprio site em public/catalogos/
+const C = '/catalogos/';
 const todosFolders: Catalogo[] = [
   { titulo: 'Institucional', capa: capaInstitucional, pdf: U + '2025/03/FOLDER-INSTITUCIONAL-2025.pdf', produto: '/institucional/' },
-  { titulo: 'Pergolado de madeira', capa: capaPergoladoMadeira, pdf: U + '2025/03/FOLDER-PERGOLADO-DE-MADEIRA-2025.pdf', produto: '/pergolado-de-madeira/' },
-  { titulo: 'Pergolado metálico', capa: capaPergoladoMetalico, pdf: U + '2026/07/PERGOLADO-METALICO-2026_compressed.pdf', produto: '/pergolado-metalico/' },
+  { titulo: 'Pergolado de madeira', capa: novaPergoladoMadeira, pdf: C + 'catalogo-pergolado-de-madeira.pdf', produto: '/pergolado-de-madeira/' },
+  { titulo: 'Pergolado metálico', capa: novaPergoladoMetalico, pdf: C + 'catalogo-pergolado-metalico.pdf', produto: '/pergolado-metalico/' },
+  { titulo: 'Pergolado em MLC', capa: novaMlc, pdf: C + 'catalogo-mlc.pdf', produto: '/mlc/' },
   { titulo: 'Cobertura para pergolado', capa: capaCobertura, pdf: U + '2025/03/FOLDER-COBERTURA-PERGOLADO-2025.pdf', produto: '/cobertura-para-pergolado/' },
+  { titulo: 'PergoConfort', capa: novaPergoconfort, pdf: C + 'catalogo-pergoconfort.pdf', produto: '/pergoconfort/' },
   { titulo: 'PergoConfort Max', capa: capaPergoconfortMax, pdf: U + '2026/07/PERGOCONFORT-MAX-2026_compressed.pdf', produto: '/pergoconfort-max/' },
-  { titulo: 'Forro de palha', capa: capaPalha, pdf: U + '2026/07/FORRO-DE-PALHA-2026_compressed.pdf', produto: '/forro-de-palha/' },
-  { titulo: 'Forro de bambu', capa: capaBambu, pdf: U + '2026/05/Folder-Forro-de-Bambu.pdf', produto: '/forro-em-esteiras-de-bambu/' },
+  { titulo: 'Forro de palha', capa: novaPalha, pdf: C + 'catalogo-forro-de-palha.pdf', produto: '/forro-de-palha/' },
+  { titulo: 'Forro de bambu', capa: novaBambu, pdf: C + 'catalogo-forro-de-bambu.pdf', produto: '/forro-em-esteiras-de-bambu/' },
   { titulo: 'Forro de madeira', capa: capaForroMadeira, pdf: U + '2025/03/FOLDER-FORRO-DE-MADEIRA-2025.pdf', produto: '/forro-de-madeira/' },
-  { titulo: 'Deck de madeira', capa: capaDeck, pdf: U + '2025/03/FOLDER-DECK-DE-MADEIRA-2025.pdf', produto: '/deck-de-madeira/' },
-  { titulo: 'Painel ripado', capa: capaPainel, pdf: U + '2025/05/FOLDER-PAINEL-RIPADO-2025.pdf', produto: '/painel-ripado/' },
+  { titulo: 'Pisos de madeira', capa: novaPisos, pdf: C + 'catalogo-pisos-de-madeira.pdf', produto: '/pisos-de-madeira/' },
+  { titulo: 'Deck de madeira', capa: novaDeck, pdf: C + 'catalogo-deck-de-madeira.pdf', produto: '/deck-de-madeira/' },
+  { titulo: 'Painel ripado', capa: novaPainel, pdf: C + 'catalogo-painel-ripado.pdf', produto: '/painel-ripado/' },
 ];
 // folders de páginas ocultas (ex.: Forro de madeira) não aparecem
 export const folders = todosFolders.filter((c) => !c.produto || paginaVisivel(c.produto));
