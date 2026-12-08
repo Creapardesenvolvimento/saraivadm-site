@@ -9,6 +9,11 @@ import Depoimentos from '../components/Depoimentos.astro';
 import { catalogo } from '../data/catalogo';
 import { site, whatsappUrl, mapsUrl, wazeUrl } from '../data/site';
 import { getPosts } from '../lib/blog';
+import seloDof from '../assets/img/selos/selo-dof-madeira-legal.jpg';
+import seloIbama from '../assets/img/selos/selo-ibama.svg';
+import seloFsc from '../assets/img/selos/selo-fsc.png';
+import seloPefc from '../assets/img/selos/selo-pefc.png';
+import seloVcs from '../assets/img/selos/selo-verified-carbon-standard.png';
 
 import hero from '../assets/img/hero-pergolado-piscina.jpg';
 import logo from '../assets/img/logo-saraiva.png';
@@ -71,7 +76,15 @@ const diferenciais = [
 
 const posts = (await getPosts()).slice(0, 3);
 
-// Selos de sustentabilidade (textos da página Institucional). Trocar pelas artes oficiais quando o cliente enviar.
+// Logos dos selos (enviados pelo cliente, 08/12/2026)
+const logosSelos = [
+  { img: seloDof, alt: 'Madeira Legal: produto com DOF, Documento de Origem Florestal emitido pelo IBAMA' },
+  { img: seloIbama, alt: 'IBAMA' },
+  { img: seloFsc, alt: 'FSC: a marca da gestão florestal responsável' },
+  { img: seloPefc, alt: 'PEFC' },
+  { img: seloVcs, alt: 'Verified Carbon Standard', alto: 64 },
+];
+// Selos de sustentabilidade (textos da página Institucional)
 const selos = [
   { t: 'DOF / IBAMA', d: 'Documento de Origem Florestal em toda madeira nativa.', icone: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8.5 14.5l2.5 2.5 4.5-4.5' },
   { t: 'Plano de Manejo', d: 'Madeira de florestas com manejo licenciado por órgão ambiental.', icone: 'M12 22V12M12 12c0-5 3-8 8-9-1 5-4 8-8 9zM12 15c0-4-2.5-6.5-7-7.5 1 4 3 6.5 7 7.5z' },
@@ -266,6 +279,15 @@ const schema = [
         }
       </ul>
     </div>
+    <ul class="sar-wrap sar-selos__logos" aria-label="Selos e certificações">
+      {
+        logosSelos.map((x) => (
+          <li>
+            <Image src={x.img} alt={x.alt} height={x.alto ?? 112} quality={92} />
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <Depoimentos />
@@ -543,6 +565,18 @@ const schema = [
   .sar-selos__lista svg { width: 56px; height: 56px; padding: 12px; box-sizing: border-box; border: 1.5px solid var(--sar-oliva-escuro); border-radius: 50%; fill: none; stroke: var(--sar-oliva-escuro); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
   .sar-selos__lista strong { margin-top: 16px; font-family: var(--fonte-titulos); font-size: 17px; font-weight: 600; color: var(--sar-marrom-escuro); }
   .sar-selos__lista span { margin-top: 6px; font-size: 14px; line-height: 1.5; color: #5b4a43; }
+  .sar-selos__logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px clamp(28px, 4vw, 56px);
+    list-style: none;
+    margin: clamp(36px, 4vw, 56px) auto 0;
+    padding-top: clamp(28px, 3vw, 40px);
+    border-top: 1px solid rgba(106, 113, 72, 0.25);
+  }
+  .sar-selos__logos :global(img) { display: block; width: auto; max-width: 240px; height: auto; max-height: 112px; mix-blend-mode: multiply; }
   @media (max-width: 900px) {
     .sar-selos__inner { grid-template-columns: 1fr; }
   }
@@ -551,6 +585,7 @@ const schema = [
     .sar-selos__lista li { flex-direction: row; text-align: left; align-items: center; gap: 0 16px; display: grid; grid-template-columns: 56px 1fr; }
     .sar-selos__lista svg { grid-row: span 2; }
     .sar-selos__lista strong { margin-top: 0; }
+    .sar-selos__logos :global(img) { max-height: 64px; max-width: 150px; }
     .sar-selos__lista span { margin-top: 2px; }
   }
 
