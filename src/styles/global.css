@@ -334,3 +334,16 @@ html.js-anima [data-revelar].is-visivel {
 .pm-folder .titulo-secao {
   color: #fff;
 }
+
+/* ===== Textos justificados em todo o conteúdo (pedido do cliente, 08/12/2026) =====
+   Especificidade baixa: componentes que alinham o próprio texto continuam valendo.
+   Ficam fora os textos centralizados de propósito (capa, títulos de seção, formulário, números, selos, legendas). */
+main :where(p, li):not(:where(
+  .ph *, .sar-hero *, .pm-head *, .vo__head *, .dep__head *, .sar-produtos__head *, .sar-projetos__head *,
+  .sar-form__sub, .sar-form__aviso, .sar-stats *, .sar-selos__lista *, .sar-selos__logos *, .in-estrutura *, .in-numeros *,
+  .pm-video *, .in-proj__mais, .pm-folder__solo *, .pj-vazio, .pm-fluxo__texto--centro *, .pm-indice *, .gal *, nav *
+)) {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
