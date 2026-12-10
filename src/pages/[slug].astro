@@ -361,7 +361,7 @@ if (duvidas) {
                 if (b.t === 'sub') return <h3 class="pm-fluxo__sub">{b.texto}</h3>;
                 if (b.t === 'img' && img(b.arquivo))
                   return <Image src={img(b.arquivo)!} alt={b.alt} widths={[700, 1200, 1920]} sizes={ehMascote(b.arquivo) ? '300px' : '(max-width: 1000px) 100vw, 1180px'} class:list={['pm-fluxo__img', { 'pm-fluxo__img--mascote': ehMascote(b.arquivo), 'img--branca': fundoBranco(b.arquivo) }]} quality={90} />;
-                if (b.t === 'galeria' && slug === 'antes-depois') return <AntesDepois fotos={b.fotos.filter((f: any) => img(f.arquivo))} />;
+                if (b.t === 'galeria' && slug === 'antes-depois') return <AntesDepois />;
                 if (b.t === 'galeria' && ehPortfolio) return <PortfolioGaleria fotos={fotosPortfolio} />;
                 if (b.t === 'galeria') {
                   const fotos = b.fotos.filter((f: any) => img(f.arquivo)).map((f: any) => ({ src: img(f.arquivo)!, alt: f.alt }));

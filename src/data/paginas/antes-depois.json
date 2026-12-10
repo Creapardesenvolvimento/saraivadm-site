@@ -36,12 +36,8 @@
   {
    "tipo": "conteudo",
    "titulo": "Veja as transformações feitas pela Saraiva Design em Madeiras e Aços",
-   "lead": null,
+   "lead": "Passe o mouse (ou arraste o dedo) sobre as fotos e veja o antes virar depois. Clique em ampliar para ver em tela cheia.",
    "blocos": [
-    {
-     "t": "sub",
-     "texto": "Diversas transformações de ambiente para você se inspirar!"
-    },
     {
      "t": "galeria",
      "fotos": [
