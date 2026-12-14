@@ -11,8 +11,8 @@ export const site = {
     'Projetos sob medida em madeira e aço para transformar áreas externas. Pergolados, coberturas, forros e piso de madeira, desenvolvidos com técnica, qualidade e atenção aos detalhes.',
 
   telefones: [
-    // WhatsApp comercial (cliente, 02/12/2026): usado em todos os botões de WhatsApp do site
-    { exibicao: '19 99469 3750', whatsapp: '5519994693750', tel: '+5519994693750' },
+    // WhatsApp comercial (cliente, 14/12/2026): usado em todos os botões de WhatsApp do site
+    { exibicao: '11 5194 3920', whatsapp: '551151943920', tel: '+551151943920' },
     // Telefone fixo (sem WhatsApp)
     { exibicao: '19 4141 2204', whatsapp: null, tel: '+551941412204' },
   ],
