@@ -59,7 +59,7 @@
     },
     {
      "t": "pdf",
-     "href": "https://saraivadm.com.br/wp-content/uploads/2025/03/FOLDER-COBERTURA-PERGOLADO-2025.pdf",
+     "href": "/catalogos/catalogo-sistema-de-cobertura.pdf",
      "texto": "CATÁLOGO"
     }
    ]
@@ -362,8 +362,8 @@
   },
   {
    "tipo": "folder",
-   "href": "https://saraivadm.com.br/wp-content/uploads/2025/05/FOLDER-COBERTURA-PERGOLADO-2025.pdf",
-   "capa": "020-cobertura-pg1-2048x1478.jpg"
+   "href": "/catalogos/catalogo-sistema-de-cobertura.pdf",
+   "capa": "capa-catalogo-2026.jpg"
   }
  ]
 }

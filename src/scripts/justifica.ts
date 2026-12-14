@@ -16,6 +16,8 @@ function ultimaLinha(p: HTMLElement): number {
 function ajustar() {
   document.querySelectorAll<HTMLElement>('main p, main li').forEach((p) => {
     p.classList.remove('just-cheia');
+    // cartões (li com título, foto ou blocos dentro) não são parágrafo: esticaria os títulos
+    if (p.querySelector('h2, h3, h4, p, div, ul, ol, img, picture, svg')) return;
     if (getComputedStyle(p).textAlign !== 'justify') return;
     const largura = p.clientWidth;
     if (largura && ultimaLinha(p) >= largura * QUASE_CHEIA) p.classList.add('just-cheia');

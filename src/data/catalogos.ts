@@ -11,8 +11,9 @@ import novaPisos from '../assets/img/catalogos/catalogo-pisos-de-madeira.jpg';
 import novaDeck from '../assets/img/catalogos/catalogo-deck-de-madeira.jpg';
 import novaPainel from '../assets/img/catalogos/catalogo-painel-ripado.jpg';
 import capaInstitucional from '../assets/img/institucional/cat-institucional.jpg';
+import novaLambril from '../assets/img/catalogos/catalogo-forro-de-lambril.jpg';
 import capaForroMadeira from '../assets/img/institucional/cat-forro-de-madeira.jpg';
-import capaCobertura from '../assets/img/institucional/cat-cobertura.jpg';
+import novaCobertura from '../assets/img/catalogos/catalogo-sistema-de-cobertura.jpg';
 import capaPergoconfortMax from '../assets/img/institucional/cat-pergoconfort-max.png';
 import tabBambu from '../assets/img/institucional/tab-bambu.jpg';
 import tabPalhaNatural from '../assets/img/institucional/tab-palha-natural.jpg';
@@ -35,12 +36,13 @@ const todosFolders: Catalogo[] = [
   { titulo: 'Pergolado de madeira', capa: novaPergoladoMadeira, pdf: C + 'catalogo-pergolado-de-madeira.pdf', produto: '/pergolado-de-madeira/' },
   { titulo: 'Pergolado metálico', capa: novaPergoladoMetalico, pdf: C + 'catalogo-pergolado-metalico.pdf', produto: '/pergolado-metalico/' },
   { titulo: 'Pergolado em MLC', capa: novaMlc, pdf: C + 'catalogo-mlc.pdf', produto: '/mlc/' },
-  { titulo: 'Cobertura para pergolado', capa: capaCobertura, pdf: U + '2025/03/FOLDER-COBERTURA-PERGOLADO-2025.pdf', produto: '/cobertura-para-pergolado/' },
+  { titulo: 'Sistema de cobertura', capa: novaCobertura, pdf: C + 'catalogo-sistema-de-cobertura.pdf', produto: '/cobertura-para-pergolado/' },
   { titulo: 'PergoConfort', capa: novaPergoconfort, pdf: C + 'catalogo-pergoconfort.pdf', produto: '/pergoconfort/' },
   { titulo: 'PergoConfort Max', capa: capaPergoconfortMax, pdf: U + '2026/07/PERGOCONFORT-MAX-2026_compressed.pdf', produto: '/pergoconfort-max/' },
   { titulo: 'Forro de palha', capa: novaPalha, pdf: C + 'catalogo-forro-de-palha.pdf', produto: '/forro-de-palha/' },
   { titulo: 'Forro de bambu', capa: novaBambu, pdf: C + 'catalogo-forro-de-bambu.pdf', produto: '/forro-em-esteiras-de-bambu/' },
   { titulo: 'Forro de madeira', capa: capaForroMadeira, pdf: U + '2025/03/FOLDER-FORRO-DE-MADEIRA-2025.pdf', produto: '/forro-de-madeira/' },
+  { titulo: 'Forro de madeira lambril', capa: novaLambril, pdf: C + 'catalogo-forro-de-lambril.pdf', produto: '/forro-de-lambril/' },
   { titulo: 'Pisos de madeira', capa: novaPisos, pdf: C + 'catalogo-pisos-de-madeira.pdf', produto: '/pisos-de-madeira/' },
   { titulo: 'Deck de madeira', capa: novaDeck, pdf: C + 'catalogo-deck-de-madeira.pdf', produto: '/deck-de-madeira/' },
   { titulo: 'Painel ripado', capa: novaPainel, pdf: C + 'catalogo-painel-ripado.pdf', produto: '/painel-ripado/' },
