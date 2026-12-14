@@ -216,6 +216,7 @@ if (duvidas) {
 <Base title={p.seo.title} description={p.seo.description} image={hero} schema={schema} pagina={p.nome} noindex={!paginaVisivel(`/${slug}/`)} headerSobreposto>
   <PageHero
     imagem={hero}
+    imagemCelular={img((p.hero as { imagemCelular?: string }).imagemCelular)}
     titulo={p.hero.titulo}
     texto={p.hero.texto ?? undefined}
     trilha={[{ label: 'Início', href: '/' }, { label: nome }]}

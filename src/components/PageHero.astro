@@ -1,10 +1,12 @@
 ---
 // Topo das páginas internas: foto de fundo, trilha (breadcrumb), H1, texto, botões e faixa marrom.
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import IconeWhatsApp from './IconeWhatsApp.astro';
 
 interface Props {
   imagem: ImageMetadata;
+  /** Versão em pé para o celular (opcional), quando o corte da foto larga esconde o principal */
+  imagemCelular?: ImageMetadata;
   titulo: string;
   texto?: string;
   trilha?: { label: string; href?: string }[];
@@ -12,12 +14,16 @@ interface Props {
   /** Itens da faixa marrom (até 4) */
   faixa?: string[];
 }
-const { imagem, titulo, texto, trilha = [], botoes = [], faixa = [] } = Astro.props;
+const { imagem, imagemCelular, titulo, texto, trilha = [], botoes = [], faixa = [] } = Astro.props;
+const celular = imagemCelular && (await getImage({ src: imagemCelular, widths: [480, 832], format: 'webp', quality: 85 }));
 
 ---
 
 <section class="ph">
-  <Image src={imagem} alt="" class="ph__bg" widths={[828, 1280, 1600, 1920, 2400]} sizes="max(100vw, 178vh)" loading="eager" fetchpriority="high" quality={90} />
+  <picture>
+    {celular && <source media="(max-width: 700px) and (orientation: portrait)" srcset={celular.srcSet.attribute} sizes="100vw" type="image/webp" />}
+    <Image src={imagem} alt="" class="ph__bg" widths={[828, 1280, 1600, 1920, 2400]} sizes="max(100vw, 178vh)" loading="eager" fetchpriority="high" quality={90} />
+  </picture>
   <div class="ph__content">
     {
       trilha.length > 0 && (
