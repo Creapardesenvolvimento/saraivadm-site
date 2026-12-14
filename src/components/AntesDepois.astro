@@ -212,7 +212,7 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
       vz.querySelector('.vz__count')!.textContent = `${String(i + 1).padStart(2, '0')} / ${String(lista.length).padStart(2, '0')}`;
       vz.querySelector('h3')!.textContent = detalhe ? `${titulo} – ${detalhe}` : titulo;
       vz.querySelector('.vz__bar p')!.textContent = card.dataset.cat ?? '';
-      const msg = `Olá, vim pelo site e quero uma transformação como a do projeto "${detalhe ? `${titulo} – ${detalhe}` : titulo}" (antes e depois).`;
+      const msg = `Olá, vim do site oficial, estou à procura de uma transformação como a do projeto "${detalhe ? `${titulo} – ${detalhe}` : titulo}" (antes e depois).`;
       wa.href = `https://wa.me/${fone}?text=${encodeURIComponent(msg)}`;
       cmp.varrer?.(250);
     };

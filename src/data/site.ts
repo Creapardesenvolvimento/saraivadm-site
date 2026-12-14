@@ -41,28 +41,33 @@ export const site = {
 
 /** Link de WhatsApp do atendimento principal, com mensagem pronta. */
 export const whatsappUrl = (
-  mensagem = 'Olá! Vim pelo site e gostaria de um orçamento.',
+  mensagem = 'Olá, vim do site oficial e gostaria de um orçamento.',
 ) => `https://wa.me/${site.telefones[0].whatsapp}?text=${encodeURIComponent(mensagem)}`;
 
-/** Artigo para o nome do produto: "o pergolado de madeira", "a PergoConfort", "os pisos de madeira" */
-const artigoDe = (nome: string) => {
-  const n = nome.toLowerCase();
-  if (/^pisos/.test(n)) return 'os';
-  if (/^(cobertura|telha|pergoconfort|pergoplac|madeira laminada)/.test(n)) return 'a';
-  return 'o';
+/** Como cada produto aparece na mensagem de WhatsApp (lista do cliente, 14/12/2026).
+ *  Fora da lista, vai o nome da página. */
+const nomeNaMensagem: Record<string, string> = {
+  'Pergolado em MLC': 'pergolado MLC',
+  'Cobertura para pergolado': 'cobertura',
+  'Telha para pergolado': 'telha',
+  'Forro ripado': 'forro de madeira (ripado)',
+  'Forro de lambril': 'forro de madeira (lambril)',
+  'Pisos de madeira': 'piso de madeira',
+  'Deck de madeira': 'deck',
 };
 
-/** Mensagem de WhatsApp das páginas de produto (pedido do cliente, 02/12/2026):
- *  "Olá, vim pelo site e quero saber sobre o pergolado de madeira." */
+/** "Olá, vim do site oficial, estou à procura de …" */
+export const mensagemProcura = (oque: string) => `Olá, vim do site oficial, estou à procura de ${oque}.`;
+
+/** Mensagem de WhatsApp das páginas de produto: igual em todos os botões da página. */
 export const mensagemProduto = (nome: string) => {
   const proprio = /^Pergo(?!lado)/.test(nome); // PergoConfort, Pergokit (não "Pergolado")
-  const texto = proprio ? nome : nome.charAt(0).toLowerCase() + nome.slice(1);
-  return `Olá, vim pelo site e quero saber sobre ${artigoDe(nome)} ${texto}.`;
+  return mensagemProcura(nomeNaMensagem[nome] ?? (proprio ? nome : nome.charAt(0).toLowerCase() + nome.slice(1)));
 };
 
 /** Nome do produto da página (pelo endereço), se for uma página de produto do menu */
 export const produtoDaPagina = (caminho: string): string | undefined => {
-  const nomes: Record<string, string> = { '/deck-de-madeira/': 'Deck de madeira', '/mlc/': 'Pergolado em MLC' };
+  const nomes: Record<string, string> = { '/deck-de-madeira/': 'Deck de madeira', '/mlc/': 'Pergolado em MLC', '/forro-de-madeira/': 'Forro de madeira' };
   if (nomes[caminho]) return nomes[caminho];
   for (const item of menuCompleto) {
     if (item.href === caminho) return item.label;
@@ -75,11 +80,11 @@ export const produtoDaPagina = (caminho: string): string | undefined => {
   return undefined;
 };
 
-/** Mensagem do botão flutuante: diz de qual página o cliente veio. Sem página = home. */
+/** Mensagem das páginas que não são de produto: diz de qual página o cliente veio. Sem página = home. */
 export const mensagemFlutuante = (pagina?: string) =>
   pagina
-    ? `Olá, estou na página ${pagina} do site, quero saber mais informações`
-    : 'Olá, estou no site principal, quero saber mais informações';
+    ? `Olá, vim do site oficial (página ${pagina}) e quero mais informações.`
+    : 'Olá, vim do site oficial e quero mais informações.';
 
 /** Link do botão flutuante, no formato api.whatsapp.com pedido pelo cliente. */
 export const whatsappFlutuanteUrl = (pagina?: string, produto?: string) =>

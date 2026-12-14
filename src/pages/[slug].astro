@@ -15,7 +15,7 @@ import PortfolioGaleria from '../components/PortfolioGaleria.astro';
 import ProjetosDetalhados from '../components/ProjetosDetalhados.astro';
 import VideosObra from '../components/VideosObra.astro';
 import { destaques, provisorio } from '../data/projetos';
-import { site, whatsappUrl, mensagemProduto, produtoDaPagina, paginaVisivel } from '../data/site';
+import { site, whatsappUrl, mensagemProduto, mensagemFlutuante, produtoDaPagina, paginaVisivel } from '../data/site';
 import { catalogo, type ProdutoCatalogo } from '../data/catalogo';
 import { colunasPara } from '../lib/colunas';
 import { fundoBranco } from '../lib/fundoBranco';
@@ -54,12 +54,9 @@ const artigo = slug === 'pergokit' ? { com: 'o', quer: 'um', de: 'do' } : nomePr
 const comNome = artigo ? `${artigo.com} ${nome}` : nomeMin;
 const quer = artigo ? `${artigo.quer} ${nome}` : nomeMin;
 const deNome = artigo ? `${artigo.de} ${nome}` : `de ${nomeMin}`;
-// WhatsApp: "Olá, vim pelo site e quero saber sobre o <produto>." (com texto próprio, usa o texto)
+// WhatsApp: todos os botões da página usam a mesma mensagem (mensagemProduto)
 const produtoMsg = produtoDaPagina(`/${slug}/`) ?? nome;
-const msg = (sobre?: string) => whatsappUrl(sobre ? `Olá, vim pelo site e quero saber sobre ${sobre}.` : mensagemProduto(produtoMsg));
-// uso que já diz o produto ("Pergolado para área gourmet") vai como está; senão, "o forro de palha para varanda"
-const msgUso = (uso: string) =>
-  whatsappUrl(/^(pergolado|forro|deck|piso|painel|cobertura|telha|brise)/i.test(uso) ? mensagemProduto(uso) : mensagemProduto(produtoMsg).replace(/\.$/, ` para ${uso.toLowerCase()}.`));
+const msg = () => whatsappUrl(mensagemProduto(produtoMsg));
 
 // Fundo alternado (branco / bege) entre as seções
 // Âncora de cada seção pelo título (ex.: #onde-usar-a-madeira-laminada-colada), para links "o que você vai ver"
@@ -223,11 +220,11 @@ if (duvidas) {
     botoes={
       p.botoes?.map((b: any) => ({
         ...b,
-        href: b.href === '__whats__' ? msg('um projeto com a Saraiva Design') : b.href === '__whats_parceria__' ? whatsappUrl('Olá! Sou profissional da área e tenho interesse em parceria com a Saraiva Design.') : b.href,
+        href: b.href === '__whats__' ? whatsappUrl(mensagemFlutuante(nome)) : b.href === '__whats_parceria__' ? whatsappUrl('Olá, vim do site oficial, sou profissional da área e tenho interesse em parceria com a Saraiva Design.') : b.href,
       })) ??
       (institucional
         ? [
-            { label: 'Fale conosco', href: msg('a Saraiva Design'), whatsapp: true },
+            { label: 'Fale conosco', href: whatsappUrl(mensagemFlutuante(nome)), whatsapp: true },
             { label: 'Ver produtos', href: '/#produtos' },
           ]
         : [
@@ -275,7 +272,7 @@ if (duvidas) {
                       <div class="pm-uso__texto">
                         <h3>{u.titulo}</h3>
                         <div set:html={u.html} />
-                        <a class="pm-link" href={msgUso(u.titulo)} target="_blank" rel="noopener">
+                        <a class="pm-link" href={msg()} target="_blank" rel="noopener">
                           Quero saber mais →
                         </a>
                       </div>

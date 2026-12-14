@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/img/logo-saraiva.png';
-import { menuPrincipal, whatsappUrl, produtoDaPagina, mensagemProduto } from '../data/site';
+import { menuPrincipal, whatsappUrl, produtoDaPagina, mensagemProduto, mensagemProcura } from '../data/site';
 import IconeWhatsApp from './IconeWhatsApp.astro';
 import { fotoDoMenu } from '../lib/imagemDaPagina';
 import { fundoBranco } from '../lib/fundoBranco';
@@ -61,7 +61,7 @@ const grupoAtual = (filhos: { href: string; sub?: { href: string }[] }[]) =>
                       {item.descricao && <p>{item.descricao}</p>}
                       <a
                         class="btn btn--verde btn--pequeno"
-                        href={whatsappUrl(`Olá! Vim pelo site e quero saber mais sobre ${item.label === 'Outros' ? 'os produtos da Saraiva' : item.label.toLowerCase()}.`)}
+                        href={whatsappUrl(mensagemProcura(item.label === 'Outros' ? 'produtos em madeira' : item.label.toLowerCase()))}
                         target="_blank"
                         rel="noopener"
                       >

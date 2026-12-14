@@ -52,7 +52,7 @@ const schema = [
             site.telefones.map((t) => (
               <p class="ct-linha">
                 {t.whatsapp ? (
-                  <a href={`https://wa.me/${t.whatsapp}`} target="_blank" rel="noopener">
+                  <a href={whatsappUrl()} target="_blank" rel="noopener">
                     <IconeWhatsApp />({t.exibicao.slice(0, 2)}) {t.exibicao.slice(3)} <small>WhatsApp</small>
                   </a>
                 ) : (

@@ -1,7 +1,7 @@
 // Recursos do Portfólio e do Antes e depois: aparecer ao rolar, comparador antes/depois
 // e visualizador em tela cheia. Sem bibliotecas.
 
-import { whatsappUrl } from '../data/site';
+import { whatsappUrl, mensagemProcura } from '../data/site';
 
 const SETAS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>';
 const reduzido = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -158,7 +158,7 @@ export function visualizador({ textoBotao }: { textoBotao: string }) {
     $('.vz__conta').textContent = `${String(i + 1).padStart(2, '0')} / ${String(itens.length).padStart(2, '0')}`;
     $('.vz__titulo').textContent = it.titulo;
     $('.vz__sub').textContent = it.sub;
-    $<HTMLAnchorElement>('.vz__cta').href = whatsappUrl(`Olá! Vi "${it.titulo}" no site e quero um projeto parecido com a Saraiva Design.`);
+    $<HTMLAnchorElement>('.vz__cta').href = whatsappUrl(mensagemProcura(`um projeto como "${it.titulo}"`));
     if (m.classList.contains('cmp')) comparador(m, { seguirMouse: false }).varrer?.(300);
   };
   const abrir = (lista: ItemVisualizador[], n: number) => {

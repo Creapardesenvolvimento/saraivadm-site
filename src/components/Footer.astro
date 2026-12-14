@@ -1,7 +1,10 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/img/logo-saraiva.png';
-import { site, rodapeProdutos, rodapeInstitucional, mapsUrl, wazeUrl } from '../data/site';
+import { site, rodapeProdutos, rodapeInstitucional, mapsUrl, wazeUrl, whatsappUrl, mensagemProduto, produtoDaPagina } from '../data/site';
+
+const produto = produtoDaPagina(Astro.url.pathname);
+const whats = produto ? whatsappUrl(mensagemProduto(produto)) : whatsappUrl();
 
 const ano = new Date().getFullYear();
 
@@ -36,7 +39,7 @@ const redes = [
           {
             site.telefones.map((t) => (
               t.whatsapp ? (
-                <a href={`https://wa.me/${t.whatsapp}`} target="_blank" rel="noopener" class="sar-rodape__fone">
+                <a href={whats} target="_blank" rel="noopener" class="sar-rodape__fone">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={iconeWhats} /></svg>
                   <span>{t.exibicao}</span>
                   <span class="visually-hidden">(WhatsApp)</span>

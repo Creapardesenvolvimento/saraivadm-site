@@ -7,7 +7,7 @@ import ProjetosDetalhados from '../../components/ProjetosDetalhados.astro';
 import ContactForm from '../../components/ContactForm.astro';
 import IconeWhatsApp from '../../components/IconeWhatsApp.astro';
 import { projetos, provisorio, type Projeto } from '../../data/projetos';
-import { site, whatsappUrl } from '../../data/site';
+import { site, whatsappUrl, mensagemProcura } from '../../data/site';
 import portfolio from '../../data/paginas/portfolio.json';
 import '../../styles/produto.css';
 import '../../styles/vitrine.css';
@@ -27,7 +27,7 @@ const fotosPortfolio = (portfolio.secoes as any[])
 const capa = fotosPortfolio[p.capa];
 const fotos = p.fotos.map((i, k) => fotosPortfolio[i] && { src: fotosPortfolio[i].src, alt: `${p.titulo} – foto ${k + 1}` }).filter(Boolean) as { src: ImageMetadata; alt: string }[];
 const outros = projetos.filter((x) => x.slug !== p.slug).slice(0, 3);
-const msg = whatsappUrl(`Olá! Vi o projeto "${p.titulo}" no site e quero algo parecido com a Saraiva Design.`);
+const msg = whatsappUrl(mensagemProcura(`um projeto como "${p.titulo}"`));
 const url = `${site.url}/portfolio/${p.slug}/`;
 
 const schema = [
