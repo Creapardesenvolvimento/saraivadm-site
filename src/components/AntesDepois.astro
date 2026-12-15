@@ -25,7 +25,6 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
       categorias.map((c) => (
         <button type="button" class="ad-chip" aria-pressed={c === 'Todos' ? 'true' : 'false'} data-cat={c}>
           {c}
-          <span>{c === 'Todos' ? itens.length : itens.filter((x) => x.categoria === c).length}</span>
         </button>
       ))
     }
@@ -288,11 +287,6 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
     background: var(--sar-marrom-escuro);
     border-color: var(--sar-marrom-escuro);
     color: var(--sar-creme);
-  }
-  .ad-chip span {
-    opacity: 0.6;
-    margin-left: 6px;
-    font-weight: 500;
   }
 
   /* comparador */
