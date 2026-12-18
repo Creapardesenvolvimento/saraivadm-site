@@ -5,6 +5,8 @@ import { getPosts, formatarData } from '../../lib/blog';
 import { site } from '../../data/site';
 
 const posts = await getPosts();
+/** Quantos posts aparecem de início; o botão "Carregar mais" mostra os próximos */
+const POR_PAGINA = 12;
 
 const schema = [
   {
@@ -34,8 +36,8 @@ const schema = [
 
       <ul class:list={['blog-lista__grid', { 'blog-lista__grid--destaque': posts.length === 1, 'blog-lista__grid--dois': posts.length === 2 }]}>
         {
-          posts.map((post) => (
-            <li>
+          posts.map((post, i) => (
+            <li hidden={i >= POR_PAGINA}>
               <article class="blog-card">
                 <Image src={post.data.imagem} alt={post.data.imagemAlt} widths={[480, 800, 1200]} sizes="(max-width: 767px) 100vw, 420px" quality={90} />
                 <div class="blog-card__body">
@@ -48,6 +50,16 @@ const schema = [
           ))
         }
       </ul>
+
+      {
+        posts.length > POR_PAGINA && (
+          <div class="blog-lista__mais">
+            <button type="button" class="blog-lista__btn" data-mais={POR_PAGINA}>
+              Carregar mais posts
+            </button>
+          </div>
+        )
+      }
     </div>
   </section>
 </Base>
@@ -137,4 +149,37 @@ const schema = [
     .blog-lista__grid--destaque .blog-card img { min-height: 0; height: 240px; }
     .blog-lista__grid--destaque .blog-card__body { padding: 24px; }
   }
+  .blog-lista__mais {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+  }
+  .blog-lista__btn {
+    font: 600 0.95rem var(--fonte-titulos);
+    padding: 14px 28px;
+    border-radius: 999px;
+    border: 2px solid var(--sar-marrom-escuro);
+    background: transparent;
+    color: var(--sar-marrom-escuro);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .blog-lista__btn:hover,
+  .blog-lista__btn:focus-visible {
+    background: var(--sar-marrom-escuro);
+    color: #fff;
+  }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-mais]').forEach((btn) => {
+    const passo = Number(btn.dataset.mais) || 12;
+    const lista = btn.closest('.sar-wrap')!.querySelector('.blog-lista__grid')!;
+    btn.addEventListener('click', () => {
+      const ocultos = Array.from(lista.querySelectorAll<HTMLLIElement>('li[hidden]'));
+      ocultos.slice(0, passo).forEach((li) => (li.hidden = false));
+      ocultos[0]?.querySelector('a')?.focus({ preventScroll: true });
+      if (ocultos.length <= passo) btn.parentElement!.remove();
+    });
+  });
+</script>

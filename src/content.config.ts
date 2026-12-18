@@ -21,6 +21,8 @@ const blog = defineCollection({
       autor: z.string().default('Saraiva Design'),
       /** true = não publica (rascunho) */
       rascunho: z.boolean().default(false),
+      /** Dados estruturados extras do post (ex.: FAQPage vindo do WordPress) */
+      schemaExtra: z.array(z.record(z.string(), z.any())).optional(),
     }),
 });
 
