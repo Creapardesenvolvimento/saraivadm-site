@@ -57,6 +57,10 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
     }
   </div>
 
+  <div class="ad-mais">
+    <button type="button" class="ad-mais__btn" hidden>Carregar mais transformações</button>
+  </div>
+
   <div class="vz" role="dialog" aria-modal="true" aria-label="Antes e depois em tela cheia" hidden>
     <div class="vz__top">
       <span class="vz__count"></span>
@@ -155,22 +159,37 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
     const cards = Array.from(raiz.querySelectorAll<HTMLElement>('.ad-card'));
     cards.forEach((c) => ligar(c.querySelector<Cmp>('.cmp')!));
 
-    // filtro por tipo
+    // filtro por tipo + "Carregar mais" (12 por vez; trocar o filtro volta para os 12 primeiros)
+    const POR_VEZ = 12;
     const chips = raiz.querySelector<HTMLElement>('.ad-chips')!;
+    const mais = raiz.querySelector<HTMLButtonElement>('.ad-mais__btn')!;
     let ativo = 'Todos';
+    let limite = POR_VEZ;
+    const aplicar = () => {
+      const doFiltro = cards.filter((c) => ativo === 'Todos' || c.dataset.cat === ativo);
+      cards.forEach((c) => {
+        const k = doFiltro.indexOf(c);
+        const mostra = k > -1 && k < limite;
+        const novo = mostra && c.hidden;
+        c.hidden = !mostra;
+        if (mostra) requestAnimationFrame(() => c.classList.remove('is-out'));
+        if (novo && !reduzir) c.classList.add('is-out');
+      });
+      mais.hidden = doFiltro.length <= limite;
+    };
+    aplicar();
     chips.addEventListener('click', (e) => {
       const b = (e.target as Element).closest<HTMLButtonElement>('.ad-chip');
       if (!b) return;
       ativo = b.dataset.cat!;
+      limite = POR_VEZ;
       chips.querySelectorAll('.ad-chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       cards.forEach((c) => c.classList.add('is-out'));
-      setTimeout(() => {
-        cards.forEach((c) => {
-          const mostra = ativo === 'Todos' || c.dataset.cat === ativo;
-          c.hidden = !mostra;
-          if (mostra) requestAnimationFrame(() => c.classList.remove('is-out'));
-        });
-      }, reduzir ? 0 : 280);
+      setTimeout(aplicar, reduzir ? 0 : 280);
+    });
+    mais.addEventListener('click', () => {
+      limite += POR_VEZ;
+      aplicar();
     });
 
     // varredura automática dos 3 primeiros quando aparecem
@@ -589,5 +608,25 @@ const nome = (x: (typeof itens)[number]) => (x.detalhe ? `${x.titulo} – ${x.de
       animation: none !important;
       transition: none !important;
     }
+  }
+  .ad-mais {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+  }
+  .ad-mais__btn {
+    font: 600 0.95rem var(--fonte-titulos);
+    padding: 14px 28px;
+    border-radius: 999px;
+    border: 2px solid var(--sar-marrom-escuro);
+    background: transparent;
+    color: var(--sar-marrom-escuro);
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .ad-mais__btn:hover,
+  .ad-mais__btn:focus-visible {
+    background: var(--sar-marrom-escuro);
+    color: #fff;
   }
 </style>
