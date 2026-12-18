@@ -1,6 +1,7 @@
 ---
 titulo: "02 Dicas Para Manutenção Do Seu Pergolado de Madeira"
-descricao: "Descubra as dicas necessárias para seu pergolado de madeira . A conservação do seu Pergolado de Madeira é importantíssima para sua durabilidade e beleza. Na…"
+seoTitulo: "2 dicas de manutenção do pergolado de madeira"
+descricao: "Veja 2 dicas simples de manutenção do pergolado de madeira para conservar a beleza e aumentar a durabilidade da estrutura."
 resumo: "Descubra as dicas necessárias para seu pergolado de madeira . A conservação do seu Pergolado de Madeira é importantíssima para sua durabilidade e beleza. Na Saraiva Design Madeira, vale…"
 imagem: ../../assets/img/blog/manutencao-de-seu-pergolado-de-madeira/capa.jpg
 imagemAlt: "2 dicas PERGOLADO Saraiva"
@@ -19,7 +20,7 @@ Antes de tudo, porém, é preciso dizer que a escolha da madeira certa para o Pe
 
 Vamos para 2 dicas importantes:
 
-## **1- Use verniz ou stain nas madeiras**
+## 1- Use verniz ou stain nas madeiras
 
 Madeiras expostas a intempéries devem ser protegidas com verniz ou stain, esses farão a proteção da madeira para o contato direto principalmente com o sol e chuva. A impermeabilização contra a agua, umidade e maresia é extremamente importante, assim como a película protetora para o sol. Lembre-se que o importante é aplicar algum produto, tendo em vista que normalmente os “mais em conta” duram menos, e os “mais caros” duram mais. Ambos os produtos possuem características parecidas, porém acabamentos diferentes.
 
@@ -35,7 +36,7 @@ Indicamos marcas como:
 
 Lembrando que independente da opção a ser aplicada no pergolado de madeira, a superfície precisa ser lixada, procure fazer o lixamento com lixas especiais para madeira.
 
-## **2- Filtro Solar: Necessário Para Madeiras Externas!**
+## 2- Filtro Solar: Necessário Para Madeiras Externas!
 
 Em geral, o pergolado de madeira deve receber algum tipo de acabamento protetor, como vernizes e stains, como já dissemos. Mas, além disso, é importante optar por produtos com filtro solar. Eles apresentam aditivos que absorvem os raios ultravioletas.
 

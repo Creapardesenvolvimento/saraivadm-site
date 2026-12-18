@@ -1,6 +1,6 @@
 ---
 titulo: "Vidro, Policarbonato ou Telha? Conheça os 3 Principais Tipos de Cobertura Para o Pergolado de Madeira!"
-seoTitulo: "Vidro, Policarbonato ou Telha? Cobertura para Pergolado"
+seoTitulo: "Vidro, policarbonato ou telha no pergolado de madeira?"
 descricao: "Compare vidro, policarbonato e telha para cobrir o pergolado de madeira: conforto térmico, luz, preço e manutenção. Descubra a melhor opção."
 resumo: "A cobertura de um Pergolado de Madeira é, digamos, aquele toque especial, capaz de determinar o estilo do espaço. São muitas as possibilidades de material a se utilizar. A escolha depende…"
 imagem: ../../assets/img/blog/coberturas-para-o-pergolado-de-madeira/capa.jpg
@@ -13,7 +13,7 @@ A [cobertura de um Pergolado de Madeira](/cobertura-para-pergolado/) é, digamos
 
 Na Saraiva Design Madeira, executamos o projeto inteiro – o que inclui o forro e a cobertura, oferecendo um sistema de cobertura completo, para proteção do sol, da chuva e do calor. Vamos a algumas informações:
 
-## **1) Vidro: sempre clássico!**
+## 1) Vidro: sempre clássico!
 
 O [vidro](https://br.pinterest.com/donarere/pergolado-com-vidro/) é sempre um clássico e se adapta perfeitamente à construção. Ele se harmoniza com requinte à estrutura de madeira, possibilitando um visual agradável e gerando leveza e amplitude. A chapa plana do vidro, fina e reta, possui bastante durabilidade, o que justifica o preço mais elevado – o que não o exime da manutenção periódica.
 
@@ -23,7 +23,7 @@ Vale lembrar que o vidro é uma opção de cobertura que exige manutenção e al
 
 Indicamos não utilizar forro em fibras naturais quando a cobertura é de vidro, pois ele pode manchar caso haja alguma infiltração na cobertura, e que pode ser normal, tendo em vista  que o silicone da vedação pode ressecar com a exposição ao sol e ações do clima.
 
-## **2) Policarbonato: Cobertura Plana Para o Pergolado** de Madeira
+## 2) Policarbonato: Cobertura Plana Para o Pergolado de Madeira
 
 ![Vidro, Policarbonato ou Telha? Conheça os 3 Principais Tipos de Cobertura Para o Pergolado de Madeira!](../../assets/img/blog/coberturas-para-o-pergolado-de-madeira/01.jpg)
 
@@ -37,7 +37,7 @@ O policarbonato é um produto que também exige manutenções periódicas, princ
 
 Se atente a proteção térmica, é comum ambientes com policarbonato esquentarem bastante. Uma das soluções para o tratamento do calor em pergolados com cobertura de policarbonato é a utilização das TERMOPLAC + FORRO em [bambu](/forro-em-esteiras-de-bambu/ "bambu"), ou fibras.
 
-## **3- Telhas: A Melhor Cobertura Para Pergolado de Madeira, Com Melhor Custo x Benefício, Resistência e Proteção Térmica – Pergo-Confort.**
+## 3- Telhas: A Melhor Cobertura Para Pergolado de Madeira, Com Melhor Custo x Benefício, Resistência e Proteção Térmica – Pergo-Confort.
 
 Para um ambiente naturalmente iluminado, que permita a passagem de luz no pergolado, as telhas também são excelentes indicações. Trabalhamos com as PERGO-CONFORT, uma cobertura exclusiva da Saraiva Design em Madeiras para pergolado.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Forro de Palha: Os Modelos para Pergolado"
-descricao: "O forro de palha é uma escolha tradicional e elegante para revestir espaços tanto internos quanto externos, adicionando um toque de rusticidade e charme. Na…"
+descricao: "Conheça os modelos de forro de palha para pergolado da Saraiva Design, natural e sintético, e veja qual combina com seu espaço."
 resumo: "O forro de palha é uma escolha tradicional e elegante para revestir espaços tanto internos quanto externos, adicionando um toque de rusticidade e charme. Na Saraiva Design em Madeiras…"
 imagem: ../../assets/img/blog/forro-de-palha-modelos/capa.jpg
 imagemAlt: "Forro de Palha: Os Modelos para Pergolado"
@@ -11,7 +11,7 @@ publicado: 2024-04-09
 
 O forro de palha é uma escolha tradicional e elegante para revestir espaços tanto internos quanto externos, adicionando um toque de rusticidade e charme. **Na [Saraiva Design em Madeiras](/institucional/), oferecemos uma variedade de modelos de forro de palha, cada um projetado para atender às necessidades específicas de diferentes tipos de ambientes.** Neste artigo, vamos explorar as opções disponíveis, desde os modelos sintéticos até os naturais, para inspirar você a criar um ambiente verdadeiramente especial.
 
-**Forro de Palha Sintética: Durabilidade e Resistência**
+## Forro de Palha Sintética: Durabilidade e Resistência
 
 A nossa linha de [forro de palha](/institucional/) sintética se destaca pela sua durabilidade e resistência em condições climáticas adversas.
 
@@ -20,7 +20,9 @@ A nossa linha de [forro de palha](/institucional/) sintética se destaca pela su
 
 ![Forro de Palha: Os Modelos para Pergolado](../../assets/img/blog/forro-de-palha-modelos/02.jpg)
 
-**Coleção Modern**Outra opção é a [Coleção Modern](https://www.youtube.com/watch?v=fzTTU07Ua9E), que oferece as mesmas características de resistência, mas com cores mais contemporâneas, como branco e bege. **Assim como a Coleção Vintage, é uma escolha versátil e prática para revestir pergolados e estruturas externas, proporcionando sombra e proteção contra intempéries.**
+## Coleção Modern
+
+Outra opção é a [Coleção Modern](https://www.youtube.com/watch?v=fzTTU07Ua9E), que oferece as mesmas características de resistência, mas com cores mais contemporâneas, como branco e bege. **Assim como a Coleção Vintage, é uma escolha versátil e prática para revestir pergolados e estruturas externas, proporcionando sombra e proteção contra intempéries.**
 
 ![Forro de Palha: Os Modelos para Pergolado](../../assets/img/blog/forro-de-palha-modelos/03.jpg)
 
@@ -29,7 +31,7 @@ A [Coleção Retro](https://www.youtube.com/watch?v=5YJ6BnsEsrQ) é uma variaç�
 
 ![Forro de Palha: Os Modelos para Pergolado](../../assets/img/blog/forro-de-palha-modelos/04.jpg)
 
-**Forro de [Palha](/forro-de-palha/ "Palha") Natural: Charme e Autenticidade**
+## Forro de [Palha](/forro-de-palha/ "Palha") Natural: Charme e Autenticidade
 
 Para aqueles que preferem um visual mais autêntico, oferecemos uma variedade de modelos de forro de palha natural.
 

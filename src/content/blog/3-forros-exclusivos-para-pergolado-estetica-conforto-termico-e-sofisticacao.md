@@ -1,6 +1,7 @@
 ---
 titulo: "3 Forros exclusivos para pergolado: estética, conforto térmico e sofisticação"
-descricao: "O pergolado é um elemento arquitetônico que transforma áreas externas, trazendo charme, funcionalidade e valorização ao imóvel. No entanto, para que ele seja…"
+seoTitulo: "Forros para pergolado: estética e conforto térmico"
+descricao: "Veja 3 forros para pergolado que unem estética e conforto térmico, com as vantagens de cada um para deixar a área externa mais agradável."
 resumo: "O pergolado é um elemento arquitetônico que transforma áreas externas, trazendo charme, funcionalidade e valorização ao imóvel. No entanto, para que ele seja realmente confortável e…"
 imagem: ../../assets/img/blog/3-forros-exclusivos-para-pergolado-estetica-conforto-termico-e-sofisticacao/capa.jpg
 imagemAlt: "3 Forros exclusivos para pergolado: estética, conforto térmico e sofisticação"

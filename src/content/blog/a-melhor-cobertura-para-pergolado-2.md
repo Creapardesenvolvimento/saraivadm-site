@@ -1,6 +1,7 @@
 ---
 titulo: "Os 6 Motivos pelos Quais Nossa Cobertura para Pergolado se Destaca no Mercado Descubra"
-descricao: "Como a Saraiva Design em Madeiras oferece a melhor cobertura para seu pergolado, unindo proteção, conforto e beleza em um único projeto. Quando se trata de criar…"
+seoTitulo: "6 motivos para escolher nossa cobertura para pergolado"
+descricao: "Veja 6 motivos pelos quais a cobertura para pergolado da Saraiva Design se destaca em proteção, conforto térmico e beleza."
 resumo: "Como a Saraiva Design em Madeiras oferece a melhor cobertura para seu pergolado, unindo proteção, conforto e beleza em um único projeto. Quando se trata de criar um espaço ao ar livre que…"
 imagem: ../../assets/img/blog/a-melhor-cobertura-para-pergolado-2/capa.jpg
 imagemAlt: "COBERTURA PARA PERGOLADO Saraiva"

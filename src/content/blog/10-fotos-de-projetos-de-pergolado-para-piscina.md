@@ -1,6 +1,7 @@
 ---
 titulo: "10 Fotos de Projetos de Pergolado para Piscina: Inspirações Encantadoras da Saraiva Design em Madeiras"
-descricao: "Descubra projetos de pergolados personalizados e encante-se com a harmonia entre madeira e piscina em ambientes externos. O pergolado é uma estrutura versátil e…"
+seoTitulo: "10 projetos de pergolado para piscina (com fotos)"
+descricao: "Inspire-se com 10 projetos reais de pergolado para piscina feitos pela Saraiva Design e veja como a madeira valoriza a área de lazer."
 resumo: "Descubra projetos de pergolados personalizados e encante-se com a harmonia entre madeira e piscina em ambientes externos. O pergolado é uma estrutura versátil e elegante que pode…"
 imagem: ../../assets/img/blog/10-fotos-de-projetos-de-pergolado-para-piscina/capa.jpg
 imagemAlt: "Piscina Saraiva"
@@ -11,7 +12,7 @@ Descubra projetos de pergolados personalizados e encante-se com a harmonia entre
 
 O pergolado é uma estrutura versátil e elegante que pode transformar completamente o ambiente externo de uma casa. Quando combinado com a beleza e a sofisticação de uma piscina, o resultado é um espaço deslumbrante que convida ao relaxamento e à descontração. A Saraiva Design em Madeiras é especialista na criação de projetos de pergolados personalizados, e neste blog, apresentaremos 10 fotos inspiradoras de projetos que combinam harmoniosamente o encanto da madeira com a serenidade da piscina. Prepare-se para se apaixonar por essas ideias e transformar seu espaço ao ar livre em um verdadeiro refúgio de beleza e tranquilidade.
 
-- Pergolado com forro de [Bambu](/forro-em-esteiras-de-bambu/ "Bambu") à Beira da Piscina:
+## Pergolado com forro de [Bambu](/forro-em-esteiras-de-bambu/ "Bambu") à Beira da Piscina
 
 Um [pergolado](/pergolado-de-madeira/) com [forro de bambu](/forro-em-esteiras-de-bambu/) é uma escolha encantadora para acompanhar a piscina. Sua aparência natural e sua resistência às intempéries o tornam um complemento perfeito para áreas externas. Imagine-se relaxando sob esse pergolado enquanto desfruta da brisa refrescante da piscina.
 

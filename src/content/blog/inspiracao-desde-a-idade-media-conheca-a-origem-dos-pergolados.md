@@ -1,6 +1,7 @@
 ---
 titulo: "Pergolado de Madeira, Inspiração desde a Idade Média. Conheça a Origem!"
-descricao: "Cada vez mais em alta, os pergolados não são apenas uma tendência contemporânea quando o assunto é decoração, design e paisagismo. Desde o final da Idade Média e…"
+seoTitulo: "A origem do pergolado de madeira: da Idade Média a hoje"
+descricao: "Conheça a origem do pergolado, usado desde o fim da Idade Média, e veja como ele chegou aos projetos de área externa de hoje."
 resumo: "Cada vez mais em alta, os pergolados não são apenas uma tendência contemporânea quando o assunto é decoração, design e paisagismo. Desde o final da Idade Média e início do Renascimento, já…"
 imagem: ../../assets/img/blog/inspiracao-desde-a-idade-media-conheca-a-origem-dos-pergolados/capa.jpg
 imagemAlt: "Pergolado madeira inspiração Saraiva"
@@ -33,7 +34,7 @@ O [Pergolado de Madeira](/pergolado-de-madeira/), como antigamente, ainda é uti
 
 Os Pergolados, porém, são estruturas com diversas possibilidades de personalização. Para quem tiver um bom espaço no quintal, é possível, por exemplo, transformar uma área externa em uma sala ao ar livre para conversar, petiscar, descansar, ler ou receber amigos enquanto aproveita esse lugar especial!
 
-## **Personalização do Ambiente com Pergolado de Madeira**
+## Personalização do Ambiente com Pergolado de Madeira
 
 Sabemos que decorar o ambiente é aquela perfumaria deliciosa. Diante da estrutura montada há um leque de possibilidades capazes de deixar o local emoldurado, pessoal e marcante. Dessa forma, você pode definir detalhes, como o espaço entre as madeiras, incorporar outros materiais, adicionar [forros](/forro-de-palha/), aumentar a privacidade, apostar em uma [iluminação decorativa](https://br.pinterest.com/search/pins/?q=ilumina%C3%A7%C3%A3o%20decorativa&rs=typed&term_meta[]=ilumina%C3%A7%C3%A3o%7Ctyped&term_meta[]=decorativa%7Ctyped).
 
@@ -41,13 +42,13 @@ A luz, claro, pode fazer toda diferença também. Que tal investir em fita de LE
 
 O mais interessante é que o Pergolado de Madeira combina com estilos diversos, contemporâneos, modernos, tradicionais e clássicos. O gosto e o bom-gosto entram em cena, a criação e a criatividade estão liberadas.
 
-## **Garagem de Pergolado de Madeira: utilização charmosa!**
+## Garagem de Pergolado de Madeira: utilização charmosa!
 
 Quem não possui uma garagem coberta em casa, pode aproveitar a estrutura do pergolado para guardar seu carro. Uma solução charmosa, além de prática e econômica, não?
 
 Neste caso, para maior proteção contra o sol, é possível utilizar uma cobertura de policarbonato, vidro ou [pergo-confort](/cobertura-para-pergolado/) (A cobertura especial para pergolado).
 
-## **Pergolado de Madeira tem custo baixo e valoriza o imóvel**
+## Pergolado de Madeira tem custo baixo e valoriza o imóvel
 
 Ainda está em dúvida se vale a pena ou não instalar um Pergolado em seu projeto? Uma das principais razões é o custo e a vantagem de construir um pergolado sem precisar fazer uma grande inclinação, eliminando o famoso puxadinho.
 

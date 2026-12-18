@@ -1,6 +1,6 @@
 ---
 titulo: "O que é um Pergolado na Arquitetura?"
-descricao: "Se você está pensando em enriquecer sua área externa com um pergolado, é fundamental compreender o que esse elemento representa na arquitetura e como ele pode…"
+descricao: "Entenda o que é um pergolado na arquitetura, sua função, os tipos mais comuns e como ele transforma a área externa da casa."
 resumo: "Se você está pensando em enriquecer sua área externa com um pergolado, é fundamental compreender o que esse elemento representa na arquitetura e como ele pode transformar seu espaço de…"
 imagem: ../../assets/img/blog/o-que-e-um-pergolado-na-arquitetura/capa.jpg
 imagemAlt: "pergolado na arquitetura saraiva"
@@ -11,11 +11,11 @@ Se você está pensando em enriquecer sua área externa com um [pergolado](/perg
 
 Na arquitetura, o pergolado é uma estrutura que adiciona charme e funcionalidade a ambientes externos, seja em residências ou estabelecimentos comerciais. Pousadas, hotéis, restaurantes, rooftops e bares frequentemente utilizam [pergolados para criar um ambiente acolhedor e atrativo](https://www.youtube.com/watch?v=YuLALrABPuw), aumentando a experiência dos visitantes.
 
-**O Conceito de Pergolado**
+## O Conceito de Pergolado
 
 Um pergolado é uma estrutura composta por vigas paralelas que descansam sobre colunas, criando uma [cobertura](/cobertura-para-pergolado/) que pode ser feita de diversos materiais, como madeira, metal, bambu e outros. No entanto, o pergolado de madeira destaca-se por sua elegância e pelo conforto que proporciona, tornando-se uma escolha popular.
 
-**A Versatilidade dos Pergolados na Arquitetura**
+## A Versatilidade dos Pergolados na Arquitetura
 
 ![O que é um Pergolado na Arquitetura?](../../assets/img/blog/o-que-e-um-pergolado-na-arquitetura/02.jpg)
 
@@ -29,7 +29,7 @@ Os pergolados também podem ser utilizados para criar passarelas ou caminhos em 
 
 Uma tendência crescente é o uso de [pergolados como garagens](https://www.youtube.com/watch?v=LvAm3WfFD04). Além de proteger veículos do sol, eles aumentam o valor do imóvel, especialmente quando a garagem está localizada na fachada da casa.
 
-**Inovações e Misturas de Materiais**
+## Inovações e Misturas de Materiais
 
 ![O que é um Pergolado na Arquitetura?](../../assets/img/blog/o-que-e-um-pergolado-na-arquitetura/03.jpg)
 
@@ -37,7 +37,7 @@ Uma das grandes vantagens dos pergolados é a possibilidade de inovação. O per
 
 Madeira é um material durável e versátil que se adapta a diversos estilos de decoração, do rústico ao moderno. Quando misturada com metais, como colunas metalizadas, ou integrada a estruturas de alvenaria existentes, a madeira cria contrastes interessantes e visuais modernos.
 
-**Como Construir um Pergolado**
+## Como Construir um Pergolado
 
 Independentemente do modelo escolhido, é essencial que o pergolado seja projetado e construído de forma segura e resistente para garantir sua durabilidade. É recomendável contar com a orientação de um arquiteto ou designer de interiores, que ajudará na escolha dos materiais, no estilo de decoração e na disposição do espaço.
 
@@ -45,7 +45,7 @@ Um projeto bem elaborado é crucial para o sucesso da construção. Optar por um
 
 A escolha do construtor é um aspecto vital. Um pergolado de madeira pode ser uma peça duradoura e valiosa se for construído por [profissionais qualificados](https://www.instagram.com/reel/C-2wmDeI98X/) e com o uso de materiais adequados. Certifique-se de escolher um construtor experiente para garantir a qualidade e a longevidade do seu pergolado.
 
-**Conclusão**
+## Conclusão
 
 O pergolado é uma estrutura versátil e elegante que pode ser utilizada de várias maneiras para enriquecer seus espaços externos. Seja para criar áreas de lazer, proteger ambientes ao ar livre ou adicionar um toque especial à decoração, o pergolado de madeira é uma escolha comprovada e impactante.
 

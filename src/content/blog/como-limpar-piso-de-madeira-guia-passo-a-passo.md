@@ -9,8 +9,9 @@ atualizado: 2026-09-30
 schemaExtra: [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso usar água e sabão comum no piso de madeira?", "acceptedAnswer": {"@type": "Answer", "text": "O ideal é usar produtos desenvolvidos especificamente para piso de madeira, já que sabões comuns podem não ser adequados ao tipo de acabamento aplicado."}}, {"@type": "Question", "name": "Com que frequência devo limpar o piso de madeira?", "acceptedAnswer": {"@type": "Answer", "text": "A remoção de poeira pode ser feita diariamente ou conforme o uso do ambiente, enquanto a limpeza úmida costuma ser recomendada de forma mais espaçada, seguindo a orientação do fabricante do acabamento."}}, {"@type": "Question", "name": "O que fazer se cair água no piso de madeira?", "acceptedAnswer": {"@type": "Answer", "text": "O recomendado é secar o líquido imediatamente com um pano seco, evitando que a umidade permaneça em contato prolongado com a madeira."}}]}]
 ---
 
-Limpar o piso de madeira do jeito certo é essencial para preservar o acabamento e a durabilidade do material. Veja o passo a passo recomendado e os principais cuidados a evitar.  
-\* adicionar esse video – https://youtu.be/MkpnSbqs-DE
+Limpar o piso de madeira do jeito certo é essencial para preservar o acabamento e a durabilidade do material. Veja o passo a passo recomendado e os principais cuidados a evitar.
+
+<div class="post__video"><iframe src="https://www.youtube-nocookie.com/embed/MkpnSbqs-DE" title="Como limpar piso de madeira" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 Antes de começar: identifique o tipo de acabamento
 

@@ -1,6 +1,7 @@
 ---
 titulo: "Guia Completo para Construir Seu Pergolado de Madeira"
-descricao: "Criar um pergolado de madeira requer atenção cuidadosa a várias etapas essenciais, garantindo uma construção de qualidade. Cada fase deste processo é crucial para…"
+seoTitulo: "Como construir um pergolado de madeira: guia completo"
+descricao: "Guia completo para construir um pergolado de madeira: etapas, escolha da madeira, fundação, montagem e acabamento."
 resumo: "Criar um pergolado de madeira requer atenção cuidadosa a várias etapas essenciais, garantindo uma construção de qualidade. Cada fase deste processo é crucial para alcançar o resultado…"
 imagem: ../../assets/img/blog/guia-completo-pergolado-de-madeira/capa.jpg
 imagemAlt: "casa de pergolado de madeira saraiva"
@@ -11,21 +12,21 @@ Criar um *[pergolado de madeira](/pergolado-de-madeira/)* requer atenção cuida
 
 Aqui está uma visão detalhada de como planejar e executar a construção do seu pergolado:
 
-**1 – Determine a Função do Seu [Pergolado de Madeira](/pergolado-de-madeira/ "Pergolado de Madeira")**
+## 1 – Determine a Função do Seu [Pergolado de Madeira](/pergolado-de-madeira/ "Pergolado de Madeira")
 
 ![Guia Completo para Construir Seu Pergolado de Madeira](../../assets/img/blog/guia-completo-pergolado-de-madeira/01.jpg)
 
 **Primeiramente, é essencial decidir qual será a utilidade principal do pergolado.** Por exemplo, se você deseja um [espaço gourmet](https://www.youtube.com/watch?v=7tsD9YSnBI4) ou uma área de churrasqueira, o design deve integrar estrategicamente a colocação de eletrodomésticos e equipamentos de cozinha. Isso é importante para evitar que a fumaça incomode os convidados ou para proteger aparelhos como cervejeiras e churrasqueiras das intempéries. Da mesma forma, se o intuito é usá-lo como uma garagem, as distâncias entre as colunas devem permitir um acesso confortável para veículos.
 
-**2 – Escolha o Local de Instalação**
+## 2 – Escolha o Local de Instalação
 
 Simultaneamente ao decidir sobre a função, escolha o local de instalação. Considere a qualidade do solo, a incidência de luz solar e a vista disponível a partir do local. **Uma boa localização pode enriquecer a experiência de uso do pergolado, tornando-o tanto um elemento funcional quanto estético.**
 
-**3 – Calcule o Tamanho Ideal**
+## 3 – Calcule o Tamanho Ideal
 
 Avalie suas necessidades para o interior do [pergolado](https://www.youtube.com/watch?v=y6LBGz6vvOs). Liste o que será acomodado nele, como mesas, cadeiras, sofás, eletrodomésticos e outros móveis. Não se esqueça de incluir espaço suficiente para uma circulação confortável. Se o pergolado for servir como garagem, calcule cuidadosamente o espaço necessário para abertura das portas dos veículos.
 
-**4 – Determine a Necessidade de Cobertura**
+## 4 – Determine a Necessidade de Cobertura
 
 ![Guia Completo para Construir Seu Pergolado de Madeira](../../assets/img/blog/guia-completo-pergolado-de-madeira/02.jpg)
 

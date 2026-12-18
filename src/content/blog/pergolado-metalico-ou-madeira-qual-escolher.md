@@ -1,6 +1,7 @@
 ---
 titulo: "Pergolado metálico ou madeira: Qual escolher?"
-descricao: "Na hora de criar uma área externa elegante e funcional, uma das dúvidas mais comuns é: pergolado metálico ou pergolado de madeira, qual escolher? Ambos os modelos…"
+seoTitulo: "Pergolado metálico ou de madeira: qual escolher?"
+descricao: "Pergolado metálico ou de madeira? Compare resistência, estética, manutenção e custo para escolher o melhor para seu projeto."
 resumo: "Na hora de criar uma área externa elegante e funcional, uma das dúvidas mais comuns é: pergolado metálico ou pergolado de madeira, qual escolher? Ambos os modelos oferecem benefícios…"
 imagem: ../../assets/img/blog/pergolado-metalico-ou-madeira-qual-escolher/capa.jpg
 imagemAlt: "Pergolado metálico ou madeira: Qual escolher?"
@@ -119,15 +120,25 @@ Por isso, a melhor forma de avaliar o investimento é através de um projeto per
 
 ## Perguntas Frequentes
 
-**Pergolado metálico enferruja?**Quando utiliza materiais adequados e recebe tratamento correto, o risco de corrosão é reduzido significativamente.
+**Pergolado metálico enferruja?**
 
-**Pergolado de madeira pode ficar exposto à chuva?**Sim. Desde que a **[madeira](/pergolado-de-madeira/)** utilizada seja adequada para áreas externas e receba os tratamentos recomendados.
+Quando utiliza materiais adequados e recebe tratamento correto, o risco de corrosão é reduzido significativamente.
 
-**Qual combina melhor com área gourmet?**Ambos podem ser excelentes opções. A escolha depende principalmente do estilo arquitetônico desejado.
+**Pergolado de madeira pode ficar exposto à chuva?**
 
-**Posso instalar forro de bambu ou palha em ambos?**Sim. Tanto **[pergolados metálicos](/pergolado-metalico/)** quanto de madeira podem receber forros decorativos de bambu ou palha.
+Sim. Desde que a **[madeira](/pergolado-de-madeira/)** utilizada seja adequada para áreas externas e receba os tratamentos recomendados.
 
-**Qual Escolher?**Se você procura um ambiente com visual mais natural, elegante e acolhedor, o pergolado de madeira costuma ser a solução ideal.
+**Qual combina melhor com área gourmet?**
+
+Ambos podem ser excelentes opções. A escolha depende principalmente do estilo arquitetônico desejado.
+
+**Posso instalar forro de bambu ou palha em ambos?**
+
+Sim. Tanto **[pergolados metálicos](/pergolado-metalico/)** quanto de madeira podem receber forros decorativos de bambu ou palha.
+
+**Qual Escolher?**
+
+Se você procura um ambiente com visual mais natural, elegante e acolhedor, o pergolado de madeira costuma ser a solução ideal.
 
 Se o objetivo é criar um espaço com linhas modernas e estética contemporânea, o **[pergolado metálico](/pergolado-metalico/)** pode ser a melhor alternativa.
 

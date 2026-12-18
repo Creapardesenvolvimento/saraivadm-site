@@ -1,6 +1,6 @@
 ---
 titulo: "Qual a melhor madeira para pergolado?"
-descricao: "Escolher a madeira correta para um pergolado é uma das decisões mais importantes em um projeto de área externa. A madeira influencia diretamente na durabilidade…"
+descricao: "Qual a melhor madeira para pergolado? Compare as espécies mais usadas em durabilidade, segurança, estética e manutenção."
 resumo: "Escolher a madeira correta para um pergolado é uma das decisões mais importantes em um projeto de área externa. A madeira influencia diretamente na durabilidade, segurança, estética e…"
 imagem: ../../assets/img/blog/qual-a-melhor-madeira-para-pergolado/capa.jpg
 imagemAlt: "Qual a melhor madeira para pergolado?"

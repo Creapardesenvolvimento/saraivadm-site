@@ -1,6 +1,7 @@
 ---
 titulo: "Qual a melhor cobertura para pergolado? Veja as opções e descubra qual escolher"
-descricao: "A cobertura não tem apenas uma função estética. Ela influencia diretamente a proteção contra chuva, a entrada de luz natural, o conforto térmico, a durabilidade da…"
+seoTitulo: "Qual a melhor cobertura para pergolado? Veja as opções"
+descricao: "Compare as opções de cobertura para pergolado em proteção, luz, conforto térmico e durabilidade e descubra qual escolher."
 resumo: "A cobertura não tem apenas uma função estética. Ela influencia diretamente a proteção contra chuva, a entrada de luz natural, o conforto térmico, a durabilidade da estrutura e a forma como…"
 imagem: ../../assets/img/blog/qual-a-melhor-cobertura-para-pergolado-veja-as-opcoes-e-descubra-qual-escolher/capa.jpg
 imagemAlt: "Qual a melhor cobertura para pergolado? Veja as opções e descubra qual escolher"
@@ -11,7 +12,7 @@ A cobertura não tem apenas uma função estética. Ela influencia diretamente a
 
 Por isso, diante de tantas possibilidades — como vidro, policarbonato, lona e diferentes tipos de telhas — é comum surgir uma dúvida:
 
-#### Qual é a melhor cobertura para pergolado?
+## Qual é a melhor cobertura para pergolado?
 
 A resposta depende das características do projeto e das prioridades de cada ambiente. Mas, quando o objetivo é equilibrar **proteção contra chuva, iluminação natural, conforto térmico, resistência e estética**, algumas soluções se destacam.
 
@@ -19,7 +20,7 @@ Neste artigo, você conhecerá os principais tipos de cobertura para pergolado, 
 
 ---
 
-## **O que considerar antes de escolher uma cobertura para pergolado?**
+## O que considerar antes de escolher uma cobertura para pergolado?
 
 Antes de escolher o material da cobertura, é importante avaliar alguns fatores que influenciam diretamente no conforto e na durabilidade do projeto.
 
@@ -55,7 +56,7 @@ Cada uma atende a necessidades diferentes.
 
 ---
 
-##### Cobertura PergoConfort
+### Cobertura PergoConfort
 
 Entre as soluções desenvolvidas especificamente para pergolados, a [**PergoConfort**](/pergoconfort/) e a PergoConfort Max se destaca por buscar um equilíbrio entre iluminação natural, proteção contra intempéries, resistência e conforto térmico.
 
@@ -130,7 +131,7 @@ A exposição contínua ao sol também deve ser considerada na especificação d
 
 ---
 
-## **Cobertura de vidro para pergolado**
+## Cobertura de vidro para pergolado
 
 O vidro é uma alternativa bastante utilizada em projetos que priorizam transparência e uma estética contemporânea.
 

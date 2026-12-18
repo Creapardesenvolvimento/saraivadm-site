@@ -1,6 +1,7 @@
 ---
 titulo: "5 Tipos de pergolado para área gourmet: estilo, conforto e valorização do espaço"
-descricao: "A área gourmet se tornou um dos ambientes mais desejados em projetos residenciais. É nela que acontecem momentos de lazer, confraternizações, refeições especiais e…"
+seoTitulo: "5 tipos de pergolado para área gourmet"
+descricao: "Veja 5 tipos de pergolado para área gourmet e saiba qual combina com seu espaço para ganhar estilo, conforto e valorizar o imóvel."
 resumo: "A área gourmet se tornou um dos ambientes mais desejados em projetos residenciais. É nela que acontecem momentos de lazer, confraternizações, refeições especiais e encontros com amigos e…"
 imagem: ../../assets/img/blog/5-tipos-de-pergolado-para-area-gourmet-estilo-conforto-e-valorizacao-do-espaco/capa.jpg
 imagemAlt: "5 Tipos de pergolado para área gourmet: estilo, conforto e valorização do espaço"

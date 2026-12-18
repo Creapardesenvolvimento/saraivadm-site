@@ -1,6 +1,7 @@
 ---
 titulo: "10 Modelos de pergolado para área externa: funcionalidade, estilo e conforto"
-descricao: "O pergolado é um dos elementos mais versáteis e valorizados na arquitetura de áreas externas. Além de proporcionar sombra e conforto térmico, ele agrega…"
+seoTitulo: "10 modelos de pergolado para área externa"
+descricao: "Conheça 10 modelos de pergolado para área externa, com prós e usos de cada um, para escolher o ideal para sua casa ou empresa."
 resumo: "O pergolado é um dos elementos mais versáteis e valorizados na arquitetura de áreas externas. Além de proporcionar sombra e conforto térmico, ele agrega sofisticação, personalidade e…"
 imagem: ../../assets/img/blog/10-modelos-de-pergolado-para-area-externa-funcionalidade-estilo-e-conforto/capa.jpg
 imagemAlt: "10 Modelos de pergolado para área externa: funcionalidade, estilo e conforto"

@@ -1,6 +1,7 @@
 ---
 titulo: "Sustentabilidade em Projeto de pergolado e Deck de Madeira: 4 Passos para Equilibrar a Beleza e o Respeito ao Meio Ambiente."
-descricao: "Descubra como a utilização consciente de madeira em projetos de pergolado e deck pode promover a sustentabilidade Os pergolados e decks de madeira são elementos…"
+seoTitulo: "Pergolado e deck de madeira sustentáveis: 4 passos"
+descricao: "Veja 4 passos para um projeto de pergolado e deck de madeira sustentável, com madeira certificada e uso consciente."
 resumo: "Descubra como a utilização consciente de madeira em projetos de pergolado e deck pode promover a sustentabilidade Os pergolados e decks de madeira são elementos arquitetônicos que conferem…"
 imagem: ../../assets/img/blog/sustentabilidade-em-pergolado-deck-de-madeira/capa.jpg
 imagemAlt: "Pergolado Sustentavel Saraiva"

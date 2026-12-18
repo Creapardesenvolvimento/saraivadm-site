@@ -1,5 +1,6 @@
 ---
 titulo: "Beleza Sustentável: Forro de Bambu para Área Gourmet"
+seoTitulo: "Forro de bambu para área gourmet: beleza sustentável"
 descricao: "Na busca por uma alternativa eco-consciente e esteticamente atraente para sua área gourmet, o forro de bambu emerge como uma escolha excepcional."
 resumo: "Na busca por uma alternativa eco-consciente e esteticamente atraente para sua área gourmet, o forro de bambu emerge como uma escolha excepcional."
 imagem: ../../assets/img/blog/beleza-sustentavel-forro-de-bambu/capa.jpg

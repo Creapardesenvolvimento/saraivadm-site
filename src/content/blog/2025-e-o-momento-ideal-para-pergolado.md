@@ -1,6 +1,7 @@
 ---
 titulo: "Por que 2025 é o Momento Ideal para Iniciar Sua Obra de Pergolado de Madeira!"
-descricao: "Se você sonha em ter um pergolado de madeira para aproveitar as estações mais quentes do ano, então 2025 pode ser o ano ideal para dar início à sua obra.…"
+seoTitulo: "Por que começar a obra do pergolado de madeira agora"
+descricao: "Planejar o pergolado de madeira com antecedência garante a obra pronta para o verão. Veja por que começar agora e como se organizar."
 resumo: "Se você sonha em ter um pergolado de madeira para aproveitar as estações mais quentes do ano, então 2025 pode ser o ano ideal para dar início à sua obra. Planejando com antecedência, você…"
 imagem: ../../assets/img/blog/2025-e-o-momento-ideal-para-pergolado/capa.jpg
 imagemAlt: "pergolado de madeira no espaço de lazer saraiva"
@@ -11,7 +12,7 @@ Se você sonha em ter um [pergolado de madeira](https://www.youtube.com/watch?v=
 
 ****Os Benefícios de Iniciar a Obra em 2025****
 
-**1. Período de Entressafra**
+## 1. Período de Entressafra
 
 Historicamente, a baixa procura por serviços de construção no início do ano cria uma espécie de “entressafra”, beneficiando aqueles que são proativos no planejamento. **A tendência é que o verão seja uma época de alta demandada, pois muitos buscam finalizar projetos antes da temporada de festas e férias.** Ao começar sua obra no início de 2025, você evita o aumento dos preços causado por esta alta demanda e aproveita um mercado mais tranquilo.
 

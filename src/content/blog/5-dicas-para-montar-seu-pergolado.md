@@ -1,6 +1,7 @@
 ---
 titulo: "5 Dicas para Montar seu Pergolado na Área Gourmet – Transforme seu Espaço em um Refúgio Aconchegante"
-descricao: "Descubra como utilizar um pergolado para criar um ambiente encantador na sua área gourmet Se você possui uma área gourmet em sua casa e deseja torná-la ainda mais…"
+seoTitulo: "5 dicas de pergolado para área gourmet"
+descricao: "Veja 5 dicas para montar um pergolado na área gourmet, com cobertura, iluminação e layout que deixam o espaço aconchegante."
 resumo: "Descubra como utilizar um pergolado para criar um ambiente encantador na sua área gourmet Se você possui uma área gourmet em sua casa e deseja torná-la ainda mais convidativa e…"
 imagem: ../../assets/img/blog/5-dicas-para-montar-seu-pergolado/capa.jpg
 imagemAlt: "pergolado para área gourmet Saraiva"

@@ -1,6 +1,6 @@
 ---
 titulo: "A Importância da Limpeza Regular das Calhas"
-descricao: "Hoje, vamos abordar uma dica essencial para preservar a integridade do seu pergolado de madeira: a limpeza das calhas! Essa prática não é apenas importante para as…"
+descricao: "Calhas sujas danificam o pergolado de madeira. Veja por que limpar calhas, rufos e condutores com frequência e como fazer."
 resumo: "Hoje, vamos abordar uma dica essencial para preservar a integridade do seu pergolado de madeira: a limpeza das calhas! Essa prática não é apenas importante para as calhas, mas também para…"
 imagem: ../../assets/img/blog/a-importancia-da-limpeza-das-calhas/capa.jpg
 imagemAlt: "Limpeza regular das calhas Saraiva"

@@ -1,6 +1,6 @@
 ---
 titulo: "Puro charme: Forro de Bambu no Pergolado"
-descricao: "Sustentáveis, charmosos e ecléticos, os materiais naturais estão em alta, como o forro de bambu, casando com diferentes composições decorativas e aliando conforto…"
+descricao: "Veja como o forro de bambu deixa o pergolado de madeira mais charmoso e sustentável, combinando com vários estilos de decoração."
 resumo: "Sustentáveis, charmosos e ecléticos, os materiais naturais estão em alta, como o forro de bambu, casando com diferentes composições decorativas e aliando conforto, estilo e elegância.…"
 imagem: ../../assets/img/blog/puro-charme-forro-de-bambu-no-pergolado/capa.jpg
 imagemAlt: "Forro de bambu para pergolado Saraiva"
@@ -17,7 +17,7 @@ Ecologicamente correto, é, portanto, tendência em todo o mundo. Quem opta por 
 
 Vale ressaltar que a maioria dos [forros de bambu](/forro-em-esteiras-de-bambu/) para teto não podem ser utilizados sozinhos: eles devem estar sempre protegidos por algum tipo de [cobertura](/cobertura-para-pergolado/). As placas não são resistentes às intempéries e acabarão estragando se ficarem expostas a chuva.
 
-### **Alvenaria e forro de bambu casam perfeitamente**
+## Alvenaria e forro de bambu casam perfeitamente
 
 Materiais tradicionais, como a alvenaria, por exemplo, ganham muito mais estilo com o forro de [bambu](/forro-em-esteiras-de-bambu/ "bambu"). O revestimento de bambu é uma ótima solução para quem deseja uma novo visual para uma varanda ou no [pergolado](/pergolado-de-madeira/) de construção tradicional.
 
@@ -33,13 +33,13 @@ Já para quem prefere uma elegância rústica, como o estilo mediterrâneo, esca
 
 ![Puro charme: Forro de Bambu no Pergolado](../../assets/img/blog/puro-charme-forro-de-bambu-no-pergolado/04.jpg)
 
-### **Beleza e funcionalidade**
+## Beleza e funcionalidade
 
 O [forro de bambu](/forro-em-esteiras-de-bambu/) tem uma função extra para coberturas de vidro e policarbonato, que acumulam sujeira com relativo tempo de uso: disfarçar essa aparência ruim e deixar o teto clean e bonito. Neste aspecto, o [forro de bambu](/forro-em-esteiras-de-bambu/) com cobertura diferenciada e faz jogos de luz e sombra, que deixam o espaço ainda mais convidativo.
 
 ![Puro charme: Forro de Bambu no Pergolado](../../assets/img/blog/puro-charme-forro-de-bambu-no-pergolado/05.jpg)
 
-### **Personalização do Forro**
+## Personalização do Forro
 
 A [Saraiva Design em Madeiras](/) se destaca no ramo por produzir esteiras de bambu sob medida, eliminando assim emendas desnecessárias ou perda de material. O f[orro de bambu](https://casaeconstrucao.org/decoracao/decoracao-com-bambu/) é produzido conforme o projeto ou estrutura do cliente.
 
@@ -67,7 +67,7 @@ As esteiras de bambu são enviadas tratadas e impermeabilizadas, prontas para se
 
 *Mosso Especial Para Simples (Cod. 515)*
 
-### **ESTEIRAS DE BAMBU EM PERGOLADO DE ALUMÍNIO**
+## Esteiras de bambu em pergolado de alumínio
 
 O [forro de bambu pode ser produzido sob medida](/portfolio/), de acordo com o tamanho de cada vão e instalado em um pergolado de alumínio, a instalação é bem simples, e o processo de colocação é através de molduras, que normalmente são produzidas em madeira, na medida de 2x2cm, também conhecida como “baguetes” ou “ripinhas”.  
   
@@ -77,7 +77,7 @@ Após fixados as molduras, o forro de bambu deve ser fixado por cima das mesmas 
   
 Existes alguns outros processos de instalações para as esteiras de bambu, esses devem ser consultados com a nossa equipe técnica, que vai avaliar a necessidade do projeto e indicar a melhor forma de instalação das esteiras de bambu no pergolado de alumínio.
 
-### **FORRO DE BAMBU PARA CHURRASQUEIRA**
+## Forro de bambu para churrasqueira
 
 O forro de bambu é uma ótima opção para a forração de pergolados em ambientes [gourmet ou de churrasco.](https://www.tuacasa.com.br/area-de-churrasqueira/) O design mais rústico das esteiras de bambu combinam com churrasqueiras revestidas de “tijolinho” ou em ambientes mais robustos, rústicos e com madeira.
 
@@ -85,7 +85,7 @@ As esteiras de bambu têm uma tonalidade amarelada, harmonizando com o marrom da
 
 Tramado em trama simples, trama dupla ou até mesmo roliço, as esteiras de bambu ajudam na acústica do ambiente, na redução do calor e até mesmo na claridade para o ambiente, já que o forro deixa passar alguns feixes de luz entre as tramas.
 
-### **FORRO EM ESTEIRA DE BAMBU PARA JARDIM**
+## Forro em esteira de bambu para jardim
 
 O forro de bambu, ideal para [ambientes externos](https://www.vivadecora.com.br/revista/pergolado/), seria em esteiras de bambu autoclavadas, essas recebem um tratamento químico, através do processo de autoclavamento e garantem resistência a ataques biológicos e intempéries. Sendo a melhor opção para quem busca simplesmente, esteiras de bambu para colocar no jardim. As esteiras de bambu autoclavadas possuem uma característica mais esverdeada e acinzentada e são confeccionadas em placas de 1,00m x 1,50m ou 0,50m x 1,00m.
 

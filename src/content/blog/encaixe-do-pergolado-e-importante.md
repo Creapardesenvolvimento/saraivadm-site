@@ -1,6 +1,7 @@
 ---
 titulo: "Por que o encaixe do pergolado é tão importante?"
-descricao: "Atualmente, o pergolado de madeira é uma das estruturas mais desejadas e valorizadas para áreas de lazer. Ele é apreciado tanto por arquitetos quanto por…"
+seoTitulo: "Por que o encaixe do pergolado é tão importante"
+descricao: "Pergolado com encaixe ou madeira empilhada? Entenda a diferença entre as técnicas e por que o encaixe garante mais resistência."
 resumo: "Atualmente, o pergolado de madeira é uma das estruturas mais desejadas e valorizadas para áreas de lazer. Ele é apreciado tanto por arquitetos quanto por proprietários de imóveis, pois…"
 imagem: ../../assets/img/blog/encaixe-do-pergolado-e-importante/capa.jpg
 imagemAlt: "encaixes em pergolado saraiva"
@@ -17,7 +18,7 @@ Por outro lado, é fácil encontrar exemplos de pergolados sem encaixe, especial
 
 Vamos descobrir agora.
 
-**Encaixe das madeiras: um elemento fundamental no pergolado**
+## Encaixe das madeiras: um elemento fundamental no pergolado
 
 Ao observar um pergolado de madeira sem encaixe, você pode sentir que algo está faltando. E não se trata apenas de estética, mas também de segurança.
 
@@ -25,7 +26,7 @@ Pense no pergolado como um conjunto de peças de madeira empilhadas. **Se não e
 
 Fazer um [pergolado com encaixes de madeira](https://www.instagram.com/reel/DBbjeegqilL/) exige mais trabalho, tempo e habilidade especializada. Portanto, para quem não é um profissional do ramo ou está começando, é muito mais simples e econômico apenas empilhar as peças de madeira, sem realizar os encaixes necessários.
 
-**Riscos de um pergolado sem encaixe**
+## Riscos de um pergolado sem encaixe
 
 O problema é que um pergolado construído sem encaixes pode apresentar riscos que o construtor pode não mencionar, especialmente se estiver mais interessado em fechar o contrato do que na qualidade da obra.
 
@@ -35,7 +36,7 @@ Dessa forma, um pergolado com encaixe é mais seguro, mais bonito e possui uma v
 
 Um dos segredos é evitar “ferir” a viga de apoio, o que poderia comprometer toda a estrutura. Em regra, os encaixes devem ser feitos nas colunas e travessas, e não diretamente na viga principal.
 
-**Encaixes perfeitos também realçam a estética**
+## Encaixes perfeitos também realçam a estética
 
 Além de proporcionar segurança, os encaixes perfeitos trazem um ganho estético significativo ao pergolado. **Quando não há encaixes, as madeiras parecem desorganizadas, o que resulta em um visual menos atraente e uma menor valorização do espaço.**
 

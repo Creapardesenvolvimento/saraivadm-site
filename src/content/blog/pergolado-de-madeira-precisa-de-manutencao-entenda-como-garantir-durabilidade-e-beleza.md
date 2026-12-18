@@ -1,6 +1,7 @@
 ---
 titulo: "Pergolado de madeira precisa de manutenção? Entenda como garantir durabilidade e beleza"
-descricao: "O pergolado de madeira é uma das estruturas mais valorizadas em projetos de áreas externas, trazendo elegância, aconchego e integração com a natureza. Porém, uma…"
+seoTitulo: "Pergolado de madeira precisa de manutenção?"
+descricao: "Sim, o pergolado de madeira precisa de manutenção. Veja com que frequência fazer, quais produtos usar e os sinais de alerta."
 resumo: "O pergolado de madeira é uma das estruturas mais valorizadas em projetos de áreas externas, trazendo elegância, aconchego e integração com a natureza. Porém, uma dúvida muito comum entre…"
 imagem: ../../assets/img/blog/pergolado-de-madeira-precisa-de-manutencao-entenda-como-garantir-durabilidade-e-beleza/capa.jpg
 imagemAlt: "Pergolado de madeira precisa de manutenção? Entenda como garantir durabilidade e beleza"
@@ -132,15 +133,25 @@ Quando realizada de forma preventiva, a manutenção costuma ser simples e ajuda
 
 ## Perguntas Frequentes
 
-**Todo pergolado de madeira precisa de manutenção?**Sim. Independentemente do tipo de madeira, cuidados periódicos são recomendados para preservar a estrutura.
+**Todo pergolado de madeira precisa de manutenção?**
 
-**Pergolado de madeira exige muita manutenção?**Não. Quando o pergolado é construído com madeiras nobres como **Garapeira** ou **Cumaru** e recebe manutenção preventiva periódica, os cuidados necessários são simples e contribuem para preservar a beleza e a durabilidade da estrutura por muitos anos.
+Sim. Independentemente do tipo de madeira, cuidados periódicos são recomendados para preservar a estrutura.
 
-**A chuva danifica o pergolado de madeira?**Quando a madeira é adequada para áreas externas e recebe manutenção correta, ela apresenta excelente desempenho mesmo em ambientes expostos.
+**Pergolado de madeira exige muita manutenção?**
 
-**O sol afeta a madeira?**A exposição constante ao sol pode causar desgaste gradual do acabamento, tornando a manutenção importante para a conservação da estrutura.
+Não. Quando o pergolado é construído com madeiras nobres como **Garapeira** ou **Cumaru** e recebe manutenção preventiva periódica, os cuidados necessários são simples e contribuem para preservar a beleza e a durabilidade da estrutura por muitos anos.
 
-**Cobrir o pergolado ajuda na durabilidade?**Sim. Coberturas adequadas ajudam a reduzir a exposição direta às intempéries e contribuem para a preservação da madeira.
+**A chuva danifica o pergolado de madeira?**
+
+Quando a madeira é adequada para áreas externas e recebe manutenção correta, ela apresenta excelente desempenho mesmo em ambientes expostos.
+
+**O sol afeta a madeira?**
+
+A exposição constante ao sol pode causar desgaste gradual do acabamento, tornando a manutenção importante para a conservação da estrutura.
+
+**Cobrir o pergolado ajuda na durabilidade?**
+
+Sim. Coberturas adequadas ajudam a reduzir a exposição direta às intempéries e contribuem para a preservação da madeira.
 
 ---
 

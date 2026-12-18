@@ -1,6 +1,7 @@
 ---
 titulo: "3 Pontos Importantes Na Hora De Criar a Sua Área Gourmet Com Pergolado de Madeira"
-descricao: "Reunir, receber, degustar: verbos saborosos e afetivos. Momentos que criam memórias. A área gourmet com pergolado de madeira é um convite a boa mesa, charmosa e…"
+seoTitulo: "Área gourmet com pergolado de madeira: 3 pontos-chave"
+descricao: "Veja 3 pontos importantes para criar uma área gourmet com pergolado de madeira charmosa, confortável e do seu jeito."
 resumo: "Reunir, receber, degustar: verbos saborosos e afetivos. Momentos que criam memórias. A área gourmet com pergolado de madeira é um convite a boa mesa, charmosa e acolhedora, totalmente a…"
 imagem: ../../assets/img/blog/pergolado-de-madeira-3-pontos-importantes/capa.jpg
 imagemAlt: "3 pontos importantes Saraiva"
@@ -19,7 +20,7 @@ A paleta de cores também imprime identidade. Vale sempre mesclar tonalidades pa
 
 Quadros na parede, principalmente temáticos, com frases ou imagens relacionadas a comidas e/ou bebidas, são a cereja do bolo para uma atmosfera convidativa.
 
-## 1) **Conforto e Funcionalidade**
+## 1) Conforto e Funcionalidade
 
 O conforto é palavra de ordem, tão essencial como a funcionalidade do espaço. Atente-se sempre à boa circulação de pessoas. Áreas livres proporcionam bem-estar.
 
@@ -27,7 +28,7 @@ Além de cadeiras e mesas bem distribuídas, banquetas e pufes ajudam na acomoda
 
 Se o seu espaço permitir, construa uma ilha ou mesa cumprida – o que torna o lugar mais prático para os chefs amadores. Uma sugestão? Coloque tábuas de corte e instale um suporte para pendurar espetos e utensílios básicos para serem usados na cozinha. Ilhas com [cooktop](https://en.wikipedia.org/wiki/Cooktop) também agilizam as reuniões, aproximando os equipamentos de preparo.
 
-## 2) **Itens Essenciais Para a Área Gourmet com Pergolado** de Madeira
+## 2) Itens Essenciais Para a Área Gourmet com Pergolado de Madeira
 
 A [churrasqueira](https://br.pinterest.com/vivadecorabr/modelos-de-churrasqueira/), por exemplo, é quase sagrada quando o assunto é área gourmet. Ela é facilmente inserida em projetos com pergolado de madeira.
 
@@ -39,7 +40,7 @@ Além da churrasqueira e do forno a lenha, os armários não podem ser esquecido
 
 Uma observação fundamental: a área gourmet com pergolado de madeira deve possuir pontos elétricos perto dos eletrodomésticos, tomadas bem-posicionadas e planejadas.
 
-## 3) **Um Toque Extra de Charme**
+## 3) Um Toque Extra de Charme
 
 Um item adorável? Coloque uma [chopeira](https://br.pinterest.com/search/pins/?rs=ac&len=2&q=chopeira%20area%20gourmet&eq=chopeira&etslf=2132&term_meta[]=chopeira%7Cautocomplete%7C0&term_meta[]=area%7Cautocomplete%7C0&term_meta[]=gourmet%7Cautocomplete%7C0) na sua área gourmet**.** Além de estilosas, essas peças dão um ar sugestivo e cativam até aqueles que não são tão cervejeiros assim, criando um clima leve e alegre.
 

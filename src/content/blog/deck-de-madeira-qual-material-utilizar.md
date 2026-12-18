@@ -1,6 +1,7 @@
 ---
 titulo: "Deck de Madeira: 5 Dicas para escolher a madeira certa."
-descricao: "Descubra algumas dicas para fazer a escolha certa para um Deck de Madeira durável e atraente. Os decks de madeira são um complemento charmoso e funcional para…"
+seoTitulo: "Deck de madeira: 5 dicas para escolher a madeira"
+descricao: "Veja 5 dicas para escolher a madeira certa para o deck, com as espécies mais resistentes para áreas externas e piscinas."
 resumo: "Descubra algumas dicas para fazer a escolha certa para um Deck de Madeira durável e atraente. Os decks de madeira são um complemento charmoso e funcional para qualquer área externa.…"
 imagem: ../../assets/img/blog/deck-de-madeira-qual-material-utilizar/capa.jpg
 imagemAlt: "Deck de madeira 5 dicas Saraiva"

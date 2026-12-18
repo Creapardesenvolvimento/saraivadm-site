@@ -8,13 +8,39 @@ import { site } from '../../data/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+  // "Leia também": os 3 posts mais parecidos pelas palavras do endereço e do título.
+  // Palavras raras (ex.: "decoracao", "bambu") pesam mais que as comuns (ex.: "pergolado").
+  const vazias = new Set(['de', 'do', 'da', 'dos', 'das', 'para', 'com', 'no', 'na', 'em', 'um', 'uma', 'seu', 'sua', 'que', 'qual', 'como', 'por', 'ou', 'mais', 'dicas', 'guia', 'completo', 'melhor', 'vale', 'pena', 'entenda', 'veja', 'saraiva', 'design', 'madeiras', 'escolher', 'importante', 'importantes', 'pode', 'usar', 'garantir', 'precisa', 'sobre']);
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const palavras = (p: (typeof posts)[number]) =>
+    new Set(
+      norm(`${p.id} ${p.data.titulo}`)
+        .split(/[^a-z0-9]+/)
+        .map((w) => w.replace(/s$/, ''))
+        .filter((w) => w.length > 2 && !vazias.has(w) && !/^\d+$/.test(w)),
+    );
+  const mapa = posts.map((p) => ({ p, w: palavras(p) }));
+  const freq = new Map<string, number>();
+  mapa.forEach(({ w }) => w.forEach((k) => freq.set(k, (freq.get(k) ?? 0) + 1)));
+  const peso = (k: string) => Math.log(posts.length / (freq.get(k) ?? 1));
+  return mapa.map(({ p, w }) => {
+    const relacionados = mapa
+      .filter((x) => x.p.id !== p.id)
+      .map((x) => ({ p: x.p, n: [...x.w].filter((k) => w.has(k)).reduce((s, k) => s + peso(k), 0) }))
+      .sort((a, b) => b.n - a.n || b.p.data.publicado.valueOf() - a.p.data.publicado.valueOf())
+      .slice(0, 3)
+      .map((x) => x.p);
+    return { params: { id: p.id }, props: { post: p, relacionados } };
+  });
 }
 
-const { post } = Astro.props;
+const { post, relacionados } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
 const url = `${site.url}/blog/${post.id}/`;
+// Título para o Google: até ~60 caracteres. A marca só entra quando cabe.
+const baseTitulo = d.seoTitulo ?? d.titulo;
+const tituloPagina = baseTitulo.length <= 43 ? `${baseTitulo} | Saraiva Design` : baseTitulo;
 const imgSchema = await getImage({ src: d.imagem, width: 1200, format: 'jpg', quality: 80 });
 
 const schema = [
@@ -45,7 +71,7 @@ const schema = [
 ---
 
 <Base
-  title={`${d.seoTitulo ?? d.titulo} | Saraiva Design`}
+  title={tituloPagina}
   description={d.descricao}
   image={d.imagem}
   ogType="article"
@@ -69,6 +95,25 @@ const schema = [
       </div>
     </div>
   </article>
+  {
+    relacionados.length > 0 && (
+      <section class="post-rel" aria-labelledby="post-rel-titulo">
+        <div class="post-rel__wrap">
+          <h2 id="post-rel-titulo">Leia também</h2>
+          <ul>
+            {relacionados.map((r) => (
+              <li>
+                <a href={`/blog/${r.id}/`}>
+                  <Image src={r.data.imagem} alt="" widths={[400, 700]} sizes="(max-width: 767px) 100vw, 320px" quality={80} />
+                  <span>{r.data.titulo}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
   <ContactForm titulo="Gostou? Fale com a nossa equipe<br> e receba um projeto sob medida" />
 </Base>
 
@@ -137,5 +182,64 @@ const schema = [
   }
   .post__conteudo :global(img) {
     border-radius: var(--raio);
+  }
+  .post__conteudo :global(.post__video) {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: 24px 0;
+  }
+  .post__conteudo :global(.post__video iframe) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: var(--raio);
+  }
+  .post-rel {
+    padding: var(--secao) var(--wrap-pad) 0;
+  }
+  .post-rel__wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  .post-rel h2 {
+    font-family: var(--fonte-titulos);
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 600;
+    color: var(--sar-marrom-escuro);
+    margin-bottom: 24px;
+  }
+  .post-rel ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .post-rel a {
+    display: block;
+    color: var(--sar-marrom-escuro);
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: left;
+  }
+  .post-rel img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--raio);
+    margin-bottom: 12px;
+  }
+  .post-rel a:hover span,
+  .post-rel a:focus-visible span {
+    text-decoration: underline;
+  }
+  @media (max-width: 767px) {
+    .post-rel ul {
+      grid-template-columns: 1fr;
+    }
   }
 </style>

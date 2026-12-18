@@ -1,6 +1,7 @@
 ---
 titulo: "Pergolado metálico para área Gourmet: 3 vantagens que fazem a diferença"
-descricao: "A área gourmet deixou de ser apenas um espaço para preparar refeições e se tornou um dos principais ambientes de convivência da casa. Por isso, conforto, proteção…"
+seoTitulo: "Pergolado metálico para área gourmet: 3 vantagens"
+descricao: "Veja 3 vantagens do pergolado metálico na área gourmet: proteção, conforto e integração com a arquitetura da casa."
 resumo: "A área gourmet deixou de ser apenas um espaço para preparar refeições e se tornou um dos principais ambientes de convivência da casa. Por isso, conforto, proteção e integração com a…"
 imagem: ../../assets/img/blog/pergolado-metalico-para-area-gourmet-3-vantagens-que-fazem-a-diferenca/capa.jpg
 imagemAlt: "Pergolado metálico para área Gourmet: 3 vantagens que fazem a diferença"
@@ -15,7 +16,7 @@ Mas será que ele é uma boa escolha? Conheça 3 vantagens do [pergolado metáli
 
 ---
 
-## ****O que é um pergolado metálico para área gourmet?****
+## O que é um pergolado metálico para área gourmet?
 
 O [pergolado metálico](/pergolado-metalico/) é uma estrutura desenvolvida com perfis de aço que pode ser utilizada para ampliar ou criar áreas de convivência protegidas.
 
@@ -62,7 +63,7 @@ Dessa forma, churrasqueira, mesas, móveis e demais elementos da área gourmet f
 
 ---
 
-## **Pergolado metálico para área gourmet esquenta?**
+## Pergolado metálico para área gourmet esquenta?
 
 A estrutura metálica, por si só, não determina o conforto térmico da área gourmet. O desempenho do ambiente está diretamente relacionado à **cobertura e à solução de forração utilizadas no pergolado**.
 
@@ -78,7 +79,7 @@ Assim, em vez de analisar apenas o material da estrutura, o ideal é considerar 
 
 ![Pergolado metálico para área Gourmet: 3 vantagens que fazem a diferença](../../assets/img/blog/pergolado-metalico-para-area-gourmet-3-vantagens-que-fazem-a-diferenca/01.jpg)
 
-## **Quanto custa um pergolado metálico para área gourmet?**
+## Quanto custa um pergolado metálico para área gourmet?
 
 O investimento em um pergolado metálico para área gourmet pode variar de acordo com as dimensões, especificações da estrutura, cobertura e acabamentos escolhidos.
 
@@ -98,7 +99,7 @@ Por isso, o orçamento final depende da análise do projeto e da solução mais 
 
 ---
 
-## ****Perguntas Frequentes****
+## Perguntas Frequentes
 
 **Pergolado metálico pode ficar na chuva?**
 

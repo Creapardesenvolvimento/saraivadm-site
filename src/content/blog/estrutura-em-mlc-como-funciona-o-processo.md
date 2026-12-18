@@ -11,7 +11,7 @@ schemaExtra: [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity
 
 Montar uma estrutura em MLC envolve mais do que simplesmente “montar peças de madeira”. Existe um processo técnico que vai do projeto ao acabamento final. Entenda como ele funciona.
 
-## ![Estrutura em MLC: Como Funciona o Processo?](../../assets/img/blog/estrutura-em-mlc-como-funciona-o-processo/01.jpg)
+![Estrutura em MLC: Como Funciona o Processo?](../../assets/img/blog/estrutura-em-mlc-como-funciona-o-processo/01.jpg)
 
 ## Etapa 1: Projeto e dimensionamento
 

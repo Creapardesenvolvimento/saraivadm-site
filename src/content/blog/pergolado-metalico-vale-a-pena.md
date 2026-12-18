@@ -1,6 +1,6 @@
 ---
 titulo: "Pergolado metálico: Vale a pena?"
-descricao: "O pergolado metálico tem conquistado cada vez mais espaço em projetos residenciais e comerciais devido à sua versatilidade, resistência e visual contemporâneo. Mas…"
+descricao: "Pergolado metálico vale a pena? Veja vantagens, durabilidade, manutenção e em quais projetos ele é a melhor escolha."
 resumo: "O pergolado metálico tem conquistado cada vez mais espaço em projetos residenciais e comerciais devido à sua versatilidade, resistência e visual contemporâneo. Mas será que realmente vale…"
 imagem: ../../assets/img/blog/pergolado-metalico-vale-a-pena/capa.jpg
 imagemAlt: "Pergolado metálico: Vale a pena?"

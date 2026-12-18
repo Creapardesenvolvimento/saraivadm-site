@@ -1,6 +1,6 @@
 ---
 titulo: "Como montar um pergolado de madeira?"
-descricao: "Existem algumas etapas para a montagem do pergolado de madeira perfeito para seu ambiente. Basicamente você precisa pensar em qual a funcionalidade do pergolado…"
+descricao: "Veja as etapas para montar um pergolado de madeira, da função do espaço à escolha da cobertura, e planeje o seu sem erros."
 resumo: "Existem algumas etapas para a montagem do pergolado de madeira perfeito para seu ambiente. Basicamente você precisa pensar em qual a funcionalidade do pergolado, será para proteção do sol…"
 imagem: ../../assets/img/blog/como-montar-um-pergolado-de-madeira/capa.jpg
 imagemAlt: "Como montar Saraiva"

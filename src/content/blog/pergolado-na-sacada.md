@@ -1,5 +1,6 @@
 ---
 titulo: "Pergolado na Sacada: Pontos Importantes para o seu Espaço Exterior!"
+seoTitulo: "Pergolado na sacada: pontos importantes do projeto"
 descricao: "Quando se trata de criar um ambiente elegante e funcional em sua sacada, investir em um pergolado é uma escolha inteligente."
 resumo: "Quando se trata de criar um ambiente elegante e funcional em sua sacada, investir em um pergolado é uma escolha inteligente."
 imagem: ../../assets/img/blog/pergolado-na-sacada/capa.jpg
