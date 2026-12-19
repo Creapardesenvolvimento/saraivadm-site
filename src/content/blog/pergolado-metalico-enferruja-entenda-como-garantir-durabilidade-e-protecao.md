@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado metálico enferruja? Entenda como garantir durabilidade e proteção"
-seoTitulo: "Pergolado metálico enferruja? Veja como proteger"
 descricao: "Pergolado metálico enferruja? Entenda a oxidação e veja como galvanização, pintura e manutenção garantem a durabilidade."
 resumo: "Uma das dúvidas mais frequentes de quem está pesquisando um projeto para área externa é: pergolado metálico enferruja? A resposta é simples: todo material metálico está sujeito à oxidação…"
 imagem: ../../assets/img/blog/pergolado-metalico-enferruja-entenda-como-garantir-durabilidade-e-protecao/capa.jpg

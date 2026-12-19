@@ -1,0 +1,178 @@
+{
+ "slug": "pergolado-de-madeira-campinas",
+ "nome": "Pergolado de madeira em Campinas",
+ "seo": {
+  "title": "Pergolado de Madeira em Campinas | Saraiva Pergolados",
+  "description": "Pergolado de madeira sob medida em Campinas: projeto, fabricação e instalação com cobertura e forro de palha ou bambu. Escritório no Swiss Park. Peça orçamento."
+ },
+ "hero": {
+  "titulo": "Pergolado de madeira em Campinas",
+  "texto": "Projeto, fabricação e instalação sob medida em Campinas e região, com forro de palha ou bambu, telha PergoConfort e sistema completo de calhas e rufos.",
+  "imagem": "pergolado-de-madeira-residencia-campinas.jpg"
+ },
+ "faixa": [
+  "Escritório em Campinas",
+  "Visita técnica no local",
+  "Projeto sob medida",
+  "Instalação completa"
+ ],
+ "tipo": "produto",
+ "botoes": null,
+ "tituloForm": null,
+ "areaServed": {
+  "@type": "City",
+  "name": "Campinas",
+  "containedInPlace": {
+   "@type": "State",
+   "name": "São Paulo"
+  }
+ },
+ "relacionados": [
+  "/pergolado-de-madeira/",
+  "/pergolado-metalico/",
+  "/cobertura-para-pergolado/",
+  "/pergoconfort/",
+  "/forro-de-palha/",
+  "/forro-em-esteiras-de-bambu/"
+ ],
+ "secoes": [
+  {
+   "tipo": "conteudo",
+   "titulo": "Pergolado de madeira em Campinas, feito por quem está na cidade",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A Saraiva Design em Madeiras fica em Campinas, no Swiss Park. Daqui atendemos casas, condomínios, empresas e instituições de toda a cidade com <a href=\"/pergolado-de-madeira/\">pergolados de madeira sob medida</a>: do levantamento das medidas à instalação completa, com cobertura, forro, calhas, rufos e iluminação.</p><p>Estar na cidade faz diferença na obra. A visita técnica, o acompanhamento da montagem e qualquer ajuste depois da entrega ficam com a mesma equipe que desenhou o seu pergolado.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Pergolados de madeira que já fizemos em Campinas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "linha",
+     "arquivo": "pergolado-de-madeira-puc-campinas.jpg",
+     "alt": "Pergolado de madeira na área de convivência da PUC-Campinas",
+     "html": "<h3>PUC-Campinas</h3><p>Pergolado de madeira de grande extensão para a área de convivência do campus, com colunas robustas e vigamento aparente que dá sombra às mesas.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "pergolado-de-madeira-residencia-campinas.jpg",
+     "alt": "Pergolado de madeira com cobertura translúcida e iluminação em residência de Campinas",
+     "html": "<h3>Residência com vista para a mata</h3><p>Pergolado modelo caixa com cobertura translúcida e spots de iluminação, criando um estar coberto ao lado do jardim.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "pergolado-metalico-piscina-campinas.jpg",
+     "alt": "Pergolado com estrutura metálica e forro de madeira ao lado da piscina em Campinas",
+     "html": "<h3>Área da piscina</h3><p>Estrutura metálica com forro ripado de madeira junto à piscina. Quando o projeto pede, combinamos madeira e aço. <a href=\"/pergolado-metalico-campinas/\">Veja o pergolado metálico em Campinas</a>.</p>"
+    },
+    {
+     "t": "html",
+     "html": "<p>Mais obras no nosso <a href=\"/portfolio/\">portfólio</a> e no <a href=\"/antes-depois/\">antes e depois</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Como funciona o seu pergolado em Campinas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "cards",
+     "itens": [
+      {
+       "titulo": "Medidas e fotos",
+       "html": "<p>Levantamos as medidas do local e as fotos do ambiente, e entendemos como você quer usar o espaço.</p>"
+      },
+      {
+       "titulo": "Projeto",
+       "html": "<p>Definimos o modelo (caixa ou com beiral), as bitolas, a cobertura e o forro, e você aprova antes da fabricação.</p>"
+      },
+      {
+       "titulo": "Fabricação",
+       "html": "<p>As peças são produzidas com o nosso sistema exclusivo de fixação e encaixe, que dá estabilidade e acabamento limpo.</p>"
+      },
+      {
+       "titulo": "Instalação completa",
+       "html": "<p>Montamos o pergolado com cobertura, forro, vedação, calhas, rufos, condutores e iluminação. Você recebe tudo pronto.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Madeira e medidas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Trabalhamos com madeira de alta qualidade, selecionada para uso externo. As seções são definidas pelo tamanho do vão e pelo peso da cobertura escolhida.</p><p>Quer entender melhor? Veja o guia de <a href=\"/blog/tamanhos-bitolas-de-um-pergolado/\">bitolas de madeira para pergolado</a> e qual é <a href=\"/blog/qual-a-melhor-madeira-para-pergolado/\">a melhor madeira para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Cobertura e forro para o calor de Campinas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Campinas tem verões quentes e chuvas fortes, então a cobertura é a parte do projeto que mais pesa no conforto. As opções que mais instalamos:</p><ul><li><a href=\"/pergoconfort/\"><strong>Telha PergoConfort</strong></a>: translúcida, deixa a luz entrar e protege da chuva.</li><li><a href=\"/pergoconfort-max/\"><strong>PergoConfort Max</strong></a>: telha tipo sanduíche, para quem quer mais conforto térmico embaixo do pergolado.</li><li><a href=\"/forro-de-palha/\"><strong>Forro de palha</strong></a> e <a href=\"/forro-em-esteiras-de-bambu/\"><strong>forro de bambu</strong></a>: acabamento natural por baixo da cobertura, que ajuda a deixar o ambiente mais fresco.</li></ul><p>Para comparar todas as opções, leia <a href=\"/blog/coberturas-para-o-pergolado-de-madeira/\">vidro, policarbonato ou telha para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Atendemos toda Campinas e região",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Fazemos visitas em todos os bairros e condomínios de Campinas, como Cambuí, Nova Campinas, Taquaral, Barão Geraldo, Sousas, Joaquim Egídio, Gramado, Alphaville Campinas e Swiss Park.</p><p>Também atendemos as cidades vizinhas:</p><ul><li>Valinhos</li><li>Vinhedo</li><li>Paulínia</li><li>Indaiatuba</li><li>Jaguariúna</li><li>Holambra</li><li>Americana</li><li>Louveira</li><li>Itupeva</li></ul>"
+    }
+   ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dúvidas sobre pergolado de madeira em Campinas",
+   "intro": null,
+   "itens": [
+    {
+     "titulo": "Quanto custa um pergolado de madeira em Campinas?",
+     "html": "<p>O valor depende do tamanho, da madeira, do modelo e da cobertura escolhida. Por isso o orçamento é feito a partir das medidas e das fotos do local. Veja os fatores que mais pesam no preço em <a href=\"/blog/quanto-custa-construir-um-pergolado/\">quanto custa construir um pergolado</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês fazem a visita técnica em Campinas?",
+     "html": "<p>Sim. Como estamos em Campinas, levantamos as medidas no local para que o projeto saia exato. Fale com a gente pelo WhatsApp para agendar.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Preciso de autorização para fazer um pergolado?",
+     "html": "<p>Depende do tamanho da estrutura e das regras do seu condomínio e da prefeitura. Explicamos os cuidados em <a href=\"/blog/pergolado-de-madeira-precisa-de-alvara/\">pergolado de madeira precisa de alvará?</a> Em condomínio, vale consultar o regulamento de obras antes de começar.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "O pergolado de madeira já vem com cobertura?",
+     "html": "<p>Pode vir. Entregamos o pergolado completo, com cobertura, forro, vedação, calhas, rufos e condutores, ou só a estrutura, se for o seu caso.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Qual a manutenção de um pergolado de madeira?",
+     "html": "<p>A madeira precisa de inspeção periódica e renovação do acabamento. Explicamos o passo a passo em <a href=\"/blog/pergolado-de-madeira-precisa-de-manutencao-entenda-como-garantir-durabilidade-e-beleza/\">pergolado de madeira precisa de manutenção?</a></p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês também fazem pergolado metálico em Campinas?",
+     "html": "<p>Sim. Fazemos pergolados em aço carbono (metalon) com tratamento anticorrosivo. Veja em <a href=\"/pergolado-metalico-campinas/\">pergolado metálico em Campinas</a>.</p>",
+     "imagem": null
+    }
+   ]
+  }
+ ]
+}

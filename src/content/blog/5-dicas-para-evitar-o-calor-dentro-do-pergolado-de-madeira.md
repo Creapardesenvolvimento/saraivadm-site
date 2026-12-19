@@ -1,6 +1,5 @@
 ---
 titulo: "5 Dicas Para Evitar o Calor Dentro do Pergolado de Madeira"
-seoTitulo: "5 dicas para evitar o calor no pergolado de madeira"
 descricao: "Seu pergolado de madeira esquenta muito? Veja 5 dicas de cobertura, forro e ventilação para deixar o espaço fresco nos dias quentes."
 resumo: "Em dias quentes é possível sentir bastante calor dentro do Pergolado de Madeira, justamente pela característica de pouca inclinação, deixando a “cobertura” do pergolado mais próxima de…"
 imagem: ../../assets/img/blog/5-dicas-para-evitar-o-calor-dentro-do-pergolado-de-madeira/capa.jpg

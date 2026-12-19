@@ -1,6 +1,5 @@
 ---
 titulo: "Guia Completo para Construir Seu Pergolado de Madeira"
-seoTitulo: "Como construir um pergolado de madeira: guia completo"
 descricao: "Guia completo para construir um pergolado de madeira: etapas, escolha da madeira, fundação, montagem e acabamento."
 resumo: "Criar um pergolado de madeira requer atenção cuidadosa a várias etapas essenciais, garantindo uma construção de qualidade. Cada fase deste processo é crucial para alcançar o resultado…"
 imagem: ../../assets/img/blog/guia-completo-pergolado-de-madeira/capa.jpg

@@ -1,6 +1,6 @@
 ---
 titulo: "Quais os Tamanhos ou Bitolas das Madeiras de um Pergolado?"
-seoTitulo: "Bitolas das madeiras de um pergolado: tamanhos ideais"
+seoTitulo: "Bitolas de Madeira para Pergolado: Medidas e Tamanhos"
 descricao: "Veja as bitolas e medidas de madeira mais usadas em pergolados (colunas, vigas e caibros) e como escolher a seção certa para o seu projeto."
 resumo: "A construção de um pergolado é uma excelente maneira de valorizar a área externa de uma casa, proporcionando um espaço agradável para relaxamento e convivência. Para garantir que o…"
 imagem: ../../assets/img/blog/tamanhos-bitolas-de-um-pergolado/capa.jpg

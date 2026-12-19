@@ -1,6 +1,6 @@
 ---
 titulo: "5 aplicações do pergolado em MLC para inspirar seu projeto"
-seoTitulo: "5 aplicações do pergolado em MLC para inspirar"
+seoTitulo: "Projetos com MLC: 10 Ideias para Se Inspirar"
 descricao: "Confira 10 ideias de projetos com MLC para se inspirar em pergolados, coberturas, vigas aparentes e estruturas curvas."
 resumo: "Confira 10 ideias de projetos com MLC para se inspirar em pergolados, coberturas, vigas aparentes e estruturas curvas."
 imagem: ../../assets/img/blog/projetos-com-mlc-10-ideias-para-se-inspirar/01.jpg

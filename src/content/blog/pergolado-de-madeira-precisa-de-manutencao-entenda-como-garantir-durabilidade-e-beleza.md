@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado de madeira precisa de manutenção? Entenda como garantir durabilidade e beleza"
-seoTitulo: "Pergolado de madeira precisa de manutenção?"
 descricao: "Sim, o pergolado de madeira precisa de manutenção. Veja com que frequência fazer, quais produtos usar e os sinais de alerta."
 resumo: "O pergolado de madeira é uma das estruturas mais valorizadas em projetos de áreas externas, trazendo elegância, aconchego e integração com a natureza. Porém, uma dúvida muito comum entre…"
 imagem: ../../assets/img/blog/pergolado-de-madeira-precisa-de-manutencao-entenda-como-garantir-durabilidade-e-beleza/capa.jpg

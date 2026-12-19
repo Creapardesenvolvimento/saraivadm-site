@@ -47,7 +47,7 @@ const img = (arquivo?: string | null, pg = slug) =>
 const hero = img(p.hero.imagem) ?? heroPadrao;
 const nome: string = p.nome;
 // Nomes de produto próprios (PergoConfort, Pergokit...) mantêm a maiúscula
-const nomeProprio = /^Pergo/.test(nome);
+const nomeProprio = /^Pergo(?!lado)/.test(nome);
 const nomeMin = nomeProprio ? nome : nome.charAt(0).toLowerCase() + nome.slice(1);
 // Frases com artigo para os nomes próprios: "combinam com a PergoConfort", "Quer um Pergokit?"
 const artigo = slug === 'pergokit' ? { com: 'o', quer: 'um', de: 'do' } : nomeProprio ? { com: 'a', quer: 'a', de: 'da' } : null;
@@ -186,7 +186,7 @@ const schema: Record<string, unknown>[] = [
     url,
     image: new URL(heroSchema.src, site.url).href,
     provider: { '@id': `${site.url}/#empresa` },
-    areaServed: { '@type': 'Country', name: 'Brasil' },
+    areaServed: p.areaServed ?? { '@type': 'Country', name: 'Brasil' },
       },
   {
     '@context': 'https://schema.org',
@@ -210,7 +210,7 @@ if (duvidas) {
 }
 ---
 
-<Base title={p.seo.title} description={p.seo.description} image={hero} schema={schema} pagina={p.nome} noindex={!paginaVisivel(`/${slug}/`)} headerSobreposto>
+<Base title={p.seo.title} description={p.seo.description} image={hero} schema={schema} pagina={p.nome} headerSobreposto>
   <PageHero
     imagem={hero}
     imagemCelular={img((p.hero as { imagemCelular?: string }).imagemCelular)}

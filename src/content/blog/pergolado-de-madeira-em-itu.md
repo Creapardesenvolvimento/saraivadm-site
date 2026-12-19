@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado de Madeira em Itu: Qualidade e Sofisticação com a Saraiva Design em Madeiras"
-seoTitulo: "Pergolado de madeira em Itu | Saraiva Design"
 descricao: "Pergolado de madeira em Itu com a Saraiva Design: projetos para condomínios e residências de alto padrão, com madeira nobre."
 resumo: "A cidade de Itu projeta uma média de 1.000m² de pergolados de madeira por ano, destacando-se como um dos municípios com maior demanda por esse tipo de estrutura. Itu é conhecida por seus…"
 imagem: ../../assets/img/blog/pergolado-de-madeira-em-itu/capa.jpg

@@ -1,6 +1,5 @@
 ---
 titulo: "3 Forros Exclusivos para Pergolado: Elevando a Elegância do seu Espaço Exterior"
-seoTitulo: "3 forros exclusivos para pergolado de madeira"
 descricao: "Conheça 3 forros exclusivos para pergolado de madeira da Saraiva Design, como palha e bambu, e veja como cada um muda o ambiente."
 resumo: "O pergolado é uma estrutura que agrega valor estético e funcionalidade a qualquer espaço exterior, seja em jardins, varandas ou áreas de lazer. Para garantir que o seu pergolado não apenas…"
 imagem: ../../assets/img/blog/3-forros-exclusivos-para-pergolado/capa.jpg

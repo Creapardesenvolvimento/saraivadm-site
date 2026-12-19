@@ -1,6 +1,6 @@
 ---
 titulo: "Vidro, Policarbonato ou Telha? Conheça os 3 Principais Tipos de Cobertura Para o Pergolado de Madeira!"
-seoTitulo: "Vidro, policarbonato ou telha no pergolado de madeira?"
+seoTitulo: "Vidro, Policarbonato ou Telha? Cobertura para Pergolado"
 descricao: "Compare vidro, policarbonato e telha para cobrir o pergolado de madeira: conforto térmico, luz, preço e manutenção. Descubra a melhor opção."
 resumo: "A cobertura de um Pergolado de Madeira é, digamos, aquele toque especial, capaz de determinar o estilo do espaço. São muitas as possibilidades de material a se utilizar. A escolha depende…"
 imagem: ../../assets/img/blog/coberturas-para-o-pergolado-de-madeira/capa.jpg

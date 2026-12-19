@@ -1,6 +1,5 @@
 ---
 titulo: "05 Ambientes Planejados com Pergolado de Madeira: Beleza e Funcionalidade em Harmonia"
-seoTitulo: "5 ambientes planejados com pergolado de madeira"
 descricao: "Veja 5 ambientes planejados com pergolado de madeira, do jardim à área gourmet, e ideias para unir beleza, conforto e funcionalidade na área externa."
 resumo: "Descubra como o Pergolado de Madeira pode Transformar seus Espaços ao Ar Livre Se você busca por uma maneira encantadora de agregar beleza, conforto e funcionalidade aos seus espaços ao ar…"
 imagem: ../../assets/img/blog/05-ambientes-planejados-com-pergolado-de-madeira/capa.jpg

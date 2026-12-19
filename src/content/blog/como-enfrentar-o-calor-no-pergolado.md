@@ -1,6 +1,5 @@
 ---
 titulo: "Como Enfrentar o Calor dentro do Pergolado: 8 Dicas para Manter Seu Pergolado de Madeira Agradável nos Dias Quentes"
-seoTitulo: "8 dicas para enfrentar o calor no pergolado de madeira"
 descricao: "Veja 8 dicas para enfrentar o calor no pergolado de madeira, com cobertura, forro, ventilação e plantas para um espaço mais fresco."
 resumo: "Descubra Estratégias Inteligentes para Evitar o Calor e Aproveitar ao Máximo seu Pergolado de Madeira Desfrutar de um pergolado de madeira nos dias quentes pode ser um desafio, mas na…"
 imagem: ../../assets/img/blog/como-enfrentar-o-calor-no-pergolado/capa.jpg

@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado metálico para área Gourmet: 3 vantagens que fazem a diferença"
-seoTitulo: "Pergolado metálico para área gourmet: 3 vantagens"
 descricao: "Veja 3 vantagens do pergolado metálico na área gourmet: proteção, conforto e integração com a arquitetura da casa."
 resumo: "A área gourmet deixou de ser apenas um espaço para preparar refeições e se tornou um dos principais ambientes de convivência da casa. Por isso, conforto, proteção e integração com a…"
 imagem: ../../assets/img/blog/pergolado-metalico-para-area-gourmet-3-vantagens-que-fazem-a-diferenca/capa.jpg

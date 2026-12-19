@@ -1,6 +1,5 @@
 ---
 titulo: "Quanto Custa Piso de Madeira? Fatores que Influenciam o Valor"
-seoTitulo: "Quanto custa piso de madeira? Veja o que muda o preço"
 descricao: "Entenda quais fatores realmente influenciam o custo do piso de madeira e como funciona a composição do valor de um projeto."
 resumo: "Entenda quais fatores realmente influenciam o custo do piso de madeira e como funciona a composição do valor de um projeto."
 imagem: ../../assets/img/paginas/pisos-de-madeira/066-forro-estruturado-jequitiba-harbour.jpg

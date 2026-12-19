@@ -1,6 +1,5 @@
 ---
 titulo: "Qual a melhor cobertura para pergolado? Veja as opções e descubra qual escolher"
-seoTitulo: "Qual a melhor cobertura para pergolado? Veja as opções"
 descricao: "Compare as opções de cobertura para pergolado em proteção, luz, conforto térmico e durabilidade e descubra qual escolher."
 resumo: "A cobertura não tem apenas uma função estética. Ela influencia diretamente a proteção contra chuva, a entrada de luz natural, o conforto térmico, a durabilidade da estrutura e a forma como…"
 imagem: ../../assets/img/blog/qual-a-melhor-cobertura-para-pergolado-veja-as-opcoes-e-descubra-qual-escolher/capa.jpg

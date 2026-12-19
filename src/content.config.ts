@@ -9,7 +9,7 @@ const blog = defineCollection({
     z.object({
       titulo: z.string(),
       /** <title> para o Google (opcional, até ~60 caracteres). Padrão: titulo */
-      seoTitulo: z.string().max(70).optional(),
+      seoTitulo: z.string().max(130).optional(),
       /** Meta description (até ~155 caracteres) */
       descricao: z.string().max(170),
       /** Resumo curto mostrado nos cards */

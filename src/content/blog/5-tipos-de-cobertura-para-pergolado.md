@@ -1,6 +1,5 @@
 ---
 titulo: "5 Tipos de Cobertura para Pergolado: Escolha a Melhor Opção para Seu Projeto"
-seoTitulo: "5 tipos de cobertura para pergolado: qual escolher"
 descricao: "Conheça 5 tipos de cobertura para pergolado: telha translúcida, termoacústica, policarbonato, vidro e lona, com prós e contras."
 resumo: "Os principais tipos de cobertura para pergolado incluem Telhas translúcidas, sanduíche/termoacústica, vidro, policarbonato e lona. A seguir, vamos abordar as principais informações sobre…"
 imagem: ../../assets/img/blog/5-tipos-de-cobertura-para-pergolado/capa.jpg

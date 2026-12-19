@@ -1,6 +1,6 @@
 ---
 titulo: "Qual a Diferença entre os Forros de Palha e Bambu para o seu Pergolado?"
-seoTitulo: "Forro de palha ou de bambu: qual a diferença?"
+seoTitulo: "Forro de Palha ou Bambu? Diferenças para o Pergolado"
 descricao: "Forro de palha ou de bambu no pergolado? Compare durabilidade, conforto térmico, visual e manutenção e veja qual combina com o seu espaço."
 resumo: "Descubra as Distinções, Vantagens e Cuidados na Escolha entre os Forros de Palha e Bambu para o seu Pergolado de Madeira. Quando se trata de criar um pergolado, uma das escolhas mais…"
 imagem: ../../assets/img/blog/qual-a-diferenca-entre-os-forros/capa.jpg

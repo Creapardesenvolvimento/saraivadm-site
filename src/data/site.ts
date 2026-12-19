@@ -67,7 +67,7 @@ export const mensagemProduto = (nome: string) => {
 
 /** Nome do produto da página (pelo endereço), se for uma página de produto do menu */
 export const produtoDaPagina = (caminho: string): string | undefined => {
-  const nomes: Record<string, string> = { '/deck-de-madeira/': 'Deck de madeira', '/mlc/': 'Pergolado em MLC', '/forro-de-madeira/': 'Forro de madeira' };
+  const nomes: Record<string, string> = { '/deck-de-madeira/': 'Deck de madeira', '/mlc/': 'Pergolado em MLC', '/forro-de-madeira/': 'Forro de madeira', '/pergolado-de-madeira-campinas/': 'Pergolado de madeira em Campinas', '/pergolado-metalico-campinas/': 'Pergolado metálico em Campinas' };
   if (nomes[caminho]) return nomes[caminho];
   for (const item of menuCompleto) {
     if (item.href === caminho) return item.label;
@@ -107,8 +107,8 @@ export interface ItemMenu {
   filhos?: { label: string; href: string; descricao?: string; sub?: { label: string; href: string }[] }[];
 }
 
-// Páginas ocultas: continuam no ar pelo endereço direto, mas saem do menu, do rodapé,
-// dos cards de produtos, do sitemap, do assistente e do Google (noindex).
+// Páginas ocultas: saem do menu, do rodapé, dos cards de produtos e do assistente, mas continuam no ar,
+// no sitemap e no Google (já estavam indexadas no site antigo; algumas recebem visitas e anúncios).
 // Para mostrar uma página de novo, basta tirá-la desta lista.
 export const paginasOcultas = [
   '/telha-para-pergolado/',

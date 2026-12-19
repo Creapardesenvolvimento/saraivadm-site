@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado de Madeira, Inspiração desde a Idade Média. Conheça a Origem!"
-seoTitulo: "A origem do pergolado de madeira: da Idade Média a hoje"
 descricao: "Conheça a origem do pergolado, usado desde o fim da Idade Média, e veja como ele chegou aos projetos de área externa de hoje."
 resumo: "Cada vez mais em alta, os pergolados não são apenas uma tendência contemporânea quando o assunto é decoração, design e paisagismo. Desde o final da Idade Média e início do Renascimento, já…"
 imagem: ../../assets/img/blog/inspiracao-desde-a-idade-media-conheca-a-origem-dos-pergolados/capa.jpg

@@ -95,6 +95,62 @@
      "imagem": null
     }
    ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dicas, estilos e cuidados ao instalar a PergoPlac",
+   "itens": [
+    {
+     "titulo": "Posicionamento Correto",
+     "html": "<p>Instale a Pergoplac entre o forro e a cobertura (vidro ou policarbonato) para garantir máxima eficiência térmica.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Compatibilidade da Estrutura",
+     "html": "<p>Verifique se o pergolado já possui cobertura adequada. A Pergoplac funciona melhor em estruturas com vidro ou policarbonato.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Redução de Calor",
+     "html": "<p>A instalação correta ajuda a diminuir significativamente a entrada de calor, mantendo o ambiente mais confortável.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Manutenção da Luminosidade",
+     "html": "<p>Mesmo reduzindo o calor, a Pergoplac mantém a entrada de luz natural, preservando a claridade do espaço.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Fixação Adequada",
+     "html": "<p>Utilize suportes e encaixes corretos para evitar folgas e garantir segurança na instalação.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Ventilação do Ambiente",
+     "html": "<p>Deixe espaço para circulação de ar entre as camadas, evitando acúmulo de calor.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Proteção UV",
+     "html": "<p>A Pergoplac já conta com proteção contra raios solares, aumentando o conforto e protegendo o ambiente interno.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Integração com o Projeto",
+     "html": "<p>Combine a instalação com forros de bambu, madeira ou palha para um acabamento mais sofisticado.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Instalação Profissional",
+     "html": "<p>Recomenda-se mão de obra especializada para garantir o melhor desempenho e acabamento.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Limpeza e Conservação",
+     "html": "<p>Faça limpezas periódicas com produtos adequados para manter a transparência e eficiência térmica.</p>",
+     "imagem": null
+    }
+   ]
   }
  ]
 }

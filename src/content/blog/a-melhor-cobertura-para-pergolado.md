@@ -1,6 +1,5 @@
 ---
 titulo: "A Melhor Cobertura para Pergolado: 5 benefícios da Pergo-Confort"
-seoTitulo: "Cobertura para pergolado: 5 benefícios da PergoConfort"
 descricao: "Conheça 5 benefícios da telha PergoConfort, de poliéster com fibra de vidro, como cobertura para pergolado de madeira ou metálico."
 resumo: "Descubra como nossa cobertura de poliéster reforçado com fibra de vidro podem transformar seu espaço ao ar livre Quando se trata de criar espaços ao ar livre incríveis e aconchegantes, os…"
 imagem: ../../assets/img/blog/a-melhor-cobertura-para-pergolado/capa.jpg

@@ -1,6 +1,5 @@
 ---
 titulo: "Por que o encaixe do pergolado é tão importante?"
-seoTitulo: "Por que o encaixe do pergolado é tão importante"
 descricao: "Pergolado com encaixe ou madeira empilhada? Entenda a diferença entre as técnicas e por que o encaixe garante mais resistência."
 resumo: "Atualmente, o pergolado de madeira é uma das estruturas mais desejadas e valorizadas para áreas de lazer. Ele é apreciado tanto por arquitetos quanto por proprietários de imóveis, pois…"
 imagem: ../../assets/img/blog/encaixe-do-pergolado-e-importante/capa.jpg

@@ -1,6 +1,5 @@
 ---
 titulo: "Pergolado metálico ou madeira: Qual escolher?"
-seoTitulo: "Pergolado metálico ou de madeira: qual escolher?"
 descricao: "Pergolado metálico ou de madeira? Compare resistência, estética, manutenção e custo para escolher o melhor para seu projeto."
 resumo: "Na hora de criar uma área externa elegante e funcional, uma das dúvidas mais comuns é: pergolado metálico ou pergolado de madeira, qual escolher? Ambos os modelos oferecem benefícios…"
 imagem: ../../assets/img/blog/pergolado-metalico-ou-madeira-qual-escolher/capa.jpg

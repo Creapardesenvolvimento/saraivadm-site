@@ -209,6 +209,62 @@
      "imagem": null
     }
    ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dicas, estilos e cuidados ao montar o seu gazebo de madeira",
+   "itens": [
+    {
+     "titulo": "Escolha da Madeira",
+     "html": "<p>Opte por madeiras nobres como cumaru, garapeira ou ipê, que possuem alta resistência ao sol, chuva e ação do tempo.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Definição do Estilo",
+     "html": "<p>O gazebo pode ser rústico, moderno ou clássico. Escolha um estilo que harmonize com o ambiente, como jardim, piscina ou área gourmet.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Estrutura Reforçada",
+     "html": "<p>Garanta uma base bem estruturada e colunas firmes, principalmente se o gazebo tiver cobertura pesada.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Tipo de Cobertura",
+     "html": "<p>Você pode utilizar telhas, palha, bambu ou policarbonato. A escolha influencia no conforto térmico e na estética.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Sistema de Drenagem",
+     "html": "<p>Inclua calhas e condutores para escoamento da água, evitando infiltrações e aumentando a durabilidade.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Fixação Segura",
+     "html": "<p>A estrutura pode ser fixada com concretagem ou bases metálicas. O importante é garantir estabilidade e segurança.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Proteção da Madeira",
+     "html": "<p>Utilize verniz, stain ou selador para proteger contra umidade, raios UV e pragas.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Ventilação Natural",
+     "html": "<p>Mantenha um bom espaçamento e aberturas para garantir circulação de ar e conforto térmico.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Iluminação e Decoração",
+     "html": "<p>Invista em iluminação indireta, cortinas ou plantas para deixar o ambiente mais aconchegante e sofisticado.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Manutenção Periódica",
+     "html": "<p>Faça limpezas e reaplicação de proteção regularmente para manter o gazebo sempre bonito e resistente.</p>",
+     "imagem": null
+    }
+   ]
   }
  ]
 }
