@@ -16,7 +16,7 @@ A Telha PergoConfort é fabricada com resina de poliéster reforçada com fibra 
 
 ## Proteção UV e Conforto Térmico
 
-Uma das maiores vantagens da Telha PergoConfort é sua capacidade de **bloquear até 90% da energia solar** e **99% dos [raios UVA e UVB](https://www.laroche-posay.com.br/artigo/tudo-sobre-protecao-solar-uva-e-uvb#:~:text=Os%20raios%20UVA%20penetram%20na,risco%20de%20c%C3%A2ncer%20de%20pele.)**. **Graças ao revestimento Melinex 389, a [telha](/telha-para-pergolado/ "telha") protege seus ambientes contra os danos causados pelos raios solares, garantindo um conforto térmico superior.** Em dias de sol intenso, isso significa uma redução significativa no calor, tornando o ambiente mais agradável. Mas essa proteção também é eficaz em dias mais frios, ajudando a manter o calor dentro do espaço, o que aumenta a eficiência energética.
+Uma das maiores vantagens da Telha PergoConfort é sua capacidade de **bloquear até 90% da energia solar** e **99% dos [raios UVA e UVB](https://www.laroche-posay.com.br/artigo/tudo-sobre-protecao-solar-uva-e-uvb#:~:text=Os%20raios%20UVA%20penetram%20na,risco%20de%20c%C3%A2ncer%20de%20pele.)**. **Graças ao revestimento Melinex 389, a [telha](/pergoconfort/ "telha") protege seus ambientes contra os danos causados pelos raios solares, garantindo um conforto térmico superior.** Em dias de sol intenso, isso significa uma redução significativa no calor, tornando o ambiente mais agradável. Mas essa proteção também é eficaz em dias mais frios, ajudando a manter o calor dentro do espaço, o que aumenta a eficiência energética.
 
 ![Telha PergoConfort Instalada sobre os pergolados](../../assets/img/blog/telha-pergoconfort-a-melhor-cobertura/02.jpg)
 

@@ -55,7 +55,7 @@ Esse modelo é ideal para jardins, caminhos e espaços onde o objetivo principal
 
 ![10 Modelos de pergolado para área externa: funcionalidade, estilo e conforto](../../assets/img/blog/10-modelos-de-pergolado-para-area-externa-funcionalidade-estilo-e-conforto/06.jpg)
 
-Já o **pergolado com cobertura** oferece maior proteção e versatilidade. A cobertura ideal para pergolado que recomendamos é a PergoConfort, uma [telha](/telha-para-pergolado/ "telha") translúcida que além de permitir passagem de luz, ajuda no conforto térmico e proteção contra raios UVs.
+Já o **pergolado com cobertura** oferece maior proteção e versatilidade. A cobertura ideal para pergolado que recomendamos é a PergoConfort, uma [telha](/pergoconfort/ "telha") translúcida que além de permitir passagem de luz, ajuda no conforto térmico e proteção contra raios UVs.
 
 Esse tipo de pergolado é muito usado em áreas de lazer, áreas gourmet e espaços de convivência, garantindo conforto em todas as estações do ano.
 

@@ -9,7 +9,7 @@ publicado: 2023-09-12
 
 **Descubra como nossa cobertura de poliéster reforçado com fibra de vidro podem transformar seu espaço ao ar livre**
 
-Quando se trata de criar espaços ao ar livre incríveis e aconchegantes, os pergolados são uma escolha popular. Eles proporcionam sombra, conforto e um ambiente relaxante para desfrutar da natureza enquanto permanecemos protegidos dos elementos. Mas para tornar o seu [pergolado](/pergolado-de-madeira/) verdadeiramente excepcional, você precisa da melhor cobertura possível. É aí que entra a Saraiva Design em Madeiras, com a [telha](/telha-para-pergolado/ "telha") Pergo-Confort.
+Quando se trata de criar espaços ao ar livre incríveis e aconchegantes, os pergolados são uma escolha popular. Eles proporcionam sombra, conforto e um ambiente relaxante para desfrutar da natureza enquanto permanecemos protegidos dos elementos. Mas para tornar o seu [pergolado](/pergolado-de-madeira/) verdadeiramente excepcional, você precisa da melhor cobertura possível. É aí que entra a Saraiva Design em Madeiras, com a [telha](/pergoconfort/ "telha") Pergo-Confort.
 
 ## Pergo-Confort: A Escolha Inteligente
 

@@ -27,7 +27,7 @@ A **Saraiva Design em Madeiras** utiliza apenas **[madeira de Garapeira](/blog/a
 - **Coberturas térmicas ([Pergo-confort](/pergoconfort/))**, que oferecem proteção contra o calor intenso;
 - **[Forros de palha](/forro-de-palha/) e [forros de bambu](/forro-em-esteiras-de-bambu/)**, proporcionando um visual rústico e elegante;
 - **[Decks de madeira](/deck-de-madeira/)** com **madeira Cumaru tipo exportação**, garantindo sofisticação e extrema durabilidade;
-- **[Painéis ripados](/painel-ripado/) e [forros de madeira](/forro-de-madeira/)**, criando um efeito estético moderno e funcional.
+- **[Painéis ripados](/painel-ripado/) e [forros de madeira](/forro-ripado/)**, criando um efeito estético moderno e funcional.
 
 Nossa equipe é especializada em carpintaria artesanal, garantindo um acabamento impecável e um sistema exclusivo de fixação que assegura a durabilidade do pergolado.
 

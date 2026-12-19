@@ -10,7 +10,7 @@ publicado: 2024-03-25
 
 **Descubra Como Incorporar Este Elemento Versátil em Seu Projeto de Design de Interiores**
 
-O [forro ripado de madeira](/forro-de-madeira/) é uma escolha de revestimento que vem ganhando cada vez mais destaque no mundo do design de interiores. Essa técnica consiste em utilizar tábuas de madeira dispostas de forma linear e espaçadas, criando um efeito visual único e elegante. Na [Saraiva Design em Madeiras](https://www.youtube.com/channel/UCeMiiMdMzlaYD-uLMQjquaA), entendemos o potencial desse elemento e estamos aqui para compartilhar sete ideias inspiradoras de onde você pode utilizar o forro ripado de madeira para transformar seus espaços.
+O [forro ripado de madeira](/forro-ripado/) é uma escolha de revestimento que vem ganhando cada vez mais destaque no mundo do design de interiores. Essa técnica consiste em utilizar tábuas de madeira dispostas de forma linear e espaçadas, criando um efeito visual único e elegante. Na [Saraiva Design em Madeiras](https://www.youtube.com/channel/UCeMiiMdMzlaYD-uLMQjquaA), entendemos o potencial desse elemento e estamos aqui para compartilhar sete ideias inspiradoras de onde você pode utilizar o forro ripado de madeira para transformar seus espaços.
 
 ## O que é o Forro Ripado de Madeira?
 

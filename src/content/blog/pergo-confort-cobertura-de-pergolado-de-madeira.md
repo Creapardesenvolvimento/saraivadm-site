@@ -41,7 +41,7 @@ Telhas produzidas sob medida, exclusivas para você, evitando cortes desnecessá
 ### 5 – Cores Exclusivas
 
 Telhas pintadas em processo de pigmentação industrializado, variedade de cores. Gostaria de uma cor exclusiva? Consulte nossa tabela de cores.  
-Seguimos um padrão de [telha](/telha-para-pergolado/ "telha") acinzentada, que possui ótima incidência de luminosidade para o ambiente e não transmite cor no processo de translucides.
+Seguimos um padrão de [telha](/pergoconfort/ "telha") acinzentada, que possui ótima incidência de luminosidade para o ambiente e não transmite cor no processo de translucides.
 
 ### 6 – Proteção Contra Granizo
 

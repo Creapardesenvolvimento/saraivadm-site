@@ -14,7 +14,7 @@ Desfrutar de um [pergolado de madeira](/pergolado-de-madeira/) nos dias quentes 
 ## 1. Utilize um Sistema de Cobertura Eficaz
 
 Escolher a cobertura certa é o primeiro passo para manter a temperatura do seu pergolado sob controle. Opte por materiais que ofereçam sombra sem comprometer a estética, como telhas, criando uma barreira eficaz contra os raios solares.  
-Nosso Sistema de cobertura conta com toda proteção que o seu pergolado precisa, sistema de captação da água da chuva com calhas, rufos e condutores, além de forros exclusivos para aumentar a proteção, e a nossa [telha](/telha-para-pergolado/ "telha") pergo-confort que protege contra raios UV.
+Nosso Sistema de cobertura conta com toda proteção que o seu pergolado precisa, sistema de captação da água da chuva com calhas, rufos e condutores, além de forros exclusivos para aumentar a proteção, e a nossa [telha](/pergoconfort/ "telha") pergo-confort que protege contra raios UV.
 
 ![Como Enfrentar o Calor dentro do Pergolado: 8 Dicas para Manter Seu Pergolado de Madeira Agradável nos Dias Quentes](../../assets/img/blog/como-enfrentar-o-calor-no-pergolado/02.jpg)
 

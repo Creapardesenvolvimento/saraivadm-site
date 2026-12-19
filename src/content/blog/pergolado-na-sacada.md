@@ -22,7 +22,7 @@ Uma cobertura adequada é essencial para garantir que seu pergolado na sacada of
 
 ![pergolado de madeira com cobertura completa](../../assets/img/blog/pergolado-na-sacada/02.jpg)
 
-[Telha](/telha-para-pergolado/ "Telha") Pergoconfort: Conforto e Sustentabilidade
+[Telha](/pergoconfort/ "Telha") Pergoconfort: Conforto e Sustentabilidade
 
 [A telha Pergoconfort](/pergoconfort/) é uma escolha popular para coberturas de pergolados de sacada. Fabricada sob medida no comprimento do seu projeto, essa telha de poliéster reforçado com fibra de vidro oferece proteção contra raios UV, reduz a entrada de calor e possui uma garantia de 10 anos contra o afloramento das fibras. Além de criar um ambiente confortável e acolhedor, a telha Pergoconfort é uma opção sustentável para o seu espaço exterior.
 

@@ -41,7 +41,7 @@ Se atente a proteção térmica, é comum ambientes com policarbonato esquentare
 
 Para um ambiente naturalmente iluminado, que permita a passagem de luz no pergolado, as telhas também são excelentes indicações. Trabalhamos com as PERGO-CONFORT, uma cobertura exclusiva da Saraiva Design em Madeiras para pergolado.
 
-Essa é uma [telha](/telha-para-pergolado/ "telha") translúcida produzida em resina de poliéster reforçado com fibra de vidro. Trata-se de telhas reduzem a passagem de energia solar e calor, além de possui aditivos anti-UV nas telhas.
+Essa é uma [telha](/pergoconfort/ "telha") translúcida produzida em resina de poliéster reforçado com fibra de vidro. Trata-se de telhas reduzem a passagem de energia solar e calor, além de possui aditivos anti-UV nas telhas.
 
 Conheça algumas dessas vantagens baixando o folder da **PERGO-CONFORT:**
 
