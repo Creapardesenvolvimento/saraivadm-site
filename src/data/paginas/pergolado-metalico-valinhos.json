@@ -1,0 +1,179 @@
+{
+ "slug": "pergolado-metalico-valinhos",
+ "nome": "Pergolado metálico em Valinhos",
+ "seo": {
+  "title": "Pergolado Metálico em Valinhos: Aço, Metalon e Ferro | Saraiva",
+  "description": "Pergolado metálico sob medida em Valinhos, em aço carbono (metalon) com tratamento anticorrosivo, cobertura e forro. Veja obras e peça orçamento."
+ },
+ "hero": {
+  "titulo": "Pergolado metálico em Valinhos",
+  "texto": "Pergolado de aço carbono (metalon) sob medida em Valinhos e região, com tratamento anticorrosivo, telha PergoConfort e sistema completo de calhas e rufos.",
+  "imagem": "pergolado-metalico-valinhos-1.jpg"
+ },
+ "faixa": [
+  "Obras em Valinhos",
+  "Aço com tratamento anticorrosivo",
+  "Projeto sob medida",
+  "Instalação completa"
+ ],
+ "tipo": "produto",
+ "botoes": null,
+ "tituloForm": null,
+ "areaServed": {
+  "@type": "City",
+  "name": "Valinhos",
+  "containedInPlace": {
+   "@type": "State",
+   "name": "São Paulo"
+  }
+ },
+ "relacionados": [
+  "/pergolado-de-madeira/",
+  "/pergolado-metalico/",
+  "/cobertura-para-pergolado/",
+  "/pergoconfort/",
+  "/forro-de-palha/",
+  "/forro-em-esteiras-de-bambu/"
+ ],
+ "secoes": [
+  {
+   "tipo": "conteudo",
+   "titulo": "Pergolado metálico em Valinhos, de aço, metalon ou ferro",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A Saraiva faz <a href=\"/pergolado-metalico/\">pergolados metálicos sob medida</a> para casas, condomínios e empresas de Valinhos. A estrutura é de aço carbono (metalon) com tratamento anticorrosivo e pintura de alta resistência, pronta para o sol e a chuva.</p><p>Muita gente procura por pergolado de ferro, de aço ou de metalon. Na prática, é o mesmo tipo de estrutura: perfis de aço carbono, que permitem vãos amplos com poucos apoios e um visual de linhas retas.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Obras que já fizemos em Valinhos",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "linha",
+     "arquivo": "pergolado-metalico-valinhos-1.jpg",
+     "alt": "Pergolado metálico em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Pergolado metálico em Valinhos</h3><p>Estrutura em aço carbono com tratamento anticorrosivo, de linhas retas e vãos amplos. <a href=\"/pergolado-metalico/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "pergolado-metalico-valinhos-2.jpg",
+     "alt": "Pergolado metálico em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Pergolado metálico em Valinhos</h3><p>Estrutura em aço carbono com tratamento anticorrosivo, de linhas retas e vãos amplos. <a href=\"/pergolado-metalico/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "pergolado-metalico-valinhos-3.jpg",
+     "alt": "Pergolado metálico em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Pergolado metálico em Valinhos</h3><p>Estrutura em aço carbono com tratamento anticorrosivo, de linhas retas e vãos amplos. <a href=\"/pergolado-metalico/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "cobertura-com-telha-pergoconfort-valinhos-4.jpg",
+     "alt": "Cobertura com telha PergoConfort em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Cobertura com telha PergoConfort em Valinhos</h3><p>Telha translúcida PergoConfort, que deixa a luz entrar e protege da chuva. <a href=\"/pergoconfort/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "html",
+     "html": "<p>Mais obras no nosso <a href=\"/portfolio/\">portfólio</a> e no <a href=\"/antes-depois/\">antes e depois</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Como funciona o seu pergolado metálico em Valinhos",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "cards",
+     "itens": [
+      {
+       "titulo": "Medidas e fotos",
+       "html": "<p>Levantamos as medidas e as fotos do local e entendemos o uso: área gourmet, piscina, garagem, sacada ou fachada.</p>"
+      },
+      {
+       "titulo": "Projeto",
+       "html": "<p>Definimos perfis, vãos, cor da pintura, cobertura e forro. Você aprova tudo antes da fabricação.</p>"
+      },
+      {
+       "titulo": "Fabricação",
+       "html": "<p>Os perfis de aço carbono recebem tratamento anticorrosivo e pintura de alta resistência ao tempo.</p>"
+      },
+      {
+       "titulo": "Instalação completa",
+       "html": "<p>Montamos com cobertura, forro, vedação, calhas, rufos e condutores. Você recebe o pergolado pronto para usar.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Metálico ou madeira?",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>O pergolado metálico vence vãos maiores com menos colunas, tem visual contemporâneo e pede uma manutenção simples, focada na pintura. A madeira traz um visual mais natural e acolhedor. Muitos projetos combinam os dois, com estrutura de aço e forro de madeira.</p><p>Comparamos em detalhe em <a href=\"/blog/pergolado-metalico-ou-madeira-qual-escolher/\">pergolado metálico ou madeira: qual escolher?</a> Prefere madeira? Veja <a href=\"/pergolado-de-madeira-valinhos/\">pergolado de madeira em Valinhos</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Cobertura para o pergolado metálico",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Recomendamos cobrir o pergolado com telhas, que vedam melhor que chapas planas porque se sobrepõem umas às outras:</p><ul><li><a href=\"/pergoconfort/\"><strong>Telha PergoConfort</strong></a>: translúcida, deixa a luz passar.</li><li><a href=\"/pergoconfort-max/\"><strong>PergoConfort Max</strong></a>: telha tipo sanduíche, com mais conforto térmico.</li><li><a href=\"/forro-ripado/\">Forro ripado</a>, <a href=\"/forro-de-palha/\">palha</a> ou <a href=\"/forro-em-esteiras-de-bambu/\">bambu</a> por baixo, para um acabamento mais aconchegante.</li></ul><p>Veja todas as opções em <a href=\"/blog/5-tipos-de-cobertura-para-pergolado/\">5 tipos de cobertura para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Atendemos Valinhos e região",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Fazemos projetos em todos os bairros e condomínios de Valinhos. Também atendemos as cidades próximas:</p><ul><li><a href=\"/pergolado-metalico-campinas/\">Campinas</a></li><li><a href=\"/pergolado-metalico-vinhedo/\">Vinhedo</a></li><li><a href=\"/pergolado-metalico-itatiba/\">Itatiba</a></li><li><a href=\"/pergolado-metalico-louveira/\">Louveira</a></li></ul>"
+    }
+   ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dúvidas sobre pergolado metálico em Valinhos",
+   "intro": null,
+   "itens": [
+    {
+     "titulo": "Pergolado de ferro, de aço e de metalon são a mesma coisa?",
+     "html": "<p>Na prática, sim. Os três nomes se referem a pergolados feitos com perfis de aço carbono. O metalon é o perfil tubular de aço mais usado nesse tipo de estrutura.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Quanto custa um pergolado metálico em Valinhos?",
+     "html": "<p>O valor depende das medidas, dos perfis, da cobertura e do forro. Fazemos o orçamento a partir das medidas e fotos do local. Veja se <a href=\"/blog/pergolado-metalico-vale-a-pena/\">o pergolado metálico vale a pena</a> para o seu caso.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Pergolado metálico enferruja?",
+     "html": "<p>Com tratamento anticorrosivo e pintura adequada, a ferrugem fica restrita a pontos de desgaste da pintura, que se resolvem com retoque. Explicamos em <a href=\"/blog/pergolado-metalico-enferruja-entenda-como-garantir-durabilidade-e-protecao/\">pergolado metálico enferruja?</a></p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês fazem visita técnica em Valinhos?",
+     "html": "<p>Sim. Levantamos as medidas no local para que o projeto saia exato. Fale com a gente pelo WhatsApp para agendar a visita em Valinhos.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Dá para colocar forro de madeira no pergolado metálico?",
+     "html": "<p>Sim. É uma das combinações que mais fazemos: estrutura de aço com <a href=\"/forro-ripado/\">forro ripado</a>, <a href=\"/forro-de-palha/\">palha</a> ou <a href=\"/forro-em-esteiras-de-bambu/\">bambu</a> por baixo da cobertura.</p>",
+     "imagem": null
+    }
+   ]
+  }
+ ]
+}

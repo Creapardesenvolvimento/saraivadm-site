@@ -1,0 +1,157 @@
+{
+ "slug": "piso-de-madeira-campinas",
+ "nome": "Piso de madeira em Campinas",
+ "seo": {
+  "title": "Piso de Madeira em Campinas | Saraiva Design",
+  "description": "Piso de madeira estruturado Triângulo em Campinas: coleções Carvalho, Sense, Creative, Nordic e Classic para salas, quartos e áreas gourmet."
+ },
+ "hero": {
+  "titulo": "Piso de madeira em Campinas",
+  "texto": "Pisos de madeira estruturados Triângulo para casas, apartamentos e empresas de Campinas e região, com conforto, sofisticação e durabilidade.",
+  "imagem": "pisos-de-madeira/008-piso-de-madeira-no-forro-de-area-gourmet.jpg"
+ },
+ "faixa": [
+  "Pisos Triângulo",
+  "Atendimento em Campinas",
+  "Piso, parede e teto",
+  "9 camadas de verniz UV"
+ ],
+ "tipo": "produto",
+ "botoes": null,
+ "tituloForm": null,
+ "areaServed": {
+  "@type": "City",
+  "name": "Campinas",
+  "containedInPlace": {
+   "@type": "State",
+   "name": "São Paulo"
+  }
+ },
+ "relacionados": [
+  "/pisos-de-madeira/",
+  "/deck-de-madeira/",
+  "/forro-ripado/",
+  "/painel-ripado/",
+  "/forro-de-lambril/",
+  "/pergolado-de-madeira/"
+ ],
+ "secoes": [
+  {
+   "tipo": "conteudo",
+   "titulo": "Piso de madeira estruturado em Campinas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A Saraiva Design é representante dos <a href=\"/pisos-de-madeira/\">pisos de madeira Triângulo</a> e atende Campinas com pisos estruturados para salas, quartos, áreas gourmet, paredes e tetos.</p><p>O piso estruturado tem uma lamela de madeira nobre sobre uma base de madeira de reflorestamento, o que dá mais estabilidade e reduz empenamentos. O acabamento recebe 9 camadas de verniz UV com ação antibacteriana, e o encaixe macho e fêmea facilita a instalação.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Ambientes com piso de madeira",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "galeria",
+     "fotos": [
+      {
+       "arquivo": "pisos-de-madeira/008-piso-de-madeira-no-forro-de-area-gourmet.jpg",
+       "alt": "Piso de madeira Triângulo em ambiente, projeto Saraiva Design 1"
+      },
+      {
+       "arquivo": "pisos-de-madeira/056-piso-de-madeira-na-parede.jpg",
+       "alt": "Piso de madeira Triângulo em ambiente, projeto Saraiva Design 2"
+      },
+      {
+       "arquivo": "pisos-de-madeira/003-saud4618.jpg",
+       "alt": "Piso de madeira Triângulo em ambiente, projeto Saraiva Design 3"
+      }
+     ]
+    },
+    {
+     "t": "html",
+     "html": "<p>Veja todas as coleções e cores na página de <a href=\"/pisos-de-madeira/\">pisos de madeira</a> e no <a href=\"/catalogos/catalogo-pisos-de-madeira.pdf\">catálogo em PDF</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Coleções disponíveis",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "cards",
+     "itens": [
+      {
+       "titulo": "Carvalho",
+       "html": "<p>Lâmina de carvalho importada sobre estrutura produzida no Brasil, com verniz fosco.</p>"
+      },
+      {
+       "titulo": "Sense, Creative e Nordic",
+       "html": "<p>Espécies brasileiras como tauari, jequitibá, pequi e quaruba em tons claros, médios e escuros.</p>"
+      },
+      {
+       "titulo": "Classic",
+       "html": "<p>Madeiras como cumaru e quaruba, para quem quer o visual tradicional do piso de madeira.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Piso, parede ou teto",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>O piso estruturado pode ir também na parede e no forro, com o mesmo material criando continuidade no ambiente. Para áreas externas, conheça o <a href=\"/deck-de-madeira/\">deck de madeira</a> e o <a href=\"/forro-ripado/\">forro ripado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Atendemos Campinas e região",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Fazemos projetos em todos os bairros e condomínios de Campinas. Também atendemos as cidades próximas:</p><ul><li><a href=\"/piso-de-madeira-valinhos/\">Valinhos</a></li><li><a href=\"/piso-de-madeira-vinhedo/\">Vinhedo</a></li><li>Paulínia</li><li><a href=\"/piso-de-madeira-indaiatuba/\">Indaiatuba</a></li><li><a href=\"/piso-de-madeira-jaguariuna/\">Jaguariúna</a></li><li>Holambra</li><li>Americana</li><li><a href=\"/piso-de-madeira-louveira/\">Louveira</a></li><li><a href=\"/piso-de-madeira-itupeva/\">Itupeva</a></li></ul>"
+    }
+   ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dúvidas sobre piso de madeira em Campinas",
+   "intro": null,
+   "itens": [
+    {
+     "titulo": "Quais são as vantagens do piso de madeira estruturado?",
+     "html": "<p>Ele é formado por três camadas coladas em sentidos opostos, o que dá mais estabilidade e reduz empenamentos. O acabamento tem 9 camadas de verniz UV e o encaixe macho e fêmea facilita a instalação. Compare em <a href=\"/blog/piso-estruturado-ou-piso-macico-qual-o-melhor/\">piso estruturado ou maciço</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Quanto custa piso de madeira em Campinas?",
+     "html": "<p>Depende da espécie, da coleção, da metragem e do tipo de instalação. Veja o que mais pesa no preço em <a href=\"/blog/quanto-custa-piso-de-madeira-fatores-que-influenciam/\">quanto custa piso de madeira</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Piso de madeira pode ir em apartamento e área gourmet?",
+     "html": "<p>Pode, com a escolha certa do modelo. Explicamos em <a href=\"/blog/piso-de-madeira-em-apartamento-guia-completo/\">piso de madeira em apartamento</a> e <a href=\"/blog/piso-de-madeira-em-area-gourmet-pode-usar/\">piso de madeira em área gourmet</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Como limpar e conservar o piso de madeira?",
+     "html": "<p>Com pano levemente úmido e produtos próprios para madeira. Veja o passo a passo em <a href=\"/blog/como-limpar-piso-de-madeira-guia-passo-a-passo/\">como limpar piso de madeira</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Piso de madeira ou porcelanato?",
+     "html": "<p>A madeira traz conforto térmico e acústico e um visual natural que o porcelanato não reproduz. Comparamos em <a href=\"/blog/piso-de-madeira-ou-porcelanato-qual-escolher/\">piso de madeira ou porcelanato</a>.</p>",
+     "imagem": null
+    }
+   ]
+  }
+ ]
+}

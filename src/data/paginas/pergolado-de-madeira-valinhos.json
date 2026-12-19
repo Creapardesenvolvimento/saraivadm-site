@@ -1,0 +1,184 @@
+{
+ "slug": "pergolado-de-madeira-valinhos",
+ "nome": "Pergolado de madeira em Valinhos",
+ "seo": {
+  "title": "Pergolado de Madeira em Valinhos | Saraiva Pergolados",
+  "description": "Pergolado de madeira sob medida em Valinhos: projeto, fabricação e instalação com cobertura e forro de palha ou bambu. Veja obras e peça orçamento."
+ },
+ "hero": {
+  "titulo": "Pergolado de madeira em Valinhos",
+  "texto": "Projeto, fabricação e instalação sob medida em Valinhos e região, com forro de palha ou bambu, telha PergoConfort e sistema completo de calhas e rufos.",
+  "imagem": "pergolado-de-madeira-valinhos-1.jpg"
+ },
+ "faixa": [
+  "Obras em Valinhos",
+  "Visita técnica no local",
+  "Projeto sob medida",
+  "Instalação completa"
+ ],
+ "tipo": "produto",
+ "botoes": null,
+ "tituloForm": null,
+ "areaServed": {
+  "@type": "City",
+  "name": "Valinhos",
+  "containedInPlace": {
+   "@type": "State",
+   "name": "São Paulo"
+  }
+ },
+ "relacionados": [
+  "/pergolado-de-madeira/",
+  "/pergolado-metalico/",
+  "/cobertura-para-pergolado/",
+  "/pergoconfort/",
+  "/forro-de-palha/",
+  "/forro-em-esteiras-de-bambu/"
+ ],
+ "secoes": [
+  {
+   "tipo": "conteudo",
+   "titulo": "Pergolado de madeira sob medida em Valinhos",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A Saraiva Design em Madeiras projeta, fabrica e instala <a href=\"/pergolado-de-madeira/\">pergolados de madeira sob medida</a> em Valinhos: do levantamento das medidas à instalação completa, com cobertura, forro, calhas, rufos e iluminação.</p><p>Em Valinhos já entregamos obras de cobertura com telha pergoconfort, deck de madeira, forro de lambril, forro ripado de madeira, pergolado de madeira e pergolado metálico. A mesma equipe que desenha o seu pergolado acompanha a montagem e qualquer ajuste depois da entrega.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Obras que já fizemos em Valinhos",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "linha",
+     "arquivo": "pergolado-de-madeira-valinhos-1.jpg",
+     "alt": "Pergolado de madeira em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Pergolado de madeira em Valinhos</h3><p>Estrutura em madeira sob medida, com o nosso sistema de encaixe e acabamento para uso externo. <a href=\"/pergolado-de-madeira/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "forro-ripado-de-madeira-valinhos-2.jpg",
+     "alt": "Forro ripado de madeira em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Forro ripado de madeira em Valinhos</h3><p>Forro ripado de madeira, que aquece o ambiente e valoriza a área coberta. <a href=\"/forro-ripado/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "forro-de-lambril-valinhos-3.jpg",
+     "alt": "Forro de lambril em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Forro de lambril em Valinhos</h3><p>Forro de lambril, com réguas de madeira encaixadas e acabamento contínuo. <a href=\"/forro-de-lambril/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "cobertura-com-telha-pergoconfort-valinhos-4.jpg",
+     "alt": "Cobertura com telha PergoConfort em Valinhos, obra da Saraiva Design",
+     "html": "<h3>Cobertura com telha PergoConfort em Valinhos</h3><p>Telha translúcida PergoConfort, que deixa a luz entrar e protege da chuva. <a href=\"/pergoconfort/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "html",
+     "html": "<p>Mais obras no nosso <a href=\"/portfolio/\">portfólio</a> e no <a href=\"/antes-depois/\">antes e depois</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Como funciona o seu pergolado em Valinhos",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "cards",
+     "itens": [
+      {
+       "titulo": "Medidas e fotos",
+       "html": "<p>Levantamos as medidas do local e as fotos do ambiente, e entendemos como você quer usar o espaço.</p>"
+      },
+      {
+       "titulo": "Projeto",
+       "html": "<p>Definimos o modelo (caixa ou com beiral), as bitolas, a cobertura e o forro, e você aprova antes da fabricação.</p>"
+      },
+      {
+       "titulo": "Fabricação",
+       "html": "<p>As peças são produzidas com o nosso sistema exclusivo de fixação e encaixe, que dá estabilidade e acabamento limpo.</p>"
+      },
+      {
+       "titulo": "Instalação completa",
+       "html": "<p>Montamos o pergolado com cobertura, forro, vedação, calhas, rufos, condutores e iluminação. Você recebe tudo pronto.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Madeira e medidas",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Trabalhamos com madeira de alta qualidade, selecionada para uso externo. As seções são definidas pelo tamanho do vão e pelo peso da cobertura escolhida.</p><p>Veja o guia de <a href=\"/blog/tamanhos-bitolas-de-um-pergolado/\">bitolas de madeira para pergolado</a> e qual é <a href=\"/blog/qual-a-melhor-madeira-para-pergolado/\">a melhor madeira para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Cobertura e forro",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A cobertura é a parte do projeto que mais pesa no conforto. As opções que mais instalamos:</p><ul><li><a href=\"/pergoconfort/\"><strong>Telha PergoConfort</strong></a>: translúcida, deixa a luz entrar e protege da chuva.</li><li><a href=\"/pergoconfort-max/\"><strong>PergoConfort Max</strong></a>: telha tipo sanduíche, para mais conforto térmico.</li><li><a href=\"/forro-de-palha/\"><strong>Forro de palha</strong></a> e <a href=\"/forro-em-esteiras-de-bambu/\"><strong>forro de bambu</strong></a>: acabamento natural por baixo da cobertura.</li></ul><p>Compare em <a href=\"/blog/coberturas-para-o-pergolado-de-madeira/\">vidro, policarbonato ou telha para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Atendemos Valinhos e região",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Fazemos projetos em todos os bairros e condomínios de Valinhos. Também atendemos as cidades próximas:</p><ul><li><a href=\"/pergolado-de-madeira-campinas/\">Campinas</a></li><li><a href=\"/pergolado-de-madeira-vinhedo/\">Vinhedo</a></li><li><a href=\"/pergolado-de-madeira-itatiba/\">Itatiba</a></li><li><a href=\"/pergolado-de-madeira-louveira/\">Louveira</a></li></ul>"
+    }
+   ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dúvidas sobre pergolado de madeira em Valinhos",
+   "intro": null,
+   "itens": [
+    {
+     "titulo": "Quanto custa um pergolado de madeira em Valinhos?",
+     "html": "<p>O valor depende do tamanho, da madeira, do modelo e da cobertura escolhida. O orçamento é feito a partir das medidas e das fotos do local. Veja os fatores que mais pesam em <a href=\"/blog/quanto-custa-construir-um-pergolado/\">quanto custa construir um pergolado</a>.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês fazem visita técnica em Valinhos?",
+     "html": "<p>Sim. Levantamos as medidas no local para que o projeto saia exato. Fale com a gente pelo WhatsApp para agendar a visita em Valinhos.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "O pergolado de madeira já vem com cobertura?",
+     "html": "<p>Pode vir. Entregamos o pergolado completo, com cobertura, forro, vedação, calhas, rufos e condutores, ou só a estrutura, se for o seu caso.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Preciso de autorização para fazer um pergolado?",
+     "html": "<p>Depende do tamanho da estrutura e das regras do condomínio e da prefeitura. Explicamos em <a href=\"/blog/pergolado-de-madeira-precisa-de-alvara/\">pergolado de madeira precisa de alvará?</a></p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Qual a manutenção de um pergolado de madeira?",
+     "html": "<p>A madeira precisa de inspeção periódica e renovação do acabamento. Veja o passo a passo em <a href=\"/blog/pergolado-de-madeira-precisa-de-manutencao-entenda-como-garantir-durabilidade-e-beleza/\">pergolado de madeira precisa de manutenção?</a></p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês também fazem pergolado metálico em Valinhos?",
+     "html": "<p>Sim. Fazemos pergolados em aço carbono (metalon) com tratamento anticorrosivo. Veja em <a href=\"/pergolado-metalico-valinhos/\">pergolado metálico em Valinhos</a>.</p>",
+     "imagem": null
+    }
+   ]
+  }
+ ]
+}

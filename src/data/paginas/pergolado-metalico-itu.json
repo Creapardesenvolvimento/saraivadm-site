@@ -1,0 +1,179 @@
+{
+ "slug": "pergolado-metalico-itu",
+ "nome": "Pergolado metálico em Itu",
+ "seo": {
+  "title": "Pergolado Metálico em Itu: Aço, Metalon e Ferro | Saraiva",
+  "description": "Pergolado metálico sob medida em Itu, em aço carbono (metalon) com tratamento anticorrosivo, cobertura e forro. Veja obras e peça orçamento."
+ },
+ "hero": {
+  "titulo": "Pergolado metálico em Itu",
+  "texto": "Pergolado de aço carbono (metalon) sob medida em Itu e região, com tratamento anticorrosivo, telha PergoConfort e sistema completo de calhas e rufos.",
+  "imagem": "cobertura-com-telha-pergoconfort-itu-1.jpg"
+ },
+ "faixa": [
+  "Obras em Itu",
+  "Aço com tratamento anticorrosivo",
+  "Projeto sob medida",
+  "Instalação completa"
+ ],
+ "tipo": "produto",
+ "botoes": null,
+ "tituloForm": null,
+ "areaServed": {
+  "@type": "City",
+  "name": "Itu",
+  "containedInPlace": {
+   "@type": "State",
+   "name": "São Paulo"
+  }
+ },
+ "relacionados": [
+  "/pergolado-de-madeira/",
+  "/pergolado-metalico/",
+  "/cobertura-para-pergolado/",
+  "/pergoconfort/",
+  "/forro-de-palha/",
+  "/forro-em-esteiras-de-bambu/"
+ ],
+ "secoes": [
+  {
+   "tipo": "conteudo",
+   "titulo": "Pergolado metálico em Itu, de aço, metalon ou ferro",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>A Saraiva faz <a href=\"/pergolado-metalico/\">pergolados metálicos sob medida</a> para casas, condomínios e empresas de Itu. A estrutura é de aço carbono (metalon) com tratamento anticorrosivo e pintura de alta resistência, pronta para o sol e a chuva.</p><p>Muita gente procura por pergolado de ferro, de aço ou de metalon. Na prática, é o mesmo tipo de estrutura: perfis de aço carbono, que permitem vãos amplos com poucos apoios e um visual de linhas retas.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Obras que já fizemos em Itu",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "linha",
+     "arquivo": "cobertura-com-telha-pergoconfort-itu-1.jpg",
+     "alt": "Cobertura com telha PergoConfort em Itu, obra da Saraiva Design",
+     "html": "<h3>Cobertura com telha PergoConfort em Itu</h3><p>Telha translúcida PergoConfort, que deixa a luz entrar e protege da chuva. <a href=\"/pergoconfort/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "cobertura-pergoconfort-max-itu-2.jpg",
+     "alt": "Cobertura PergoConfort Max em Itu, obra da Saraiva Design",
+     "html": "<h3>Cobertura PergoConfort Max em Itu</h3><p>Telha PergoConfort Max, tipo sanduíche, para mais conforto térmico. <a href=\"/pergoconfort-max/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "forro-de-palha-itu-3.jpg",
+     "alt": "Forro de palha em Itu, obra da Saraiva Design",
+     "html": "<h3>Forro de palha em Itu</h3><p>Forro de palha por baixo da cobertura, que dá o clima rústico e ajuda no conforto térmico. <a href=\"/forro-de-palha/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "linha",
+     "arquivo": "pergolado-de-madeira-itu-4.jpg",
+     "alt": "Pergolado de madeira em Itu, obra da Saraiva Design",
+     "html": "<h3>Pergolado de madeira em Itu</h3><p>Estrutura em madeira sob medida, com o nosso sistema de encaixe e acabamento para uso externo. <a href=\"/pergolado-de-madeira/\">Saiba mais</a>.</p>"
+    },
+    {
+     "t": "html",
+     "html": "<p>Mais obras no nosso <a href=\"/portfolio/\">portfólio</a> e no <a href=\"/antes-depois/\">antes e depois</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Como funciona o seu pergolado metálico em Itu",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "cards",
+     "itens": [
+      {
+       "titulo": "Medidas e fotos",
+       "html": "<p>Levantamos as medidas e as fotos do local e entendemos o uso: área gourmet, piscina, garagem, sacada ou fachada.</p>"
+      },
+      {
+       "titulo": "Projeto",
+       "html": "<p>Definimos perfis, vãos, cor da pintura, cobertura e forro. Você aprova tudo antes da fabricação.</p>"
+      },
+      {
+       "titulo": "Fabricação",
+       "html": "<p>Os perfis de aço carbono recebem tratamento anticorrosivo e pintura de alta resistência ao tempo.</p>"
+      },
+      {
+       "titulo": "Instalação completa",
+       "html": "<p>Montamos com cobertura, forro, vedação, calhas, rufos e condutores. Você recebe o pergolado pronto para usar.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Metálico ou madeira?",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>O pergolado metálico vence vãos maiores com menos colunas, tem visual contemporâneo e pede uma manutenção simples, focada na pintura. A madeira traz um visual mais natural e acolhedor. Muitos projetos combinam os dois, com estrutura de aço e forro de madeira.</p><p>Comparamos em detalhe em <a href=\"/blog/pergolado-metalico-ou-madeira-qual-escolher/\">pergolado metálico ou madeira: qual escolher?</a> Prefere madeira? Veja <a href=\"/blog/pergolado-de-madeira-em-itu/\">pergolado de madeira em Itu</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Cobertura para o pergolado metálico",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Recomendamos cobrir o pergolado com telhas, que vedam melhor que chapas planas porque se sobrepõem umas às outras:</p><ul><li><a href=\"/pergoconfort/\"><strong>Telha PergoConfort</strong></a>: translúcida, deixa a luz passar.</li><li><a href=\"/pergoconfort-max/\"><strong>PergoConfort Max</strong></a>: telha tipo sanduíche, com mais conforto térmico.</li><li><a href=\"/forro-ripado/\">Forro ripado</a>, <a href=\"/forro-de-palha/\">palha</a> ou <a href=\"/forro-em-esteiras-de-bambu/\">bambu</a> por baixo, para um acabamento mais aconchegante.</li></ul><p>Veja todas as opções em <a href=\"/blog/5-tipos-de-cobertura-para-pergolado/\">5 tipos de cobertura para pergolado</a>.</p>"
+    }
+   ]
+  },
+  {
+   "tipo": "conteudo",
+   "titulo": "Atendemos Itu e região",
+   "lead": null,
+   "blocos": [
+    {
+     "t": "html",
+     "html": "<p>Atendemos residências, condomínios e empresas de Itu. Também atendemos as cidades próximas:</p><ul><li><a href=\"/pergolado-metalico-salto/\">Salto</a></li><li><a href=\"/pergolado-metalico-indaiatuba/\">Indaiatuba</a></li><li><a href=\"/pergolado-metalico-porto-feliz/\">Porto Feliz</a></li><li><a href=\"/pergolado-metalico-sorocaba/\">Sorocaba</a></li><li><a href=\"/pergolado-metalico-itupeva/\">Itupeva</a></li></ul>"
+    }
+   ]
+  },
+  {
+   "tipo": "acordeao",
+   "titulo": "Dúvidas sobre pergolado metálico em Itu",
+   "intro": null,
+   "itens": [
+    {
+     "titulo": "Pergolado de ferro, de aço e de metalon são a mesma coisa?",
+     "html": "<p>Na prática, sim. Os três nomes se referem a pergolados feitos com perfis de aço carbono. O metalon é o perfil tubular de aço mais usado nesse tipo de estrutura.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Quanto custa um pergolado metálico em Itu?",
+     "html": "<p>O valor depende das medidas, dos perfis, da cobertura e do forro. Fazemos o orçamento a partir das medidas e fotos do local. Veja se <a href=\"/blog/pergolado-metalico-vale-a-pena/\">o pergolado metálico vale a pena</a> para o seu caso.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Pergolado metálico enferruja?",
+     "html": "<p>Com tratamento anticorrosivo e pintura adequada, a ferrugem fica restrita a pontos de desgaste da pintura, que se resolvem com retoque. Explicamos em <a href=\"/blog/pergolado-metalico-enferruja-entenda-como-garantir-durabilidade-e-protecao/\">pergolado metálico enferruja?</a></p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Vocês fazem visita técnica em Itu?",
+     "html": "<p>Sim. Levantamos as medidas no local para que o projeto saia exato. Fale com a gente pelo WhatsApp para agendar a visita em Itu.</p>",
+     "imagem": null
+    },
+    {
+     "titulo": "Dá para colocar forro de madeira no pergolado metálico?",
+     "html": "<p>Sim. É uma das combinações que mais fazemos: estrutura de aço com <a href=\"/forro-ripado/\">forro ripado</a>, <a href=\"/forro-de-palha/\">palha</a> ou <a href=\"/forro-em-esteiras-de-bambu/\">bambu</a> por baixo da cobertura.</p>",
+     "imagem": null
+    }
+   ]
+  }
+ ]
+}
